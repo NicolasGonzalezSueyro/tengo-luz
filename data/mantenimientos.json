@@ -21786,6 +21786,30 @@
     "sinUbicar": []
   },
   {
+    "localidad": "Villa Carlos Paz",
+    "fecha": "2026-12-01",
+    "desde": "07:40",
+    "hasta": "11:30",
+    "zona": "Barrios Solares, Playa de Oro, Balcones Playa de Oro, Solares Ensenadas y El Canal.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Playas de Oro (Villa Carlos Paz)",
+      "Solares de las Ensenadas (Villa Carlos Paz)",
+      "El Canal (Villa Carlos Paz)"
+    ],
+    "zonas": [
+      "Villa Carlos Paz"
+    ],
+    "sinUbicar": [
+      "solares",
+      "balcones playa oro"
+    ],
+    "parciales": [
+      "Villa Carlos Paz"
+    ]
+  },
+  {
     "localidad": "Córdoba",
     "fecha": "2026-12-01",
     "desde": "08:00",
@@ -21846,6 +21870,27 @@
     ],
     "zonas": [],
     "sinUbicar": []
+  },
+  {
+    "localidad": "Villa Carlos Paz",
+    "fecha": "2026-12-01",
+    "desde": "14:00",
+    "hasta": "17:30",
+    "zona": "Barrios Las Malvinas, José Muñoz y La Cuesta.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Malvinas (Villa Carlos Paz)",
+      "José Muñoz (Villa Carlos Paz)",
+      "La Cuesta (Villa Carlos Paz)"
+    ],
+    "zonas": [
+      "Villa Carlos Paz"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Villa Carlos Paz"
+    ]
   },
   {
     "localidad": "Falda del Carmen",
