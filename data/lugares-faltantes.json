@@ -30,6 +30,11 @@
   "veces": 5
  },
  {
+  "nombre": "Los Prados 1",
+  "localidad": "La Calera",
+  "veces": 5
+ },
+ {
   "nombre": "El Caracol",
   "localidad": "Río Ceballos",
   "veces": 5
@@ -50,12 +55,27 @@
   "veces": 4
  },
  {
+  "nombre": "El Cedro",
+  "localidad": "Córdoba",
+  "veces": 4
+ },
+ {
   "nombre": "La Cesira",
   "localidad": "Córdoba",
   "veces": 4
  },
  {
   "nombre": "Localidades Pueblo Italiano",
+  "localidad": "Córdoba",
+  "veces": 4
+ },
+ {
+  "nombre": "Progreso",
+  "localidad": "Córdoba",
+  "veces": 4
+ },
+ {
+  "nombre": "Sabato",
   "localidad": "Córdoba",
   "veces": 4
  },
@@ -67,11 +87,6 @@
  {
   "nombre": "Villa Aurora",
   "localidad": "Córdoba",
-  "veces": 4
- },
- {
-  "nombre": "Los Prados 1",
-  "localidad": "La Calera",
   "veces": 4
  },
  {
@@ -205,8 +220,18 @@
   "veces": 3
  },
  {
+  "nombre": "Localidades Rio Ceballos",
+  "localidad": "Córdoba",
+  "veces": 3
+ },
+ {
   "nombre": "Mattaldi",
   "localidad": "Córdoba",
+  "veces": 3
+ },
+ {
+  "nombre": "Los Paraísos",
+  "localidad": "La Calera",
   "veces": 3
  },
  {
@@ -425,6 +450,11 @@
   "veces": 2
  },
  {
+  "nombre": "Ariel",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Ascochinga",
   "localidad": "Córdoba",
   "veces": 2
@@ -445,7 +475,17 @@
   "veces": 2
  },
  {
+  "nombre": "Cerro Sol",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Charlone",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Cigarrales B",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -455,7 +495,27 @@
   "veces": 2
  },
  {
+  "nombre": "Cooperativa Agua Oro",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Cooperativa Horizonte",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Corral Barrancas",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Cruz Norte 1",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Cruz Norte 2",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -470,12 +530,27 @@
   "veces": 2
  },
  {
-  "nombre": "El Cedro",
+  "nombre": "El Caracol",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "El Pueblito Secciones M",
   "localidad": "Córdoba",
   "veces": 2
  },
  {
   "nombre": "El Tachito",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Estancia San Miguel",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Gobernador Pizarro",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -496,6 +571,16 @@
  },
  {
   "nombre": "Jovita",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "La Bancaria",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "La Colonial",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -565,6 +650,16 @@
   "veces": 2
  },
  {
+  "nombre": "Los Nogales Antena",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Los Vascos",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Loza",
   "localidad": "Córdoba",
   "veces": 2
@@ -585,12 +680,27 @@
   "veces": 2
  },
  {
+  "nombre": "Nuevo Rio Ceballos",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Parque Atalaya",
   "localidad": "Córdoba",
   "veces": 2
  },
  {
   "nombre": "Parque Guerrero",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Parque Lujan",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Parque Mi Rincon",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -605,6 +715,11 @@
   "veces": 2
  },
  {
+  "nombre": "Prosur",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Quebrada Honda",
   "localidad": "Córdoba",
   "veces": 2
@@ -615,7 +730,12 @@
   "veces": 2
  },
  {
-  "nombre": "Sabato",
+  "nombre": "Salsipuedes Barrios Cantegril",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "San Cayetano La Divina Providencia",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -631,6 +751,11 @@
  },
  {
   "nombre": "Sobremonte",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Spilimbergo",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -665,6 +790,11 @@
   "veces": 2
  },
  {
+  "nombre": "Villa Forchieri",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Villa Herbera",
   "localidad": "Córdoba",
   "veces": 2
@@ -676,6 +806,11 @@
  },
  {
   "nombre": "Villa Santa Cruz Lago",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Villa Silvina",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -700,7 +835,12 @@
   "veces": 2
  },
  {
-  "nombre": "Los Paraísos",
+  "nombre": "Cantesur",
+  "localidad": "La Calera",
+  "veces": 2
+ },
+ {
+  "nombre": "El Cenizal",
   "localidad": "La Calera",
   "veces": 2
  },
@@ -925,6 +1065,11 @@
   "veces": 1
  },
  {
+  "nombre": "Aires Noreste",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Antena Claro",
   "localidad": "Córdoba",
   "veces": 1
@@ -940,7 +1085,17 @@
   "veces": 1
  },
  {
+  "nombre": "Calina",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Campillo",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Campo Flores",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1015,6 +1170,11 @@
   "veces": 1
  },
  {
+  "nombre": "Estancia Eustaquia",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Estancia La Granadilla",
   "localidad": "Córdoba",
   "veces": 1
@@ -1051,6 +1211,11 @@
  },
  {
   "nombre": "La Ernestina",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "La Florida",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1095,6 +1260,11 @@
   "veces": 1
  },
  {
+  "nombre": "Localidad La Falda",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Localidades Cuesta Blanca",
   "localidad": "Córdoba",
   "veces": 1
@@ -1110,7 +1280,7 @@
   "veces": 1
  },
  {
-  "nombre": "Localidades Rio Ceballos",
+  "nombre": "Localidades Unquillo",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1141,6 +1311,11 @@
  },
  {
   "nombre": "Los Mistoles",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Los Socavones",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1225,12 +1400,22 @@
   "veces": 1
  },
  {
+  "nombre": "Rio Ceballos Barrios Las Corzuelas",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Rio San Jose",
   "localidad": "Córdoba",
   "veces": 1
  },
  {
   "nombre": "Roque Saenz Pena",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Ruta N 9 Norte",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1246,6 +1431,11 @@
  },
  {
   "nombre": "Santa Catalina",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Soles Serranos",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1430,6 +1620,11 @@
   "veces": 1
  },
  {
+  "nombre": "Cantera Cantesur",
+  "localidad": "La Calera",
+  "veces": 1
+ },
+ {
   "nombre": "Cinco Lomas",
   "localidad": "La Calera",
   "veces": 1
@@ -1470,6 +1665,16 @@
   "veces": 1
  },
  {
+  "nombre": "Valle del Sol",
+  "localidad": "La Calera",
+  "veces": 1
+ },
+ {
+  "nombre": "Vistas de La Deseada",
+  "localidad": "La Calera",
+  "veces": 1
+ },
+ {
   "nombre": "Aeródromo",
   "localidad": "La Cumbre",
   "veces": 1
@@ -1481,6 +1686,11 @@
  },
  {
   "nombre": "El Rosario",
+  "localidad": "La Cumbre",
+  "veces": 1
+ },
+ {
+  "nombre": "Malvinas Argentinas",
   "localidad": "La Cumbre",
   "veces": 1
  },
@@ -1532,6 +1742,11 @@
  {
   "nombre": "Suroeste",
   "localidad": "Marcos Juárez",
+  "veces": 1
+ },
+ {
+  "nombre": "San Jorge",
+  "localidad": "Molinari",
   "veces": 1
  },
  {
@@ -1855,6 +2070,11 @@
   "veces": 1
  },
  {
+  "nombre": "Balcones Playa de Oro",
+  "localidad": "Villa Carlos Paz",
+  "veces": 1
+ },
+ {
   "nombre": "Carlos Paz 1",
   "localidad": "Villa Carlos Paz",
   "veces": 1
@@ -1885,6 +2105,11 @@
   "veces": 1
  },
  {
+  "nombre": "La Arbolada",
+  "localidad": "Villa Carlos Paz",
+  "veces": 1
+ },
+ {
   "nombre": "Pje",
   "localidad": "Villa Carlos Paz",
   "veces": 1
@@ -1900,7 +2125,17 @@
   "veces": 1
  },
  {
+  "nombre": "Solares",
+  "localidad": "Villa Carlos Paz",
+  "veces": 1
+ },
+ {
   "nombre": "Sorrentino",
+  "localidad": "Villa Carlos Paz",
+  "veces": 1
+ },
+ {
+  "nombre": "Tierra Alta",
   "localidad": "Villa Carlos Paz",
   "veces": 1
  },
