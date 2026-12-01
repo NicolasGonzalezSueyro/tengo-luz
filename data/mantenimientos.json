@@ -21761,7 +21761,7 @@
     "hasta": "06:45",
     "zona": "Sector comprendido por curva de la S, Campo Becerra, Almacenes Becerra y Cooperativa Anisacate.",
     "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/11/30/cortes-de-luz-de-epec-para-este-martes-en-cordoba-los-barrios-y-localidades-afectadas/",
     "barrios": [],
     "zonas": [
       "Anisacate"
@@ -21772,13 +21772,13 @@
     ]
   },
   {
-    "localidad": "Villa Maria",
+    "localidad": "Villa María",
     "fecha": "2026-12-01",
     "desde": "07:00",
     "hasta": "10:00",
     "zona": "Sector comprendido por Aeropuerto y Salida Ruta 158 San Francisco.",
     "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/11/30/cortes-de-luz-de-epec-para-este-martes-en-cordoba-los-barrios-y-localidades-afectadas/",
     "barrios": [],
     "zonas": [
       "Villa María"
@@ -21795,36 +21795,12 @@
     "hasta": "13:30",
     "zona": "Barrio Almirante Brown, en forma parcial.",
     "afectacion": "parcial",
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/11/30/cortes-de-luz-de-epec-para-este-martes-en-cordoba-los-barrios-y-localidades-afectadas/",
     "barrios": [
       "Almirante Brown"
     ],
     "zonas": [],
     "sinUbicar": []
-  },
-  {
-    "localidad": "Villa Carlos Paz",
-    "fecha": "2026-12-01",
-    "desde": "07:40",
-    "hasta": "11:30",
-    "zona": "Barrios Solares, Playa de Oro, Balcones Playa de Oro, Solares Ensenadas y El Canal.",
-    "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
-    "barrios": [
-      "Playas de Oro (Villa Carlos Paz)",
-      "Solares de las Ensenadas (Villa Carlos Paz)",
-      "El Canal (Villa Carlos Paz)"
-    ],
-    "zonas": [
-      "Villa Carlos Paz"
-    ],
-    "sinUbicar": [
-      "solares",
-      "balcones playa oro"
-    ],
-    "parciales": [
-      "Villa Carlos Paz"
-    ]
   },
   {
     "localidad": "Córdoba",
@@ -21833,7 +21809,7 @@
     "hasta": "11:00",
     "zona": "Barrio Las Huertillas, en forma parcial.",
     "afectacion": "parcial",
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/11/30/cortes-de-luz-de-epec-para-este-martes-en-cordoba-los-barrios-y-localidades-afectadas/",
     "barrios": [
       "Las Huertillas"
     ],
@@ -21847,7 +21823,7 @@
     "hasta": "11:30",
     "zona": "Barrios Tranviarios y Las Dalias, en forma parcial.",
     "afectacion": "parcial",
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/11/30/cortes-de-luz-de-epec-para-este-martes-en-cordoba-los-barrios-y-localidades-afectadas/",
     "barrios": [
       "Tranviarios",
       "Las Dalias"
@@ -21862,7 +21838,7 @@
     "hasta": "09:15",
     "zona": "Sector comprendido por curva de la S, Campo Becerra, Almacenes Becerra y Cooperativa Anisacate.",
     "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/11/30/cortes-de-luz-de-epec-para-este-martes-en-cordoba-los-barrios-y-localidades-afectadas/",
     "barrios": [],
     "zonas": [
       "Anisacate"
@@ -21879,7 +21855,7 @@
     "hasta": "17:30",
     "zona": "Barrios Poeta Lugones, Las Magnolias y Alto Verde, en forma parcial.",
     "afectacion": "parcial",
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/11/30/cortes-de-luz-de-epec-para-este-martes-en-cordoba-los-barrios-y-localidades-afectadas/",
     "barrios": [
       "Poeta Lugones",
       "Las Magnolias",
@@ -21895,7 +21871,7 @@
     "hasta": "17:30",
     "zona": "Barrios Las Malvinas, José Muñoz y La Cuesta.",
     "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/11/30/cortes-de-luz-de-epec-para-este-martes-en-cordoba-los-barrios-y-localidades-afectadas/",
     "barrios": [
       "Malvinas (Villa Carlos Paz)",
       "José Muñoz (Villa Carlos Paz)",
