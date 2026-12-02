@@ -21886,39 +21886,24 @@
     ]
   },
   {
-    "localidad": "Huerta Grande",
+    "localidad": "Córdoba",
     "fecha": "2026-12-02",
     "desde": "06:30",
     "hasta": "09:30",
-    "zona": "barrio El Cóndor.",
+    "zona": "Localidad de La Falda: zona de Hotel El Nogal y Línea Vieja. Localidad de Huerta Grande: barrio El Cóndor.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/01/cortes-de-luz-de-epec-para-este-miercoles-en-cordoba-los-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [],
     "zonas": [
+      "La Falda",
       "Huerta Grande"
     ],
     "sinUbicar": [
       "el condor"
     ],
     "parciales": [
+      "La Falda",
       "Huerta Grande"
-    ]
-  },
-  {
-    "localidad": "La Falda",
-    "fecha": "2026-12-02",
-    "desde": "06:30",
-    "hasta": "09:30",
-    "zona": "zona de Hotel El Nogal y Línea Vieja",
-    "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/01/cortes-de-luz-de-epec-para-este-miercoles-en-cordoba-los-barrios-y-localidades-afectadas/",
-    "barrios": [],
-    "zonas": [
-      "La Falda"
-    ],
-    "sinUbicar": [],
-    "parciales": [
-      "La Falda"
     ]
   },
   {
@@ -21928,7 +21913,7 @@
     "hasta": "11:00",
     "zona": "barrio Roca, Edificio España (España 70).",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/01/cortes-de-luz-de-epec-para-este-miercoles-en-cordoba-los-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [
       "Roca (San Francisco)"
     ],
@@ -21949,7 +21934,7 @@
     "hasta": "09:30",
     "zona": "barrio San Jorge.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/01/cortes-de-luz-de-epec-para-este-miercoles-en-cordoba-los-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [],
     "zonas": [
       "Molinari"
@@ -21966,9 +21951,9 @@
     "fecha": "2026-12-02",
     "desde": "08:00",
     "hasta": "11:00",
-    "zona": ". Barrio Alta Córdoba, en forma parcial.",
+    "zona": "Barrio Alta Córdoba, en forma parcial.",
     "afectacion": "parcial",
-    "fuente": "https://eldoce.tv/actualidad/2026/12/01/cortes-de-luz-de-epec-para-este-miercoles-en-cordoba-los-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [
       "Alta Córdoba"
     ],
@@ -21982,7 +21967,7 @@
     "hasta": "11:15",
     "zona": "Localidades de Villa Carlos Paz y San Nicolás: barrios Costa Azul, Tierra Alta y La Arbolada.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/01/cortes-de-luz-de-epec-para-este-miercoles-en-cordoba-los-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [
       "Costa Azul (Villa Carlos Paz)"
     ],
@@ -22002,9 +21987,9 @@
     "fecha": "2026-12-02",
     "desde": "08:00",
     "hasta": "08:30",
-    "zona": "Sector comprendido por Falta del Cañete, Derivación Villa Sakura, Campo Ternasky, Campo Rossi, Loteo Los Encantos, Colegio Falda del Carmen, Camino Viejo Autódromo y Chediack S.A.I.C.A. “Base Córdoba”.",
+    "zona": "Sector comprendido por Falta del Cañete, Derivación Villa Sakura, Campo Ternasky, Campo Rossi, Loteo Los Encantos, Colegio Falda del Carmen, Camino Viejo Autódromo y Chediack S.A.I.C.A. \"Base Córdoba\".",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/01/cortes-de-luz-de-epec-para-este-miercoles-en-cordoba-los-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [],
     "zonas": [
       "Falda del Carmen"
@@ -22019,9 +22004,9 @@
     "fecha": "2026-12-02",
     "desde": "10:30",
     "hasta": "11:00",
-    "zona": "Sector comprendido por Falta del Cañete, Derivación Villa Sakura, Campo Ternasky, Campo Rossi, Loteo Los Encantos, Colegio Falda del Carmen, Camino Viejo Autódromo y Chediack S.A.I.C.A. “Base Córdoba”.",
+    "zona": "Sector comprendido por Falta del Cañete, Derivación Villa Sakura, Campo Ternasky, Campo Rossi, Loteo Los Encantos, Colegio Falda del Carmen, Camino Viejo Autódromo y Chediack S.A.I.C.A. \"Base Córdoba\".",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/01/cortes-de-luz-de-epec-para-este-miercoles-en-cordoba-los-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [],
     "zonas": [
       "Falda del Carmen"
@@ -22038,7 +22023,7 @@
     "hasta": "16:00",
     "zona": "Sector comprendido por calles Remedios de Escalada, Leandro N. Alem, Corrientes, Chaco, León XIII, Buenos Aires y Tucumán.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/01/cortes-de-luz-de-epec-para-este-miercoles-en-cordoba-los-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [],
     "zonas": [
       "Tancacha"
@@ -22141,7 +22126,7 @@
     "hasta": "17:30",
     "zona": "Barrios Sintonía, Argentino, Santa Elena y Malvinas Argentinas.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/01/cortes-de-luz-de-epec-para-este-miercoles-en-cordoba-los-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [
       "Sintonía (La Cumbre)",
       "Argentino (La Cumbre)",
@@ -22561,41 +22546,18 @@
     "fecha": "2026-12-04",
     "desde": "06:30",
     "hasta": "09:30",
-    "zona": "Barrio Cantesur y Cantera Cantesur.",
-    "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
-    "barrios": [],
-    "zonas": [
-      "La Calera"
-    ],
-    "sinUbicar": [
-      "cantesur",
-      "cantera cantesur"
-    ],
-    "parciales": [
-      "La Calera"
-    ]
-  },
-  {
-    "localidad": "La Calera",
-    "fecha": "2026-12-04",
-    "desde": "06:30",
-    "hasta": "07:30",
-    "zona": "Barrios Diquecito, Villa el Diquecito, Cantesur, Valle del Sol, Las Flores, Stoecklin y Dr. Cocca.",
+    "zona": "Barrios Las Flores, Los Paraísos y Stoecklin.",
     "afectacion": null,
     "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [
-      "Villa El Diquecito (La Calera)",
       "Las Flores (La Calera)",
-      "Stoecklin (La Calera)",
-      "Doctor Cocca (La Calera)"
+      "Stoecklin (La Calera)"
     ],
     "zonas": [
       "La Calera"
     ],
     "sinUbicar": [
-      "cantesur",
-      "valle sol"
+      "los paraisos"
     ],
     "parciales": [
       "La Calera"
@@ -22692,6 +22654,20 @@
     ]
   },
   {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-04",
+    "desde": "08:00",
+    "hasta": "11:30",
+    "zona": "Barrio Zepa \"C\", en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Zepa C"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
     "localidad": "Falda del Carmen",
     "fecha": "2026-12-04",
     "desde": "09:00",
@@ -22752,22 +22728,95 @@
     ]
   },
   {
+    "localidad": "Villa Maria",
+    "fecha": "2026-12-04",
+    "desde": "13:00",
+    "hasta": "16:00",
+    "zona": "Barrio Centro Norte, entre calles Salta, Chile, Jujuy y Bv. España.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Centro Norte (Villa María)"
+    ],
+    "zonas": [
+      "Villa María"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Villa María"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-04",
+    "desde": "13:30",
+    "hasta": "17:30",
+    "zona": "Zona Rural comprendida por Camino a Montecristo y C. de las Quintas, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "zona rural comprendida por camino a montecristo y c de las quintas"
+    ]
+  },
+  {
+    "localidad": "Marcos Juarez",
+    "fecha": "2026-12-05",
+    "desde": "05:30",
+    "hasta": "08:30",
+    "zona": "Sector comprendido por calles Fuerza Aérea Argentina, Cabo Bussano, Av. Circunvalación Este y Belgrano Este.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Marcos Juárez"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Marcos Juárez"
+    ]
+  },
+  {
     "localidad": "La Calera",
     "fecha": "2026-12-05",
     "desde": "06:30",
     "hasta": "09:30",
-    "zona": "Barrios Las Flores, Los Paraísos y Stoecklin.",
+    "zona": "Barrio Cantesur y Cantera Cantesur.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "La Calera"
+    ],
+    "sinUbicar": [
+      "cantesur",
+      "cantera cantesur"
+    ],
+    "parciales": [
+      "La Calera"
+    ]
+  },
+  {
+    "localidad": "La Calera",
+    "fecha": "2026-12-05",
+    "desde": "06:30",
+    "hasta": "07:30",
+    "zona": "Barrios Diquecito, Villa el Diquecito, Cantesur, Valle del Sol, Las Flores, Stoecklin y Dr. Cocca.",
     "afectacion": null,
     "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [
+      "Villa El Diquecito (La Calera)",
       "Las Flores (La Calera)",
-      "Stoecklin (La Calera)"
+      "Stoecklin (La Calera)",
+      "Doctor Cocca (La Calera)"
     ],
     "zonas": [
       "La Calera"
     ],
     "sinUbicar": [
-      "los paraisos"
+      "cantesur",
+      "valle sol"
     ],
     "parciales": [
       "La Calera"

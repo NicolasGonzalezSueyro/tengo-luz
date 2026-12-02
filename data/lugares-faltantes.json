@@ -230,11 +230,6 @@
   "veces": 3
  },
  {
-  "nombre": "El Condor",
-  "localidad": "Huerta Grande",
-  "veces": 3
- },
- {
   "nombre": "Los Paraísos",
   "localidad": "La Calera",
   "veces": 3
@@ -830,6 +825,11 @@
   "veces": 2
  },
  {
+  "nombre": "El Condor",
+  "localidad": "Huerta Grande",
+  "veces": 2
+ },
+ {
   "nombre": "Calpivan",
   "localidad": "La Calera",
   "veces": 2
@@ -1256,6 +1256,11 @@
  },
  {
   "nombre": "Las Penas",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Localidad La Falda",
   "localidad": "Córdoba",
   "veces": 1
  },
