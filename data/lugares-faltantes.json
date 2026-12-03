@@ -15,6 +15,11 @@
   "veces": 6
  },
  {
+  "nombre": "El Caracol",
+  "localidad": "Río Ceballos",
+  "veces": 6
+ },
+ {
   "nombre": "Libertador San Martín",
   "localidad": "Río Ceballos",
   "veces": 6
@@ -35,7 +40,7 @@
   "veces": 5
  },
  {
-  "nombre": "El Caracol",
+  "nombre": "Cantegril",
   "localidad": "Río Ceballos",
   "veces": 5
  },
@@ -66,11 +71,6 @@
  },
  {
   "nombre": "Localidades Pueblo Italiano",
-  "localidad": "Córdoba",
-  "veces": 4
- },
- {
-  "nombre": "Progreso",
   "localidad": "Córdoba",
   "veces": 4
  },
@@ -111,11 +111,6 @@
  },
  {
   "nombre": "Buena Vista",
-  "localidad": "Río Ceballos",
-  "veces": 4
- },
- {
-  "nombre": "Cantegril",
   "localidad": "Río Ceballos",
   "veces": 4
  },
@@ -220,13 +215,13 @@
   "veces": 3
  },
  {
-  "nombre": "Localidades Rio Ceballos",
+  "nombre": "Mattaldi",
   "localidad": "Córdoba",
   "veces": 3
  },
  {
-  "nombre": "Mattaldi",
-  "localidad": "Córdoba",
+  "nombre": "El Condor",
+  "localidad": "Huerta Grande",
   "veces": 3
  },
  {
@@ -450,11 +445,6 @@
   "veces": 2
  },
  {
-  "nombre": "Ariel",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
   "nombre": "Ascochinga",
   "localidad": "Córdoba",
   "veces": 2
@@ -475,11 +465,6 @@
   "veces": 2
  },
  {
-  "nombre": "Cerro Sol",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
   "nombre": "Charlone",
   "localidad": "Córdoba",
   "veces": 2
@@ -491,16 +476,6 @@
  },
  {
   "nombre": "Comuna San Roque",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
-  "nombre": "Cooperativa Agua Oro",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
-  "nombre": "Cooperativa Horizonte",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -530,22 +505,7 @@
   "veces": 2
  },
  {
-  "nombre": "El Caracol",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
-  "nombre": "El Pueblito Secciones M",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
   "nombre": "El Tachito",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
-  "nombre": "Estancia San Miguel",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -576,11 +536,6 @@
  },
  {
   "nombre": "La Bancaria",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
-  "nombre": "La Colonial",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -650,11 +605,6 @@
   "veces": 2
  },
  {
-  "nombre": "Los Nogales Antena",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
   "nombre": "Los Vascos",
   "localidad": "Córdoba",
   "veces": 2
@@ -700,17 +650,17 @@
   "veces": 2
  },
  {
-  "nombre": "Parque Mi Rincon",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
   "nombre": "Parque Norte",
   "localidad": "Córdoba",
   "veces": 2
  },
  {
   "nombre": "Parque Serrano",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Progreso",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -726,11 +676,6 @@
  },
  {
   "nombre": "Residencial",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
-  "nombre": "Salsipuedes Barrios Cantegril",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -810,11 +755,6 @@
   "veces": 2
  },
  {
-  "nombre": "Villa Silvina",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
   "nombre": "Villa Valeria",
   "localidad": "Córdoba",
   "veces": 2
@@ -822,11 +762,6 @@
  {
   "nombre": "La Toma",
   "localidad": "Cruz del Eje",
-  "veces": 2
- },
- {
-  "nombre": "El Condor",
-  "localidad": "Huerta Grande",
   "veces": 2
  },
  {
@@ -1260,11 +1195,6 @@
   "veces": 1
  },
  {
-  "nombre": "Localidad La Falda",
-  "localidad": "Córdoba",
-  "veces": 1
- },
- {
   "nombre": "Localidades Cuesta Blanca",
   "localidad": "Córdoba",
   "veces": 1
@@ -1276,6 +1206,11 @@
  },
  {
   "nombre": "Localidades General Paz",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Localidades Rio Ceballos",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1411,11 +1346,6 @@
  },
  {
   "nombre": "Roque Saenz Pena",
-  "localidad": "Córdoba",
-  "veces": 1
- },
- {
-  "nombre": "Ruta N 9 Norte",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1815,6 +1745,21 @@
   "veces": 1
  },
  {
+  "nombre": "Cooperativa Agua de Oro",
+  "localidad": "Río Ceballos",
+  "veces": 1
+ },
+ {
+  "nombre": "Cooperativa Horizonte",
+  "localidad": "Río Ceballos",
+  "veces": 1
+ },
+ {
+  "nombre": "El Pueblito Secciones M",
+  "localidad": "Río Ceballos",
+  "veces": 1
+ },
+ {
   "nombre": "IPV Loza",
   "localidad": "Río Ceballos",
   "veces": 1
@@ -1825,12 +1770,27 @@
   "veces": 1
  },
  {
+  "nombre": "La Colonial",
+  "localidad": "Río Ceballos",
+  "veces": 1
+ },
+ {
+  "nombre": "Los Nogales Antena",
+  "localidad": "Río Ceballos",
+  "veces": 1
+ },
+ {
   "nombre": "Parque Atalaya",
   "localidad": "Río Ceballos",
   "veces": 1
  },
  {
   "nombre": "Parque Guerrero",
+  "localidad": "Río Ceballos",
+  "veces": 1
+ },
+ {
+  "nombre": "Progreso",
   "localidad": "Río Ceballos",
   "veces": 1
  },
