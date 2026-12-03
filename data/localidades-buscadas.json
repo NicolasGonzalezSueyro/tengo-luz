@@ -1690,5 +1690,57 @@
   }
  ],
  "san nicolas": [],
- "otros sectores": []
+ "otros sectores": [],
+ "lozada": [
+  {
+   "nombre": "Lozada",
+   "osm": "R9450581",
+   "tipo": "municipality",
+   "rango": 14,
+   "punto": [
+    -64.0955149,
+    -31.6502196
+   ],
+   "departamento": "Santa María"
+  }
+ ],
+ "colonia barge": [
+  {
+   "nombre": "Colonia Barge",
+   "osm": "R5153896",
+   "tipo": "city",
+   "rango": 16,
+   "punto": [
+    -62.6079779,
+    -33.2589027
+   ],
+   "departamento": "Marcos Juárez"
+  }
+ ],
+ "colonia bremen": [
+  {
+   "nombre": "Colonia Bremen",
+   "osm": "R5151296",
+   "tipo": "village",
+   "rango": 16,
+   "punto": [
+    -62.7312782,
+    -33.4642477
+   ],
+   "departamento": "Unión"
+  }
+ ],
+ "falda canete": [
+  {
+   "nombre": "Falda del Cañete",
+   "osm": "N5664379931",
+   "tipo": "village",
+   "rango": 19,
+   "punto": [
+    -64.449749,
+    -31.5269707
+   ],
+   "departamento": "Santa María"
+  }
+ ]
 }

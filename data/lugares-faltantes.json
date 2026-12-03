@@ -15,11 +15,6 @@
   "veces": 6
  },
  {
-  "nombre": "El Caracol",
-  "localidad": "Río Ceballos",
-  "veces": 6
- },
- {
   "nombre": "Libertador San Martín",
   "localidad": "Río Ceballos",
   "veces": 6
@@ -40,7 +35,7 @@
   "veces": 5
  },
  {
-  "nombre": "Cantegril",
+  "nombre": "El Caracol",
   "localidad": "Río Ceballos",
   "veces": 5
  },
@@ -75,6 +70,11 @@
   "veces": 4
  },
  {
+  "nombre": "Progreso",
+  "localidad": "Córdoba",
+  "veces": 4
+ },
+ {
   "nombre": "Sabato",
   "localidad": "Córdoba",
   "veces": 4
@@ -87,6 +87,11 @@
  {
   "nombre": "Villa Aurora",
   "localidad": "Córdoba",
+  "veces": 4
+ },
+ {
+  "nombre": "Los Paraísos",
+  "localidad": "La Calera",
   "veces": 4
  },
  {
@@ -111,6 +116,11 @@
  },
  {
   "nombre": "Buena Vista",
+  "localidad": "Río Ceballos",
+  "veces": 4
+ },
+ {
+  "nombre": "Cantegril",
   "localidad": "Río Ceballos",
   "veces": 4
  },
@@ -190,12 +200,67 @@
   "veces": 4
  },
  {
+  "nombre": "Cantera Carnelutti",
+  "localidad": "Alta Gracia",
+  "veces": 3
+ },
+ {
+  "nombre": "Cantera El Cerrito",
+  "localidad": "Alta Gracia",
+  "veces": 3
+ },
+ {
+  "nombre": "Colonia Evita",
+  "localidad": "Alta Gracia",
+  "veces": 3
+ },
+ {
   "nombre": "Colonia José María Paz",
   "localidad": "Alta Gracia",
   "veces": 3
  },
  {
+  "nombre": "Dalvit",
+  "localidad": "Alta Gracia",
+  "veces": 3
+ },
+ {
+  "nombre": "Estancia Los Nogales",
+  "localidad": "Alta Gracia",
+  "veces": 3
+ },
+ {
   "nombre": "Fogón Gaucho",
+  "localidad": "Alta Gracia",
+  "veces": 3
+ },
+ {
+  "nombre": "Gómez",
+  "localidad": "Alta Gracia",
+  "veces": 3
+ },
+ {
+  "nombre": "Jackson",
+  "localidad": "Alta Gracia",
+  "veces": 3
+ },
+ {
+  "nombre": "La Cautiva",
+  "localidad": "Alta Gracia",
+  "veces": 3
+ },
+ {
+  "nombre": "La Taimada",
+  "localidad": "Alta Gracia",
+  "veces": 3
+ },
+ {
+  "nombre": "Las Tres Marías",
+  "localidad": "Alta Gracia",
+  "veces": 3
+ },
+ {
+  "nombre": "Muscari",
   "localidad": "Alta Gracia",
   "veces": 3
  },
@@ -215,6 +280,11 @@
   "veces": 3
  },
  {
+  "nombre": "Localidades Rio Ceballos",
+  "localidad": "Córdoba",
+  "veces": 3
+ },
+ {
   "nombre": "Mattaldi",
   "localidad": "Córdoba",
   "veces": 3
@@ -222,11 +292,6 @@
  {
   "nombre": "El Condor",
   "localidad": "Huerta Grande",
-  "veces": 3
- },
- {
-  "nombre": "Los Paraísos",
-  "localidad": "La Calera",
   "veces": 3
  },
  {
@@ -360,27 +425,7 @@
   "veces": 2
  },
  {
-  "nombre": "Cantera Carnelutti",
-  "localidad": "Alta Gracia",
-  "veces": 2
- },
- {
-  "nombre": "Cantera El Cerrito",
-  "localidad": "Alta Gracia",
-  "veces": 2
- },
- {
-  "nombre": "Colonia Evita",
-  "localidad": "Alta Gracia",
-  "veces": 2
- },
- {
   "nombre": "COSAG",
-  "localidad": "Alta Gracia",
-  "veces": 2
- },
- {
-  "nombre": "Dalvit",
   "localidad": "Alta Gracia",
   "veces": 2
  },
@@ -390,22 +435,7 @@
   "veces": 2
  },
  {
-  "nombre": "Estancia Los Nogales",
-  "localidad": "Alta Gracia",
-  "veces": 2
- },
- {
-  "nombre": "Gómez",
-  "localidad": "Alta Gracia",
-  "veces": 2
- },
- {
-  "nombre": "Jackson",
-  "localidad": "Alta Gracia",
-  "veces": 2
- },
- {
-  "nombre": "La Cautiva",
+  "nombre": "La Cuyanita",
   "localidad": "Alta Gracia",
   "veces": 2
  },
@@ -415,22 +445,7 @@
   "veces": 2
  },
  {
-  "nombre": "La Taimada",
-  "localidad": "Alta Gracia",
-  "veces": 2
- },
- {
   "nombre": "La Viña",
-  "localidad": "Alta Gracia",
-  "veces": 2
- },
- {
-  "nombre": "Las Tres Marías",
-  "localidad": "Alta Gracia",
-  "veces": 2
- },
- {
-  "nombre": "Muscari",
   "localidad": "Alta Gracia",
   "veces": 2
  },
@@ -441,6 +456,11 @@
  },
  {
   "nombre": "Alto Alegre",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Ariel",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -465,6 +485,11 @@
   "veces": 2
  },
  {
+  "nombre": "Cerro Sol",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Charlone",
   "localidad": "Córdoba",
   "veces": 2
@@ -476,6 +501,16 @@
  },
  {
   "nombre": "Comuna San Roque",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Cooperativa Agua Oro",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Cooperativa Horizonte",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -505,7 +540,22 @@
   "veces": 2
  },
  {
+  "nombre": "El Caracol",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "El Pueblito Secciones M",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "El Tachito",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Estancia San Miguel",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -540,6 +590,11 @@
   "veces": 2
  },
  {
+  "nombre": "La Colonial",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "La Granja",
   "localidad": "Córdoba",
   "veces": 2
@@ -566,6 +621,11 @@
  },
  {
   "nombre": "Localidad Rio Ceballos",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Localidad Saldan Barrios San Francisco",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -601,6 +661,11 @@
  },
  {
   "nombre": "Lomas Zupay",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Los Nogales Antena",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -650,17 +715,17 @@
   "veces": 2
  },
  {
+  "nombre": "Parque Mi Rincon",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Parque Norte",
   "localidad": "Córdoba",
   "veces": 2
  },
  {
   "nombre": "Parque Serrano",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
-  "nombre": "Progreso",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -676,6 +741,11 @@
  },
  {
   "nombre": "Residencial",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Salsipuedes Barrios Cantegril",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -755,6 +825,11 @@
   "veces": 2
  },
  {
+  "nombre": "Villa Silvina",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Villa Valeria",
   "localidad": "Córdoba",
   "veces": 2
@@ -766,11 +841,6 @@
  },
  {
   "nombre": "Calpivan",
-  "localidad": "La Calera",
-  "veces": 2
- },
- {
-  "nombre": "Cantesur",
   "localidad": "La Calera",
   "veces": 2
  },
@@ -797,6 +867,11 @@
  {
   "nombre": "Cuatro Hojas",
   "localidad": "Mendiolaza",
+  "veces": 2
+ },
+ {
+  "nombre": "Malvinas",
+  "localidad": "Pilar",
   "veces": 2
  },
  {
@@ -930,12 +1005,37 @@
   "veces": 2
  },
  {
+  "nombre": "Bueno",
+  "localidad": "Alta Gracia",
+  "veces": 1
+ },
+ {
+  "nombre": "Camping Caracol",
+  "localidad": "Alta Gracia",
+  "veces": 1
+ },
+ {
+  "nombre": "Camping El Diquesito",
+  "localidad": "Alta Gracia",
+  "veces": 1
+ },
+ {
   "nombre": "Campo Tagle",
   "localidad": "Alta Gracia",
   "veces": 1
  },
  {
   "nombre": "Cerro La Colmena",
+  "localidad": "Alta Gracia",
+  "veces": 1
+ },
+ {
+  "nombre": "Cooperativa Rancherita",
+  "localidad": "Alta Gracia",
+  "veces": 1
+ },
+ {
+  "nombre": "Cooperativa Serranita",
   "localidad": "Alta Gracia",
   "veces": 1
  },
@@ -955,12 +1055,17 @@
   "veces": 1
  },
  {
+  "nombre": "Estancia La Paz",
+  "localidad": "Alta Gracia",
+  "veces": 1
+ },
+ {
   "nombre": "Grasso Cremonini",
   "localidad": "Alta Gracia",
   "veces": 1
  },
  {
-  "nombre": "La Cuyanita",
+  "nombre": "La Bolsa",
   "localidad": "Alta Gracia",
   "veces": 1
  },
@@ -975,12 +1080,42 @@
   "veces": 1
  },
  {
+  "nombre": "La Marianita",
+  "localidad": "Alta Gracia",
+  "veces": 1
+ },
+ {
+  "nombre": "Los Aromitos",
+  "localidad": "Alta Gracia",
+  "veces": 1
+ },
+ {
+  "nombre": "Punta Serrana",
+  "localidad": "Alta Gracia",
+  "veces": 1
+ },
+ {
   "nombre": "Radio Sónico",
   "localidad": "Alta Gracia",
   "veces": 1
  },
  {
+  "nombre": "Villa Nazareth",
+  "localidad": "Alta Gracia",
+  "veces": 1
+ },
+ {
+  "nombre": "Centro",
+  "localidad": "Bell Ville",
+  "veces": 1
+ },
+ {
   "nombre": "Solares del Tercero",
+  "localidad": "Bell Ville",
+  "veces": 1
+ },
+ {
+  "nombre": "Zonas Noroeste",
   "localidad": "Bell Ville",
   "veces": 1
  },
@@ -1001,6 +1136,16 @@
  },
  {
   "nombre": "Aires Noreste",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Alto Yapeyu",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Ampliacion Yapeyu",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1060,7 +1205,27 @@
   "veces": 1
  },
  {
+  "nombre": "Club Villa Retiro",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Colectora Norte",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Colonia Barge",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Colonia Bismarck",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Colonia Bremen",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1120,6 +1285,11 @@
   "veces": 1
  },
  {
+  "nombre": "Falda Canete",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Fonavi",
   "localidad": "Córdoba",
   "veces": 1
@@ -1146,6 +1316,11 @@
  },
  {
   "nombre": "La Ernestina",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "La Falda",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1200,6 +1375,11 @@
   "veces": 1
  },
  {
+  "nombre": "Localidades Falda Carmen",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Localidades General Levalle",
   "localidad": "Córdoba",
   "veces": 1
@@ -1210,7 +1390,17 @@
   "veces": 1
  },
  {
-  "nombre": "Localidades Rio Ceballos",
+  "nombre": "Localidades Huerta Grande",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Localidades Laborde",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Localidades Monte Maiz",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1310,6 +1500,11 @@
   "veces": 1
  },
  {
+  "nombre": "Pascanas",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Paso La Pampa",
   "localidad": "Córdoba",
   "veces": 1
@@ -1346,6 +1541,11 @@
  },
  {
   "nombre": "Roque Saenz Pena",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Ruta N 9 Norte",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1396,6 +1596,11 @@
  },
  {
   "nombre": "Villa Walcarde",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Wenceslao Escalante",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1555,6 +1760,11 @@
   "veces": 1
  },
  {
+  "nombre": "Cantesur",
+  "localidad": "La Calera",
+  "veces": 1
+ },
+ {
   "nombre": "Cinco Lomas",
   "localidad": "La Calera",
   "veces": 1
@@ -1655,6 +1865,11 @@
   "veces": 1
  },
  {
+  "nombre": "Cooperativa de Lozada",
+  "localidad": "Lozada",
+  "veces": 1
+ },
+ {
   "nombre": "Portal Este",
   "localidad": "Marcos Juárez",
   "veces": 1
@@ -1735,28 +1950,8 @@
   "veces": 1
  },
  {
-  "nombre": "Malvinas",
-  "localidad": "Pilar",
-  "veces": 1
- },
- {
   "nombre": "Derivación D U A R",
   "localidad": "Potrero de Garay",
-  "veces": 1
- },
- {
-  "nombre": "Cooperativa Agua de Oro",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
-  "nombre": "Cooperativa Horizonte",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
-  "nombre": "El Pueblito Secciones M",
-  "localidad": "Río Ceballos",
   "veces": 1
  },
  {
@@ -1770,27 +1965,12 @@
   "veces": 1
  },
  {
-  "nombre": "La Colonial",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
-  "nombre": "Los Nogales Antena",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
   "nombre": "Parque Atalaya",
   "localidad": "Río Ceballos",
   "veces": 1
  },
  {
   "nombre": "Parque Guerrero",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
-  "nombre": "Progreso",
   "localidad": "Río Ceballos",
   "veces": 1
  },

@@ -22158,13 +22158,13 @@
     ]
   },
   {
-    "localidad": "Villa María",
+    "localidad": "Villa Maria",
     "fecha": "2026-12-03",
     "desde": "06:00",
     "hasta": "06:30",
     "zona": "barrios Bello Horizonte, Malvinas Argentinas, Portal del Sol, San Juan Bautista, San Martín en forma parcial, área comprendida entre calles Brandsen, Buenos Aires, Monteagudo y Prolongación y Bv. Sarmiento, barrio Industrial en forma parcial, área comprendida entre las calles Viedma, Porfirio Seppey, Piedras, Av. Presidente Perón y San Justo en forma parcial, área comprendida entre las calles Ramos Mejía, Porfirio Seppey, Piedras y Av. Presidente Perón.",
     "afectacion": "parcial",
-    "fuente": "https://eldoce.tv/actualidad/2026/12/02/cortes-de-luz-de-epec-para-este-jueves-en-cordoba-los-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [
       "Bello Horizonte (Villa María)",
       "Malvinas Argentinas (Villa María)",
@@ -22178,96 +22178,6 @@
     "sinUbicar": [],
     "parciales": [
       "Villa María"
-    ],
-    "sector": [
-      [
-        -63.23178,
-        -32.40344
-      ],
-      [
-        -63.23172,
-        -32.40362
-      ],
-      [
-        -63.2262,
-        -32.41857
-      ],
-      [
-        -63.22604,
-        -32.4187
-      ],
-      [
-        -63.22345,
-        -32.41958
-      ],
-      [
-        -63.22315,
-        -32.41967
-      ],
-      [
-        -63.22294,
-        -32.41972
-      ],
-      [
-        -63.22071,
-        -32.42015
-      ],
-      [
-        -63.2205,
-        -32.4201
-      ],
-      [
-        -63.22034,
-        -32.41997
-      ],
-      [
-        -63.21909,
-        -32.41705
-      ],
-      [
-        -63.21903,
-        -32.41687
-      ],
-      [
-        -63.21777,
-        -32.40587
-      ],
-      [
-        -63.21783,
-        -32.40569
-      ],
-      [
-        -63.22401,
-        -32.39872
-      ],
-      [
-        -63.22417,
-        -32.39859
-      ],
-      [
-        -63.22438,
-        -32.39854
-      ],
-      [
-        -63.22459,
-        -32.39859
-      ],
-      [
-        -63.22716,
-        -32.40019
-      ],
-      [
-        -63.23156,
-        -32.40313
-      ],
-      [
-        -63.23172,
-        -32.40326
-      ],
-      [
-        -63.23178,
-        -32.40344
-      ]
     ]
   },
   {
@@ -22277,7 +22187,7 @@
     "hasta": "06:15",
     "zona": "Barrios Industrial, Stoecklin y El Cenizal.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/02/cortes-de-luz-de-epec-para-este-jueves-en-cordoba-los-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [
       "Industrial (La Calera)",
       "Stoecklin (La Calera)"
@@ -22299,7 +22209,7 @@
     "hasta": "07:30",
     "zona": "Barrios Los Prados 1, Los Prados 2, La Estanzuela 2, Jardines de la Estanzuela y Terrazas de la Estanzuela.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/02/cortes-de-luz-de-epec-para-este-jueves-en-cordoba-los-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [
       "Los Prados II (La Calera)",
       "La Estanzuela (La Calera)",
@@ -22317,13 +22227,13 @@
     ]
   },
   {
-    "localidad": "San francisco del Chañar",
+    "localidad": "San Francisco del Chañar",
     "fecha": "2026-12-03",
     "desde": "06:00",
     "hasta": "09:00",
     "zona": "Sector comprendido por Nuevo Parque Solar.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/02/cortes-de-luz-de-epec-para-este-jueves-en-cordoba-los-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [],
     "zonas": [
       "San Francisco del Chañar"
@@ -22340,7 +22250,7 @@
     "hasta": "09:30",
     "zona": "Barrio Las Mercedes y sector comprendido por YPF Salsipuedes.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/02/cortes-de-luz-de-epec-para-este-jueves-en-cordoba-los-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [
       "Las Mercedes (Salsipuedes)"
     ],
@@ -22353,13 +22263,13 @@
     ]
   },
   {
-    "localidad": "Pescanas",
+    "localidad": "Pascanas",
     "fecha": "2026-12-03",
     "desde": "06:30",
     "hasta": "06:45",
     "zona": "Localidad de Pascanas.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/02/cortes-de-luz-de-epec-para-este-jueves-en-cordoba-los-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [],
     "zonas": [
       "Pascanas"
@@ -22367,92 +22277,13 @@
     "sinUbicar": []
   },
   {
-    "localidad": "Saldan",
-    "fecha": "2026-12-03",
-    "desde": "07:00",
-    "hasta": "09:00",
-    "zona": "Barrios Portón de Piedra, Luis de Tejeda, Villa Saldán, Ernesto Guevara, Jardín de Epicuro y Centro.",
-    "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/02/cortes-de-luz-de-epec-para-este-jueves-en-cordoba-los-barrios-y-localidades-afectadas/",
-    "barrios": [
-      "Portón de Piedra (Saldán)",
-      "Luis de Tejeda (Saldán)",
-      "Saldán",
-      "Ernesto Guevara (Saldán)",
-      "Jardín de Epicuro (Saldán)",
-      "Saldán Centro (Saldán)"
-    ],
-    "zonas": [
-      "Saldán"
-    ],
-    "sinUbicar": [],
-    "parciales": [
-      "Saldán"
-    ]
-  },
-  {
-    "localidad": "La Calera",
-    "fecha": "2026-12-03",
-    "desde": "07:15",
-    "hasta": "07:30",
-    "zona": "Barrios Industrial, Stoecklin y El Cenizal.",
-    "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/02/cortes-de-luz-de-epec-para-este-jueves-en-cordoba-los-barrios-y-localidades-afectadas/",
-    "barrios": [
-      "Industrial (La Calera)",
-      "Stoecklin (La Calera)"
-    ],
-    "zonas": [
-      "La Calera"
-    ],
-    "sinUbicar": [
-      "el cenizal"
-    ],
-    "parciales": [
-      "La Calera"
-    ]
-  },
-  {
     "localidad": "Córdoba",
     "fecha": "2026-12-03",
-    "desde": "08:30",
-    "hasta": "12:30",
-    "zona": "barrio Los Socavones en forma parcial.",
-    "afectacion": "parcial",
-    "fuente": "https://eldoce.tv/actualidad/2026/12/02/cortes-de-luz-de-epec-para-este-jueves-en-cordoba-los-barrios-y-localidades-afectadas/",
-    "barrios": [],
-    "zonas": [],
-    "sinUbicar": [
-      "los socavones"
-    ]
-  },
-  {
-    "localidad": "La Calera",
-    "fecha": "2026-12-03",
-    "desde": "08:30",
-    "hasta": "11:30",
-    "zona": "barrio Vistas de La Deseada en forma parcial.",
-    "afectacion": "parcial",
-    "fuente": "https://eldoce.tv/actualidad/2026/12/02/cortes-de-luz-de-epec-para-este-jueves-en-cordoba-los-barrios-y-localidades-afectadas/",
-    "barrios": [],
-    "zonas": [
-      "La Calera"
-    ],
-    "sinUbicar": [
-      "vistas la deseada"
-    ],
-    "parciales": [
-      "La Calera"
-    ]
-  },
-  {
-    "localidad": "Otros sectores",
-    "fecha": "2026-12-03",
-    "desde": "09:15",
-    "hasta": "09:30",
+    "desde": "06:30",
+    "hasta": "06:45",
     "zona": "Localidades de Río Ceballos y Salsipuedes: barrios Cantegril, Cooperativa Horizonte, El Caracol, Estancia San Miguel, Parque Mi Rincón, Villa Silvina, Las Mercedes, El Bosque, Los Nogales Antena, Progreso, Villa Sol, Ariel, La Colonial, El Sauce, Bella Vista, El Talita, Cerro del Sol, El Pueblito Secciones M, H, J y G, y Cooperativa Agua de Oro.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/02/cortes-de-luz-de-epec-para-este-jueves-en-cordoba-los-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [
       "Estancia San Miguel (Salsipuedes)",
       "Parque Mi Rincon (Salsipuedes)",
@@ -22484,6 +22315,352 @@
     "parciales": [
       "Río Ceballos",
       "Salsipuedes"
+    ]
+  },
+  {
+    "localidad": "Saldan",
+    "fecha": "2026-12-03",
+    "desde": "07:00",
+    "hasta": "09:00",
+    "zona": "Barrios Portón de Piedra, Luis de Tejeda, Villa Saldán, Ernesto Guevara, Jardín de Epicuro y Centro.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Portón de Piedra (Saldán)",
+      "Luis de Tejeda (Saldán)",
+      "Saldán",
+      "Ernesto Guevara (Saldán)",
+      "Jardín de Epicuro (Saldán)",
+      "Saldán Centro (Saldán)"
+    ],
+    "zonas": [
+      "Saldán"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Saldán"
+    ]
+  },
+  {
+    "localidad": "La Calera",
+    "fecha": "2026-12-03",
+    "desde": "07:15",
+    "hasta": "07:30",
+    "zona": "Barrios Industrial, Stoecklin y El Cenizal.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Industrial (La Calera)",
+      "Stoecklin (La Calera)"
+    ],
+    "zonas": [
+      "La Calera"
+    ],
+    "sinUbicar": [
+      "el cenizal"
+    ],
+    "parciales": [
+      "La Calera"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-03",
+    "desde": "07:30",
+    "hasta": "13:30",
+    "zona": "Ruta N° 9 Norte, desde el km 723 en adelante, en forma total.",
+    "afectacion": "total",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "desde el km 723 en adelante",
+      "ruta n 9 norte"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-03",
+    "desde": "08:30",
+    "hasta": "12:30",
+    "zona": "barrio Los Socavones en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "los socavones"
+    ]
+  },
+  {
+    "localidad": "La Calera",
+    "fecha": "2026-12-03",
+    "desde": "08:30",
+    "hasta": "11:30",
+    "zona": "barrio Vistas de La Deseada en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "La Calera"
+    ],
+    "sinUbicar": [
+      "vistas la deseada"
+    ],
+    "parciales": [
+      "La Calera"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-03",
+    "desde": "09:15",
+    "hasta": "09:30",
+    "zona": "Localidades de Río Ceballos y Salsipuedes: barrios Cantegril, Cooperativa Horizonte, El Caracol, Estancia San Miguel, Parque Mi Rincón, Villa Silvina, Las Mercedes, El Bosque, Los Nogales Antena, Progreso, Villa Sol, Ariel, La Colonial, El Sauce, Bella Vista, El Talita, Cerro del Sol, El Pueblito Secciones M, H, J y G, y Cooperativa Agua de Oro.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Estancia San Miguel (Salsipuedes)",
+      "Parque Mi Rincon (Salsipuedes)",
+      "Villa Silvina (Salsipuedes)",
+      "Las Mercedes (Salsipuedes)",
+      "El Bosque (Salsipuedes)",
+      "Villa Sol (Salsipuedes)",
+      "Ariel (Salsipuedes)",
+      "El Sauce (Salsipuedes)",
+      "Bella Vista (Río Ceballos)",
+      "Bella Vista (Salsipuedes)",
+      "El Talita (Salsipuedes)",
+      "Cerro del Sol (Salsipuedes)"
+    ],
+    "zonas": [
+      "Río Ceballos",
+      "Salsipuedes"
+    ],
+    "sinUbicar": [
+      "cantegril",
+      "cooperativa horizonte",
+      "el caracol",
+      "los nogales antena",
+      "progreso",
+      "la colonial",
+      "el pueblito secciones m",
+      "cooperativa agua oro"
+    ],
+    "parciales": [
+      "Río Ceballos",
+      "Salsipuedes"
+    ]
+  },
+  {
+    "localidad": "Pascanas",
+    "fecha": "2026-12-03",
+    "desde": "13:30",
+    "hasta": "13:45",
+    "zona": "Localidad de Pascanas.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Pascanas"
+    ],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Bell Ville",
+    "fecha": "2026-12-04",
+    "desde": "05:30",
+    "hasta": "06:30",
+    "zona": "Zonas Noroeste y Centro, entre calles Av. Italia, Int. Bujados, Av. Molina, Av. Roldán, Pelegrini, Francisco Tau, Tucumán y Córdoba.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Bell Ville"
+    ],
+    "sinUbicar": [
+      "zonas noroeste",
+      "centro"
+    ],
+    "parciales": [
+      "Bell Ville"
+    ],
+    "sector": [
+      [
+        -62.69597,
+        -32.62915
+      ],
+      [
+        -62.69588,
+        -32.63
+      ],
+      [
+        -62.69567,
+        -32.63067
+      ],
+      [
+        -62.69508,
+        -32.63117
+      ],
+      [
+        -62.69428,
+        -32.63135
+      ],
+      [
+        -62.68981,
+        -32.63169
+      ],
+      [
+        -62.68901,
+        -32.6315
+      ],
+      [
+        -62.68843,
+        -32.63101
+      ],
+      [
+        -62.68821,
+        -32.63034
+      ],
+      [
+        -62.68889,
+        -32.62542
+      ],
+      [
+        -62.6891,
+        -32.62474
+      ],
+      [
+        -62.68969,
+        -32.62425
+      ],
+      [
+        -62.69049,
+        -32.62407
+      ],
+      [
+        -62.69129,
+        -32.62425
+      ],
+      [
+        -62.69187,
+        -32.62474
+      ],
+      [
+        -62.69576,
+        -32.62847
+      ],
+      [
+        -62.69597,
+        -32.62915
+      ]
+    ]
+  },
+  {
+    "localidad": "Ballesteros Sud",
+    "fecha": "2026-12-04",
+    "desde": "06:00",
+    "hasta": "08:00",
+    "zona": "Localidad de Ballesteros Sud.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Ballesteros Sud"
+    ],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Villa Maria",
+    "fecha": "2026-12-04",
+    "desde": "06:30",
+    "hasta": "07:00",
+    "zona": "Barrio Centro, entre calles San Martín, Entre Ríos, 9 de Julio y Buenos Aires.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Centro (Villa María)"
+    ],
+    "zonas": [
+      "Villa María"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Villa María"
+    ],
+    "sector": [
+      [
+        -63.25397,
+        -32.42059
+      ],
+      [
+        -63.25391,
+        -32.42076
+      ],
+      [
+        -63.25375,
+        -32.4209
+      ],
+      [
+        -63.25354,
+        -32.42094
+      ],
+      [
+        -63.25333,
+        -32.4209
+      ],
+      [
+        -63.24157,
+        -32.41345
+      ],
+      [
+        -63.24047,
+        -32.41274
+      ],
+      [
+        -63.24031,
+        -32.41261
+      ],
+      [
+        -63.24025,
+        -32.41243
+      ],
+      [
+        -63.24031,
+        -32.41225
+      ],
+      [
+        -63.24201,
+        -32.41036
+      ],
+      [
+        -63.24217,
+        -32.41023
+      ],
+      [
+        -63.24238,
+        -32.41018
+      ],
+      [
+        -63.24259,
+        -32.41023
+      ],
+      [
+        -63.24367,
+        -32.41093
+      ],
+      [
+        -63.24383,
+        -32.41106
+      ],
+      [
+        -63.25391,
+        -32.42041
+      ],
+      [
+        -63.25397,
+        -32.42059
+      ]
     ]
   },
   {
@@ -22550,6 +22727,21 @@
       "Río Ceballos",
       "Unquillo"
     ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-04",
+    "desde": "06:30",
+    "hasta": "09:30",
+    "zona": "Localidades de Huerta Grande y La Falda.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Huerta Grande",
+      "La Falda"
+    ],
+    "sinUbicar": []
   },
   {
     "localidad": "Córdoba",
@@ -22793,6 +22985,25 @@
     ]
   },
   {
+    "localidad": "Pilar",
+    "fecha": "2026-12-05",
+    "desde": "06:00",
+    "hasta": "07:00",
+    "zona": "Barrio Malvinas y Zona Norte.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Pilar"
+    ],
+    "sinUbicar": [
+      "malvinas"
+    ],
+    "parciales": [
+      "Pilar"
+    ]
+  },
+  {
     "localidad": "La Calera",
     "fecha": "2026-12-05",
     "desde": "06:30",
@@ -22817,25 +23028,320 @@
     "fecha": "2026-12-05",
     "desde": "06:30",
     "hasta": "07:30",
-    "zona": "Barrios Diquecito, Villa el Diquecito, Cantesur, Valle del Sol, Las Flores, Stoecklin y Dr. Cocca.",
+    "zona": "Barrios Diquecito, Villa el Diquecito, Valle del Sol y Dr. Cocca.",
     "afectacion": null,
     "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [
       "Villa El Diquecito (La Calera)",
-      "Las Flores (La Calera)",
-      "Stoecklin (La Calera)",
       "Doctor Cocca (La Calera)"
     ],
     "zonas": [
       "La Calera"
     ],
     "sinUbicar": [
-      "cantesur",
       "valle sol"
     ],
     "parciales": [
       "La Calera"
     ]
+  },
+  {
+    "localidad": "Alta Gracia",
+    "fecha": "2026-12-05",
+    "desde": "06:30",
+    "hasta": "07:00",
+    "zona": "Barrios Don Bosco, Villa Oviedo, La Perla, Crucero Sur, Cantera Carnelutti, Cantera El Cerrito, Las Tres Marías, La Cautiva, La Paisanita, La Taimada, Loteo Dalvit, Colonia Evita, La Isla, Gómez, Estancia Los Nogales, Muscari, Jackson, La Marianita, Estancia La Paz, Loteo Bueno, Punta Serrana, Loteo Alta Gracia, Los Aromos, Villa Nazareth, La Bolsa, Loteo Los Aromitos, Camping El Diquesito, Camping Caracol, Cooperativa Serranita, Cooperativa Rancherita, Sur, Poluyan, Pellegrini, Sierras Hotel, Liniers, La Cuyanita, Liniers de Horizonte, General Bustos y La Hornilla.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Don Bosco (Alta Gracia)",
+      "Villa Oviedo (Alta Gracia)",
+      "La Perla (Alta Gracia)",
+      "Crucero Sur (Alta Gracia)",
+      "La Paisanita (Alta Gracia)",
+      "La Isla (Alta Gracia)",
+      "Alta Gracia",
+      "Villa Los Aromos",
+      "Sur (Alta Gracia)",
+      "Poluyan (Alta Gracia)",
+      "Pellegrini (Alta Gracia)",
+      "Sierras Hotel (Alta Gracia)",
+      "Liniers (Alta Gracia)",
+      "Barrio Liniers II de Horizonte (Alta Gracia)",
+      "General Bustos (Alta Gracia)",
+      "La Hornilla (Alta Gracia)"
+    ],
+    "zonas": [
+      "Alta Gracia"
+    ],
+    "sinUbicar": [
+      "cantera carnelutti",
+      "cantera el cerrito",
+      "las tres marias",
+      "la cautiva",
+      "la taimada",
+      "dalvit",
+      "colonia evita",
+      "gomez",
+      "estancia los nogales",
+      "muscari",
+      "jackson",
+      "la marianita",
+      "estancia la paz",
+      "bueno",
+      "punta serrana",
+      "villa nazareth",
+      "la bolsa",
+      "los aromitos",
+      "camping el diquesito",
+      "camping caracol",
+      "cooperativa serranita",
+      "cooperativa rancherita",
+      "la cuyanita"
+    ],
+    "parciales": [
+      "Alta Gracia"
+    ]
+  },
+  {
+    "localidad": "La Calera",
+    "fecha": "2026-12-05",
+    "desde": "06:30",
+    "hasta": "09:30",
+    "zona": "Barrios Las Flores, Los Paraísos y Stoecklin.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Las Flores (La Calera)",
+      "Stoecklin (La Calera)"
+    ],
+    "zonas": [
+      "La Calera"
+    ],
+    "sinUbicar": [
+      "los paraisos"
+    ],
+    "parciales": [
+      "La Calera"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-05",
+    "desde": "07:30",
+    "hasta": "08:00",
+    "zona": "Localidad de Saldán: barrios San Francisco, Luis de Tejeda y sector comprendido por Club Atlético Belgrano. Córdoba capital: barrios Villa Rivera Indarte, Rincón Bonito y Barrancas de la Rivera.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "San Francisco (Saldán)",
+      "Luis de Tejeda (Saldán)"
+    ],
+    "zonas": [
+      "Saldán"
+    ],
+    "sinUbicar": [
+      "villa rivera indarte",
+      "rincon bonito",
+      "barrancas la rivera"
+    ],
+    "parciales": [
+      "Saldán"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-05",
+    "desde": "08:00",
+    "hasta": "12:00",
+    "zona": "Barrio La Catalina.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "La Catalina"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-05",
+    "desde": "08:00",
+    "hasta": "11:30",
+    "zona": "Barrios San Vicente, Bajo Yapeyú, Yapeyú, Alto Yapeyú y Ampliación Yapeyú, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "San Vicente",
+      "Yapeyú",
+      "Villa Bajo Yapeyú"
+    ],
+    "zonas": [],
+    "sinUbicar": [
+      "alto yapeyu",
+      "ampliacion yapeyu"
+    ]
+  },
+  {
+    "localidad": "Lozada",
+    "fecha": "2026-12-05",
+    "desde": "08:00",
+    "hasta": "11:00",
+    "zona": "Cooperativa de Lozada",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Lozada"
+    ],
+    "sinUbicar": [
+      "cooperativa lozada"
+    ],
+    "parciales": [
+      "Lozada"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-05",
+    "desde": "12:00",
+    "hasta": "12:30",
+    "zona": "Localidad de Saldán: barrios San Francisco, Luis de Tejeda y sector comprendido por Club Atlético Belgrano. Córdoba capital: barrios Villa Rivera Indarte, Rincón Bonito y Barrancas de la Rivera.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "San Francisco (Saldán)",
+      "Luis de Tejeda (Saldán)"
+    ],
+    "zonas": [
+      "Saldán"
+    ],
+    "sinUbicar": [
+      "villa rivera indarte",
+      "rincon bonito",
+      "barrancas la rivera"
+    ],
+    "parciales": [
+      "Saldán"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-05",
+    "desde": "13:30",
+    "hasta": "17:30",
+    "zona": "Barrios Villa Gran Parque, Villa Retiro, Loteo Villa Retiro, Club Villa Retiro y Zona Rural, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Villa Gran Parque",
+      "Villa Retiro"
+    ],
+    "zonas": [],
+    "sinUbicar": [
+      "zona rural",
+      "club villa retiro"
+    ]
+  },
+  {
+    "localidad": "Bell Ville",
+    "fecha": "2026-12-06",
+    "desde": "04:30",
+    "hasta": "09:00",
+    "zona": "Zona Centro, entre calles Pío Angulo, Tucumán, Sáenz Peña y Sarmiento.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Bell Ville"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Bell Ville"
+    ],
+    "sector": [
+      [
+        -62.69424,
+        -32.62875
+      ],
+      [
+        -62.69419,
+        -32.62893
+      ],
+      [
+        -62.69403,
+        -32.62907
+      ],
+      [
+        -62.69382,
+        -32.62911
+      ],
+      [
+        -62.69137,
+        -32.62886
+      ],
+      [
+        -62.69116,
+        -32.62881
+      ],
+      [
+        -62.691,
+        -32.62868
+      ],
+      [
+        -62.69095,
+        -32.6285
+      ],
+      [
+        -62.691,
+        -32.62832
+      ],
+      [
+        -62.69116,
+        -32.62819
+      ],
+      [
+        -62.69137,
+        -32.62814
+      ],
+      [
+        -62.69287,
+        -32.62824
+      ],
+      [
+        -62.69382,
+        -32.6284
+      ],
+      [
+        -62.69403,
+        -32.62844
+      ],
+      [
+        -62.69419,
+        -32.62858
+      ],
+      [
+        -62.69424,
+        -32.62875
+      ]
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-06",
+    "desde": "05:00",
+    "hasta": "08:00",
+    "zona": "Localidades de Monte Maíz, Colonia Bismarck, Colonia Barge y Colonia Bremen.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Monte Maíz",
+      "Colonia Bismarck",
+      "Colonia Barge",
+      "Colonia Bremen"
+    ],
+    "sinUbicar": []
   },
   {
     "localidad": "Villa Maria",
@@ -22876,6 +23382,36 @@
     ]
   },
   {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-06",
+    "desde": "07:00",
+    "hasta": "11:00",
+    "zona": "Sector comprendido por calles Obispo Trejo, Laprida e Hipólito Yrigoyen, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "sector comprendido por calles obispo trejo laprida e hipolito yrigoyen"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-06",
+    "desde": "08:30",
+    "hasta": "12:30",
+    "zona": "Barrios Ameghino Norte, San Roque y Villa Adela, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Ameghino Norte",
+      "Residencial San Roque",
+      "Villa Adela"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
     "localidad": "Villa Maria",
     "fecha": "2026-12-06",
     "desde": "10:15",
@@ -22892,6 +23428,165 @@
     "sinUbicar": [],
     "parciales": [
       "Villa María"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-07",
+    "desde": "07:30",
+    "hasta": "11:30",
+    "zona": "Barrios Ipona, Jardín y San Fernando, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Iponá",
+      "Jardín",
+      "San Fernando"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-07",
+    "desde": "08:30",
+    "hasta": "11:30",
+    "zona": "Barrios Bajada de Piedra, Campo La Rivera, Maldonado y Muller, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Bajada de Piedra",
+      "Maldonado",
+      "Müller",
+      "Campo de la Ribera"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-07",
+    "desde": "09:00",
+    "hasta": "13:00",
+    "zona": "Sector comprendido por calles M. Fragueiro, Urquiza, Humberto 1º y Av. Costanera Sur, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "sector comprendido por calles m fragueiro urquiza humberto 1 y av costanera sur"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-08",
+    "desde": "07:30",
+    "hasta": "11:30",
+    "zona": "Barrios Cabildo y Santa Isabel 2, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Cabildo",
+      "Santa Isabel 2ª Sección"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-08",
+    "desde": "08:00",
+    "hasta": "11:30",
+    "zona": "Barrios Parque Corema, San Marcelo, Villa Los Ángeles y Villa Centenario, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Parque Corema",
+      "San Marcelo",
+      "Villa Los Ángeles",
+      "Villa Centenario"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-08",
+    "desde": "09:00",
+    "hasta": "13:00",
+    "zona": "Sector comprendido por calles 9 de Julio, Dean Funes, Santa Fe y El Chaco, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "sector comprendido por calles 9 de julio dean funes santa fe y el chaco"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-08",
+    "desde": "13:30",
+    "hasta": "17:30",
+    "zona": "Barrios Las Rosas, Bajo Palermo, Escobar y Ombú, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Las Rosas",
+      "Bajo Palermo",
+      "Escobar",
+      "Ombú"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-09",
+    "desde": "07:00",
+    "hasta": "07:15",
+    "zona": "Localidades de Laborde, Pascanas y Wenceslao Escalante.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde",
+      "Pascanas",
+      "Wenceslao Escalante"
+    ],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-09",
+    "desde": "14:00",
+    "hasta": "17:00",
+    "zona": "Barrio Alta Córdoba, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Alta Córdoba"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-10",
+    "desde": "08:00",
+    "hasta": "10:00",
+    "zona": "Localidades de Falda del Carmen y Falda del Cañete: sector comprendido por Derivación Villa Sakura, Campo Ternasky, Campo Rossi, Loteo Los Encantos, Colegio Falda del Carmen, Camino Viejo Autódromo y Chediack S.A.I.C.A. \"Base Córdoba\".",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Falda del Carmen",
+      "Falda del Cañete"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Falda del Carmen",
+      "Falda del Cañete"
     ]
   }
 ]
