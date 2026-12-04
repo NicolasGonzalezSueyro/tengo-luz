@@ -275,7 +275,17 @@
   "veces": 3
  },
  {
+  "nombre": "Localidades Laborde",
+  "localidad": "Córdoba",
+  "veces": 3
+ },
+ {
   "nombre": "Mattaldi",
+  "localidad": "Córdoba",
+  "veces": 3
+ },
+ {
+  "nombre": "Pascanas",
   "localidad": "Córdoba",
   "veces": 3
  },
@@ -770,6 +780,11 @@
   "veces": 2
  },
  {
+  "nombre": "W Escalante",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "La Toma",
   "localidad": "Cruz del Eje",
   "veces": 2
@@ -1085,6 +1100,11 @@
   "veces": 1
  },
  {
+  "nombre": "Angelelli",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Antena Claro",
   "localidad": "Córdoba",
   "veces": 1
@@ -1330,11 +1350,6 @@
   "veces": 1
  },
  {
-  "nombre": "Localidades Laborde",
-  "localidad": "Córdoba",
-  "veces": 1
- },
- {
   "nombre": "Localidades Monte Maiz",
   "localidad": "Córdoba",
   "veces": 1
@@ -1436,11 +1451,6 @@
  },
  {
   "nombre": "Parque Las Rosas",
-  "localidad": "Córdoba",
-  "veces": 1
- },
- {
-  "nombre": "Pascanas",
   "localidad": "Córdoba",
   "veces": 1
  },

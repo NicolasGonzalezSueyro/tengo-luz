@@ -23287,6 +23287,21 @@
     "localidad": "Córdoba",
     "fecha": "2026-12-06",
     "desde": "05:00",
+    "hasta": "05:15",
+    "zona": "Localidades de Laborde, Pascanas y W. Escalante.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde",
+      "Pascanas"
+    ],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-06",
+    "desde": "05:00",
     "hasta": "08:00",
     "zona": "Localidades de Monte Maíz, Colonia Bismarck, Colonia Barge y Colonia Bremen.",
     "afectacion": null,
@@ -23386,6 +23401,21 @@
     "parciales": [
       "Villa María"
     ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-07",
+    "desde": "06:30",
+    "hasta": "06:45",
+    "zona": "Localidades de Laborde, Pascanas y W. Escalante.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde",
+      "Pascanas"
+    ],
+    "sinUbicar": []
   },
   {
     "localidad": "Córdoba",
@@ -23529,6 +23559,52 @@
   },
   {
     "localidad": "Córdoba",
+    "fecha": "2026-12-09",
+    "desde": "14:00",
+    "hasta": "16:00",
+    "zona": "Barrio Villa Corina, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Villa Corina"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-10",
+    "desde": "07:30",
+    "hasta": "11:30",
+    "zona": "Barrio Alta Córdoba, entre calles Jerónimo Luis de Cabrera, Bedoya, Sucre y Av. Roque Sáenz Peña, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Alta Córdoba"
+    ],
+    "zonas": [],
+    "sinUbicar": [
+      "entre calles jeronimo luis de cabrera bedoya sucre y av roque saenz pena"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-10",
+    "desde": "08:00",
+    "hasta": "11:30",
+    "zona": "Barrios Acosta, Renacimiento y Colonia Lola, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Acosta",
+      "Renacimiento",
+      "Colonia Lola"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
     "fecha": "2026-12-10",
     "desde": "08:00",
     "hasta": "10:00",
@@ -23545,5 +23621,33 @@
       "Falda del Carmen",
       "Falda del Cañete"
     ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-10",
+    "desde": "08:30",
+    "hasta": "12:30",
+    "zona": "Barrio Angelelli, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "angelelli"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-10",
+    "desde": "14:00",
+    "hasta": "16:00",
+    "zona": "Barrio Villa Esquiú, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Villa Esquiú"
+    ],
+    "zonas": [],
+    "sinUbicar": []
   }
 ]
