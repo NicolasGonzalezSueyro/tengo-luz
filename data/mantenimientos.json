@@ -23465,6 +23465,184 @@
     ]
   },
   {
+    "localidad": "San Francisco",
+    "fecha": "2026-12-08",
+    "desde": "07:00",
+    "hasta": "08:00",
+    "zona": "barrios Dos hermanos, área comprendida por las calles 9 de julio, Chile, Cervantes y Gaboto.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Dos Hermanos (San Francisco)"
+    ],
+    "zonas": [
+      "San Francisco"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "San Francisco"
+    ],
+    "sector": [
+      [
+        -62.10929,
+        -31.42761
+      ],
+      [
+        -62.10924,
+        -31.42779
+      ],
+      [
+        -62.10908,
+        -31.42793
+      ],
+      [
+        -62.10887,
+        -31.42797
+      ],
+      [
+        -62.10449,
+        -31.42843
+      ],
+      [
+        -62.10428,
+        -31.42839
+      ],
+      [
+        -62.10412,
+        -31.42825
+      ],
+      [
+        -62.10407,
+        -31.42808
+      ],
+      [
+        -62.10392,
+        -31.42742
+      ],
+      [
+        -62.10398,
+        -31.42724
+      ],
+      [
+        -62.10413,
+        -31.42711
+      ],
+      [
+        -62.10434,
+        -31.42706
+      ],
+      [
+        -62.10866,
+        -31.42634
+      ],
+      [
+        -62.10887,
+        -31.42639
+      ],
+      [
+        -62.10903,
+        -31.42652
+      ],
+      [
+        -62.10908,
+        -31.4267
+      ],
+      [
+        -62.10929,
+        -31.42761
+      ]
+    ]
+  },
+  {
+    "localidad": "San Francisco",
+    "fecha": "2026-12-08",
+    "desde": "07:00",
+    "hasta": "07:05",
+    "zona": "barrios Dos hermanos, área comprendida por las calles Chile, Cervantes, Av. Gral. Savio y Salta.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Dos Hermanos (San Francisco)"
+    ],
+    "zonas": [
+      "San Francisco"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "San Francisco"
+    ],
+    "sector": [
+      [
+        -62.11169,
+        -31.42951
+      ],
+      [
+        -62.11164,
+        -31.42969
+      ],
+      [
+        -62.11148,
+        -31.42982
+      ],
+      [
+        -62.11127,
+        -31.42987
+      ],
+      [
+        -62.10504,
+        -31.43091
+      ],
+      [
+        -62.10483,
+        -31.43086
+      ],
+      [
+        -62.10468,
+        -31.43073
+      ],
+      [
+        -62.10462,
+        -31.43055
+      ],
+      [
+        -62.10392,
+        -31.42742
+      ],
+      [
+        -62.10398,
+        -31.42724
+      ],
+      [
+        -62.10413,
+        -31.42711
+      ],
+      [
+        -62.10434,
+        -31.42706
+      ],
+      [
+        -62.11057,
+        -31.42603
+      ],
+      [
+        -62.11078,
+        -31.42608
+      ],
+      [
+        -62.11094,
+        -31.42621
+      ],
+      [
+        -62.11099,
+        -31.42639
+      ],
+      [
+        -62.11169,
+        -31.42951
+      ]
+    ]
+  },
+  {
     "localidad": "Córdoba",
     "fecha": "2026-12-08",
     "desde": "07:30",
@@ -23478,6 +23656,95 @@
     ],
     "zonas": [],
     "sinUbicar": []
+  },
+  {
+    "localidad": "San Francisco",
+    "fecha": "2026-12-08",
+    "desde": "08:00",
+    "hasta": "08:05",
+    "zona": "barrios Dos hermanos, área comprendida por las calles Chile, Cervantes, Av. Gral. Savio y Salta.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Dos Hermanos (San Francisco)"
+    ],
+    "zonas": [
+      "San Francisco"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "San Francisco"
+    ],
+    "sector": [
+      [
+        -62.11169,
+        -31.42951
+      ],
+      [
+        -62.11164,
+        -31.42969
+      ],
+      [
+        -62.11148,
+        -31.42982
+      ],
+      [
+        -62.11127,
+        -31.42987
+      ],
+      [
+        -62.10504,
+        -31.43091
+      ],
+      [
+        -62.10483,
+        -31.43086
+      ],
+      [
+        -62.10468,
+        -31.43073
+      ],
+      [
+        -62.10462,
+        -31.43055
+      ],
+      [
+        -62.10392,
+        -31.42742
+      ],
+      [
+        -62.10398,
+        -31.42724
+      ],
+      [
+        -62.10413,
+        -31.42711
+      ],
+      [
+        -62.10434,
+        -31.42706
+      ],
+      [
+        -62.11057,
+        -31.42603
+      ],
+      [
+        -62.11078,
+        -31.42608
+      ],
+      [
+        -62.11094,
+        -31.42621
+      ],
+      [
+        -62.11099,
+        -31.42639
+      ],
+      [
+        -62.11169,
+        -31.42951
+      ]
+    ]
   },
   {
     "localidad": "Córdoba",
@@ -23544,6 +23811,28 @@
     "sinUbicar": []
   },
   {
+    "localidad": "Villa Carlos Paz",
+    "fecha": "2026-12-09",
+    "desde": "08:00",
+    "hasta": "09:00",
+    "zona": "barrios Las Vertientes, La Cuesta y Costa Azul Sur.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "La Cuesta (Villa Carlos Paz)",
+      "Costa Azul Sur (Villa Carlos Paz)"
+    ],
+    "zonas": [
+      "Villa Carlos Paz"
+    ],
+    "sinUbicar": [
+      "las vertientes"
+    ],
+    "parciales": [
+      "Villa Carlos Paz"
+    ]
+  },
+  {
     "localidad": "Córdoba",
     "fecha": "2026-12-09",
     "desde": "14:00",
@@ -23570,6 +23859,31 @@
     ],
     "zonas": [],
     "sinUbicar": []
+  },
+  {
+    "localidad": "Villa Carlos Paz",
+    "fecha": "2026-12-09",
+    "desde": "14:00",
+    "hasta": "17:00",
+    "zona": "barrios Miguel Muñoz B, El Fantasio, La Quinta, Colinas en forma parcial, 400 Viviendas y Altos de Carlos Paz.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Miguel Muñoz B (Villa Carlos Paz)",
+      "El Fantasio (Villa Carlos Paz)",
+      "Colinas (Villa Carlos Paz)"
+    ],
+    "zonas": [
+      "Villa Carlos Paz"
+    ],
+    "sinUbicar": [
+      "la quinta",
+      "400 viviendas",
+      "altos carlos paz"
+    ],
+    "parciales": [
+      "Villa Carlos Paz"
+    ]
   },
   {
     "localidad": "Córdoba",

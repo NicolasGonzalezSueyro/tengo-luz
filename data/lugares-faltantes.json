@@ -2180,6 +2180,11 @@
   "veces": 1
  },
  {
+  "nombre": "Altos de Carlos Paz",
+  "localidad": "Villa Carlos Paz",
+  "veces": 1
+ },
+ {
   "nombre": "Alvear",
   "localidad": "Villa Carlos Paz",
   "veces": 1
@@ -2216,6 +2221,16 @@
  },
  {
   "nombre": "La Arbolada",
+  "localidad": "Villa Carlos Paz",
+  "veces": 1
+ },
+ {
+  "nombre": "La Quinta",
+  "localidad": "Villa Carlos Paz",
+  "veces": 1
+ },
+ {
+  "nombre": "Las Vertientes",
   "localidad": "Villa Carlos Paz",
   "veces": 1
  },
