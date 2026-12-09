@@ -69830,6 +69830,181 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nombre": "Ana Zumarán",
+    "tipo": "localidad",
+    "patron": "^ana zumaran$",
+    "osm": "N198438989",
+    "descripcion": "La ubicación de Ana Zumarán es una referencia aproximada."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -63.06283,
+       -32.39137
+      ],
+      [
+       -63.06211,
+       -32.39362
+      ],
+      [
+       -63.06017,
+       -32.39526
+      ],
+      [
+       -63.05751,
+       -32.39587
+      ],
+      [
+       -63.05485,
+       -32.39526
+      ],
+      [
+       -63.0529,
+       -32.39362
+      ],
+      [
+       -63.05219,
+       -32.39137
+      ],
+      [
+       -63.0529,
+       -32.38913
+      ],
+      [
+       -63.05485,
+       -32.38748
+      ],
+      [
+       -63.05751,
+       -32.38688
+      ],
+      [
+       -63.06017,
+       -32.38748
+      ],
+      [
+       -63.06211,
+       -32.38913
+      ],
+      [
+       -63.06283,
+       -32.39137
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nombre": "Silvio Pellico",
+    "tipo": "localidad",
+    "patron": "^silvio pellico$",
+    "osm": "N198426776",
+    "descripcion": "La ubicación de Silvio Pellico es una referencia aproximada."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -62.93922,
+       -32.24968
+      ],
+      [
+       -62.93808,
+       -32.25327
+      ],
+      [
+       -62.93497,
+       -32.2559
+      ],
+      [
+       -62.93072,
+       -32.25686
+      ],
+      [
+       -62.92647,
+       -32.2559
+      ],
+      [
+       -62.92336,
+       -32.25327
+      ],
+      [
+       -62.92222,
+       -32.24968
+      ],
+      [
+       -62.92336,
+       -32.24608
+      ],
+      [
+       -62.92647,
+       -32.24345
+      ],
+      [
+       -62.93072,
+       -32.24249
+      ],
+      [
+       -62.93497,
+       -32.24345
+      ],
+      [
+       -62.93808,
+       -32.24608
+      ],
+      [
+       -62.93922,
+       -32.24968
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "nombre": "Alto Alegre",
+    "tipo": "localidad",
+    "patron": "^alto alegre$",
+    "osm": "R5357462",
+    "descripcion": "El anuncio no detalla barrios de Alto Alegre: se marca toda la localidad como referencia."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -62.89065,
+       -32.34468
+      ],
+      [
+       -62.88893,
+       -32.35006
+      ],
+      [
+       -62.87807,
+       -32.34748
+      ],
+      [
+       -62.88,
+       -32.34218
+      ],
+      [
+       -62.89065,
+       -32.34468
+      ]
+     ]
+    ]
+   }
   }
  ]
 }

@@ -1742,5 +1742,44 @@
    ],
    "departamento": "Santa María"
   }
+ ],
+ "ana zumaran": [
+  {
+   "nombre": "Ana Zumarán",
+   "osm": "N198438989",
+   "tipo": "hamlet",
+   "rango": 20,
+   "punto": [
+    -63.0575084,
+    -32.3913744
+   ],
+   "departamento": "Unión"
+  }
+ ],
+ "silvio pellico": [
+  {
+   "nombre": "Silvio Pellico",
+   "osm": "N198426776",
+   "tipo": "village",
+   "rango": 19,
+   "punto": [
+    -62.9307206,
+    -32.2496759
+   ],
+   "departamento": "General San Martín"
+  }
+ ],
+ "alto alegre": [
+  {
+   "nombre": "Alto Alegre",
+   "osm": "R5357462",
+   "tipo": "village",
+   "rango": 16,
+   "punto": [
+    -62.8845958,
+    -32.3455356
+   ],
+   "departamento": "Unión"
+  }
  ]
 }

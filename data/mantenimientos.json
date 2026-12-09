@@ -23861,6 +23861,27 @@
     "sinUbicar": []
   },
   {
+    "localidad": "Capilla del Monte",
+    "fecha": "2026-12-09",
+    "desde": "14:00",
+    "hasta": "15:00",
+    "zona": "Barrios Aguas Azules, Balumba y Argentino, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Aguas Azules (Capilla del Monte)",
+      "Balumba (Capilla del Monte)",
+      "Argentino (Capilla del Monte)"
+    ],
+    "zonas": [
+      "Capilla del Monte"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Capilla del Monte"
+    ]
+  },
+  {
     "localidad": "Villa Carlos Paz",
     "fecha": "2026-12-09",
     "desde": "14:00",
@@ -24033,5 +24054,263 @@
     ],
     "zonas": [],
     "sinUbicar": []
+  },
+  {
+    "localidad": "Cruz del Eje",
+    "fecha": "2026-12-10",
+    "desde": "14:00",
+    "hasta": "18:00",
+    "zona": "Sector comprendido por Dique Cruz del Eje y Cooperativa San Marcos Sierras, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Cruz del Eje"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Cruz del Eje"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-11",
+    "desde": "08:00",
+    "hasta": "09:30",
+    "zona": "Barrio Parque San Vicente, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Parque San Vicente"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-11",
+    "desde": "08:00",
+    "hasta": "10:00",
+    "zona": "Barrio San Fernando, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "San Fernando"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Villa Carlos Paz",
+    "fecha": "2026-12-11",
+    "desde": "08:30",
+    "hasta": "12:30",
+    "zona": "Sector comprendido por Teatro Luxor y calles Av. Libertad, Maipú y Florida.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Villa Carlos Paz"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Villa Carlos Paz"
+    ],
+    "sector": [
+      [
+        -64.49357,
+        -31.42153
+      ],
+      [
+        -64.49348,
+        -31.4218
+      ],
+      [
+        -64.49325,
+        -31.422
+      ],
+      [
+        -64.49294,
+        -31.42207
+      ],
+      [
+        -64.49262,
+        -31.422
+      ],
+      [
+        -64.49102,
+        -31.42109
+      ],
+      [
+        -64.49079,
+        -31.42089
+      ],
+      [
+        -64.4907,
+        -31.42062
+      ],
+      [
+        -64.49079,
+        -31.42036
+      ],
+      [
+        -64.49102,
+        -31.42016
+      ],
+      [
+        -64.49133,
+        -31.42009
+      ],
+      [
+        -64.49165,
+        -31.42016
+      ],
+      [
+        -64.49325,
+        -31.42106
+      ],
+      [
+        -64.49348,
+        -31.42126
+      ],
+      [
+        -64.49357,
+        -31.42153
+      ]
+    ]
+  },
+  {
+    "localidad": "Villa Maria",
+    "fecha": "2026-12-13",
+    "desde": "06:00",
+    "hasta": "09:00",
+    "zona": "Barrios Villa Albertina y Parque Industrial.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Villa Albertina (Villa María)"
+    ],
+    "zonas": [
+      "Villa María"
+    ],
+    "sinUbicar": [
+      "parque industrial"
+    ],
+    "parciales": [
+      "Villa María"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-13",
+    "desde": "06:00",
+    "hasta": "09:00",
+    "zona": "Localidades de Ana Zumarán, Silvio Pellico y Alto Alegre.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Ana Zumarán",
+      "Silvio Pellico",
+      "Alto Alegre"
+    ],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Villa Maria",
+    "fecha": "2026-12-13",
+    "desde": "06:30",
+    "hasta": "07:30",
+    "zona": "Barrio Centro, entre calles 9 de Julio, Buenos Aires, 25 de Mayo y Corrientes.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Centro (Villa María)"
+    ],
+    "zonas": [
+      "Villa María"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Villa María"
+    ],
+    "sector": [
+      [
+        -63.24624,
+        -32.41271
+      ],
+      [
+        -63.24618,
+        -32.41289
+      ],
+      [
+        -63.24602,
+        -32.41302
+      ],
+      [
+        -63.24581,
+        -32.41307
+      ],
+      [
+        -63.2456,
+        -32.41302
+      ],
+      [
+        -63.2413,
+        -32.4118
+      ],
+      [
+        -63.2402,
+        -32.41108
+      ],
+      [
+        -63.24004,
+        -32.41095
+      ],
+      [
+        -63.23998,
+        -32.41077
+      ],
+      [
+        -63.24004,
+        -32.41059
+      ],
+      [
+        -63.24086,
+        -32.40965
+      ],
+      [
+        -63.24102,
+        -32.40952
+      ],
+      [
+        -63.24123,
+        -32.40947
+      ],
+      [
+        -63.24144,
+        -32.40952
+      ],
+      [
+        -63.24259,
+        -32.41023
+      ],
+      [
+        -63.24528,
+        -32.41192
+      ],
+      [
+        -63.24602,
+        -32.4124
+      ],
+      [
+        -63.24618,
+        -32.41253
+      ],
+      [
+        -63.24624,
+        -32.41271
+      ]
+    ]
   }
 ]

@@ -195,6 +195,11 @@
   "veces": 4
  },
  {
+  "nombre": "Parque Industrial",
+  "localidad": "Villa María",
+  "veces": 4
+ },
+ {
   "nombre": "Cantera Carnelutti",
   "localidad": "Alta Gracia",
   "veces": 3
@@ -267,6 +272,11 @@
  {
   "nombre": "Valle Chico",
   "localidad": "Alta Gracia",
+  "veces": 3
+ },
+ {
+  "nombre": "Alto Alegre",
+  "localidad": "Córdoba",
   "veces": 3
  },
  {
@@ -410,11 +420,6 @@
   "veces": 3
  },
  {
-  "nombre": "Parque Industrial",
-  "localidad": "Villa María",
-  "veces": 3
- },
- {
   "nombre": "Campo de Barrandegui",
   "localidad": "Alta Gracia",
   "veces": 2
@@ -452,11 +457,6 @@
  {
   "nombre": "Nuestra Señora del Huerto",
   "localidad": "Alta Gracia",
-  "veces": 2
- },
- {
-  "nombre": "Alto Alegre",
-  "localidad": "Córdoba",
   "veces": 2
  },
  {
@@ -1325,6 +1325,11 @@
   "veces": 1
  },
  {
+  "nombre": "Localidades Ana Zumaran",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Localidades Cuesta Blanca",
   "localidad": "Córdoba",
   "veces": 1
@@ -1506,6 +1511,11 @@
  },
  {
   "nombre": "Santa Catalina",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Silvio Pellico",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -2261,11 +2271,6 @@
  },
  {
   "nombre": "Aeropuerto",
-  "localidad": "Villa María",
-  "veces": 1
- },
- {
-  "nombre": "Alto Alegre",
   "localidad": "Villa María",
   "veces": 1
  },
