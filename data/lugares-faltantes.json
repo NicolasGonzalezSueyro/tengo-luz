@@ -65,6 +65,11 @@
   "veces": 4
  },
  {
+  "nombre": "Comuna San Roque",
+  "localidad": "Córdoba",
+  "veces": 4
+ },
+ {
   "nombre": "Don Justo Pietri",
   "localidad": "Córdoba",
   "veces": 4
@@ -101,6 +106,11 @@
  },
  {
   "nombre": "San Miguel",
+  "localidad": "Córdoba",
+  "veces": 4
+ },
+ {
+  "nombre": "Tanti",
   "localidad": "Córdoba",
   "veces": 4
  },
@@ -525,11 +535,6 @@
   "veces": 2
  },
  {
-  "nombre": "Comuna San Roque",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
   "nombre": "Corral Barrancas",
   "localidad": "Córdoba",
   "veces": 2
@@ -620,6 +625,11 @@
   "veces": 2
  },
  {
+  "nombre": "Localidades Cabalango",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Localidades Campillo",
   "localidad": "Córdoba",
   "veces": 2
@@ -695,6 +705,11 @@
   "veces": 2
  },
  {
+  "nombre": "Parque Siquiman",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Progreso",
   "localidad": "Córdoba",
   "veces": 2
@@ -720,6 +735,11 @@
   "veces": 2
  },
  {
+  "nombre": "Santa Cruz Lago",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Simbolar",
   "localidad": "Córdoba",
   "veces": 2
@@ -731,11 +751,6 @@
  },
  {
   "nombre": "Spilimbergo",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
-  "nombre": "Tanti",
   "localidad": "Córdoba",
   "veces": 2
  },

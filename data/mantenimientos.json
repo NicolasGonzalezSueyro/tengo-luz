@@ -24469,6 +24469,25 @@
     "sinUbicar": []
   },
   {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-13",
+    "desde": "06:00",
+    "hasta": "08:00",
+    "zona": "Localidades de Cabalango, Tanti, Santa Cruz del Lago, Bialet Masse, Parque Siquiman y Comuna San Roque.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Cabalango",
+      "Tanti",
+      "Villa Santa Cruz del Lago",
+      "Bialet Massé",
+      "Villa Parque Siquiman",
+      "San Roque"
+    ],
+    "sinUbicar": []
+  },
+  {
     "localidad": "Villa Maria",
     "fecha": "2026-12-13",
     "desde": "06:30",
@@ -24564,6 +24583,25 @@
         -32.41271
       ]
     ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-13",
+    "desde": "12:00",
+    "hasta": "14:00",
+    "zona": "Localidades de Cabalango, Tanti, Santa Cruz del Lago, Bialet Masse, Parque Siquiman y Comuna San Roque.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Cabalango",
+      "Tanti",
+      "Villa Santa Cruz del Lago",
+      "Bialet Massé",
+      "Villa Parque Siquiman",
+      "San Roque"
+    ],
+    "sinUbicar": []
   },
   {
     "localidad": "Villa Maria",
@@ -24732,6 +24770,588 @@
       [
         -63.27565,
         -32.40645
+      ]
+    ]
+  },
+  {
+    "localidad": "Wenceslao Escalante",
+    "fecha": "2026-12-15",
+    "desde": "08:00",
+    "hasta": "09:00",
+    "zona": "Sector comprendido por calles Garrone, Italia, San Luis y Buenos Aires.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Wenceslao Escalante"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Wenceslao Escalante"
+    ],
+    "sector": [
+      [
+        -62.77141,
+        -33.17297
+      ],
+      [
+        -62.77135,
+        -33.17315
+      ],
+      [
+        -62.77119,
+        -33.17328
+      ],
+      [
+        -62.77098,
+        -33.17333
+      ],
+      [
+        -62.7646,
+        -33.17454
+      ],
+      [
+        -62.76438,
+        -33.17449
+      ],
+      [
+        -62.76423,
+        -33.17436
+      ],
+      [
+        -62.76417,
+        -33.17418
+      ],
+      [
+        -62.76389,
+        -33.17313
+      ],
+      [
+        -62.76395,
+        -33.17295
+      ],
+      [
+        -62.7641,
+        -33.17282
+      ],
+      [
+        -62.76432,
+        -33.17277
+      ],
+      [
+        -62.77071,
+        -33.17158
+      ],
+      [
+        -62.77093,
+        -33.17163
+      ],
+      [
+        -62.77108,
+        -33.17176
+      ],
+      [
+        -62.77114,
+        -33.17194
+      ],
+      [
+        -62.77141,
+        -33.17297
+      ]
+    ]
+  },
+  {
+    "localidad": "Wenceslao Escalante",
+    "fecha": "2026-12-15",
+    "desde": "09:00",
+    "hasta": "10:00",
+    "zona": "Sector comprendido por calle Santa Fe y Zona rural.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Wenceslao Escalante"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Wenceslao Escalante"
+    ]
+  },
+  {
+    "localidad": "Wenceslao Escalante",
+    "fecha": "2026-12-15",
+    "desde": "10:00",
+    "hasta": "11:00",
+    "zona": "Sector comprendido por calles Italia, Arbolito, San Juan y La Rioja.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Wenceslao Escalante"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Wenceslao Escalante"
+    ],
+    "sector": [
+      [
+        -62.76611,
+        -33.17288
+      ],
+      [
+        -62.76605,
+        -33.17306
+      ],
+      [
+        -62.76589,
+        -33.17319
+      ],
+      [
+        -62.76568,
+        -33.17324
+      ],
+      [
+        -62.76277,
+        -33.17377
+      ],
+      [
+        -62.76255,
+        -33.17373
+      ],
+      [
+        -62.7624,
+        -33.17359
+      ],
+      [
+        -62.76234,
+        -33.17341
+      ],
+      [
+        -62.76142,
+        -33.16999
+      ],
+      [
+        -62.76148,
+        -33.16981
+      ],
+      [
+        -62.76164,
+        -33.16967
+      ],
+      [
+        -62.76185,
+        -33.16963
+      ],
+      [
+        -62.76476,
+        -33.16909
+      ],
+      [
+        -62.76498,
+        -33.16914
+      ],
+      [
+        -62.76514,
+        -33.16927
+      ],
+      [
+        -62.76519,
+        -33.16945
+      ],
+      [
+        -62.76611,
+        -33.17288
+      ]
+    ]
+  },
+  {
+    "localidad": "Wenceslao Escalante",
+    "fecha": "2026-12-15",
+    "desde": "11:00",
+    "hasta": "12:00",
+    "zona": "Sector comprendido por Ruta Provincial Nº 11 y Ruta Nº 3.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Wenceslao Escalante"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Wenceslao Escalante"
+    ]
+  },
+  {
+    "localidad": "Wenceslao Escalante",
+    "fecha": "2026-12-15",
+    "desde": "12:00",
+    "hasta": "13:00",
+    "zona": "Sector comprendido por calles Arbolito, Urquiza, Buenos Aires y Catamarca.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Wenceslao Escalante"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Wenceslao Escalante"
+    ],
+    "sector": [
+      [
+        -62.77604,
+        -33.16881
+      ],
+      [
+        -62.77598,
+        -33.16899
+      ],
+      [
+        -62.77582,
+        -33.16912
+      ],
+      [
+        -62.77561,
+        -33.16917
+      ],
+      [
+        -62.77016,
+        -33.17018
+      ],
+      [
+        -62.76994,
+        -33.17013
+      ],
+      [
+        -62.76978,
+        -33.17
+      ],
+      [
+        -62.76973,
+        -33.16982
+      ],
+      [
+        -62.76938,
+        -33.16851
+      ],
+      [
+        -62.76944,
+        -33.16833
+      ],
+      [
+        -62.7696,
+        -33.1682
+      ],
+      [
+        -62.76981,
+        -33.16815
+      ],
+      [
+        -62.77526,
+        -33.16714
+      ],
+      [
+        -62.77547,
+        -33.16718
+      ],
+      [
+        -62.77563,
+        -33.16731
+      ],
+      [
+        -62.77569,
+        -33.16749
+      ],
+      [
+        -62.77604,
+        -33.16881
+      ]
+    ]
+  },
+  {
+    "localidad": "Wenceslao Escalante",
+    "fecha": "2026-12-15",
+    "desde": "13:00",
+    "hasta": "14:00",
+    "zona": "Sector comprendido por calles John Kennedy, Belgrano, La Rioja y Córdoba.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Wenceslao Escalante"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Wenceslao Escalante"
+    ]
+  },
+  {
+    "localidad": "Wenceslao Escalante",
+    "fecha": "2026-12-15",
+    "desde": "14:00",
+    "hasta": "15:00",
+    "zona": "Sector comprendido por calles Italia, Arbolito, San Juan y Buenos Aires.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Wenceslao Escalante"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Wenceslao Escalante"
+    ]
+  },
+  {
+    "localidad": "Wenceslao Escalante",
+    "fecha": "2026-12-16",
+    "desde": "09:00",
+    "hasta": "10:00",
+    "zona": "Sector comprendido por calles Tucumán, Córdoba, John Kennedy y Belgrano.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Wenceslao Escalante"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Wenceslao Escalante"
+    ],
+    "sector": [
+      [
+        -62.77514,
+        -33.17715
+      ],
+      [
+        -62.77508,
+        -33.17732
+      ],
+      [
+        -62.77493,
+        -33.17746
+      ],
+      [
+        -62.77471,
+        -33.1775
+      ],
+      [
+        -62.76967,
+        -33.17845
+      ],
+      [
+        -62.76946,
+        -33.1784
+      ],
+      [
+        -62.7693,
+        -33.17827
+      ],
+      [
+        -62.76924,
+        -33.17809
+      ],
+      [
+        -62.76841,
+        -33.175
+      ],
+      [
+        -62.76847,
+        -33.17482
+      ],
+      [
+        -62.76863,
+        -33.17469
+      ],
+      [
+        -62.76884,
+        -33.17464
+      ],
+      [
+        -62.7739,
+        -33.1737
+      ],
+      [
+        -62.77411,
+        -33.17375
+      ],
+      [
+        -62.77427,
+        -33.17388
+      ],
+      [
+        -62.77433,
+        -33.17406
+      ],
+      [
+        -62.77514,
+        -33.17715
+      ]
+    ]
+  },
+  {
+    "localidad": "Wenceslao Escalante",
+    "fecha": "2026-12-16",
+    "desde": "10:00",
+    "hasta": "11:00",
+    "zona": "Sector comprendido por calles Catamarca, Tucumán, Esmeralda y John Kennedy.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Wenceslao Escalante"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Wenceslao Escalante"
+    ],
+    "sector": [
+      [
+        -62.77755,
+        -33.17455
+      ],
+      [
+        -62.77749,
+        -33.17473
+      ],
+      [
+        -62.77734,
+        -33.17486
+      ],
+      [
+        -62.77712,
+        -33.17491
+      ],
+      [
+        -62.77417,
+        -33.17545
+      ],
+      [
+        -62.77396,
+        -33.1754
+      ],
+      [
+        -62.7738,
+        -33.17527
+      ],
+      [
+        -62.77374,
+        -33.17509
+      ],
+      [
+        -62.77347,
+        -33.17406
+      ],
+      [
+        -62.77352,
+        -33.17388
+      ],
+      [
+        -62.77368,
+        -33.17375
+      ],
+      [
+        -62.77657,
+        -33.17289
+      ],
+      [
+        -62.77678,
+        -33.17285
+      ],
+      [
+        -62.77699,
+        -33.17289
+      ],
+      [
+        -62.77715,
+        -33.17303
+      ],
+      [
+        -62.77721,
+        -33.1732
+      ],
+      [
+        -62.77755,
+        -33.17455
+      ]
+    ]
+  },
+  {
+    "localidad": "Wenceslao Escalante",
+    "fecha": "2026-12-16",
+    "desde": "11:00",
+    "hasta": "12:00",
+    "zona": "Sector comprendido por calles Belgrano, Esmeralda, Salta y Ruta Provincial Nº 3.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Wenceslao Escalante"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Wenceslao Escalante"
+    ],
+    "sector": [
+      [
+        -62.77671,
+        -33.17689
+      ],
+      [
+        -62.77663,
+        -33.17716
+      ],
+      [
+        -62.77639,
+        -33.17736
+      ],
+      [
+        -62.77607,
+        -33.17743
+      ],
+      [
+        -62.77575,
+        -33.17736
+      ],
+      [
+        -62.77551,
+        -33.17716
+      ],
+      [
+        -62.77542,
+        -33.17689
+      ],
+      [
+        -62.7749,
+        -33.17484
+      ],
+      [
+        -62.77498,
+        -33.17457
+      ],
+      [
+        -62.77522,
+        -33.17437
+      ],
+      [
+        -62.77554,
+        -33.1743
+      ],
+      [
+        -62.77586,
+        -33.17437
+      ],
+      [
+        -62.7761,
+        -33.17457
+      ],
+      [
+        -62.77618,
+        -33.17484
+      ],
+      [
+        -62.77671,
+        -33.17689
       ]
     ]
   },
