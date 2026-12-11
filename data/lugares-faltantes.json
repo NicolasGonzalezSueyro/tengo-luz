@@ -5,6 +5,11 @@
   "veces": 9
  },
  {
+  "nombre": "Sabato",
+  "localidad": "Córdoba",
+  "veces": 6
+ },
+ {
   "nombre": "San Francisco",
   "localidad": "Mendiolaza",
   "veces": 6
@@ -60,7 +65,17 @@
   "veces": 4
  },
  {
+  "nombre": "Don Justo Pietri",
+  "localidad": "Córdoba",
+  "veces": 4
+ },
+ {
   "nombre": "El Cedro",
+  "localidad": "Córdoba",
+  "veces": 4
+ },
+ {
+  "nombre": "Ipv Loza",
   "localidad": "Córdoba",
   "veces": 4
  },
@@ -75,7 +90,17 @@
   "veces": 4
  },
  {
-  "nombre": "Sabato",
+  "nombre": "Parque Atalaya",
+  "localidad": "Córdoba",
+  "veces": 4
+ },
+ {
+  "nombre": "Parque Guerrero",
+  "localidad": "Córdoba",
+  "veces": 4
+ },
+ {
+  "nombre": "San Miguel",
   "localidad": "Córdoba",
   "veces": 4
  },
@@ -97,6 +122,11 @@
  {
   "nombre": "Noreste",
   "localidad": "Marcos Juárez",
+  "veces": 4
+ },
+ {
+  "nombre": "Cuatro Hojas",
+  "localidad": "Mendiolaza",
   "veces": 4
  },
  {
@@ -281,6 +311,11 @@
  },
  {
   "nombre": "Bruzone",
+  "localidad": "Córdoba",
+  "veces": 3
+ },
+ {
+  "nombre": "El Tachito",
   "localidad": "Córdoba",
   "veces": 3
  },
@@ -510,27 +545,17 @@
   "veces": 2
  },
  {
-  "nombre": "Don Justo Pietri",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
   "nombre": "El Cano",
   "localidad": "Córdoba",
   "veces": 2
  },
  {
-  "nombre": "El Tachito",
+  "nombre": "El Rincon",
   "localidad": "Córdoba",
   "veces": 2
  },
  {
   "nombre": "Gobernador Pizarro",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
-  "nombre": "Ipv Loza",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -655,16 +680,6 @@
   "veces": 2
  },
  {
-  "nombre": "Parque Atalaya",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
-  "nombre": "Parque Guerrero",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
   "nombre": "Parque Lujan",
   "localidad": "Córdoba",
   "veces": 2
@@ -701,11 +716,6 @@
  },
  {
   "nombre": "San Cayetano La Divina Providencia",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
-  "nombre": "San Miguel",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -811,11 +821,6 @@
  },
  {
   "nombre": "Country Q2",
-  "localidad": "Mendiolaza",
-  "veces": 2
- },
- {
-  "nombre": "Cuatro Hojas",
   "localidad": "Mendiolaza",
   "veces": 2
  },
@@ -1206,11 +1211,6 @@
  },
  {
   "nombre": "El Mirador La Recta",
-  "localidad": "Córdoba",
-  "veces": 1
- },
- {
-  "nombre": "El Rincon",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1795,6 +1795,21 @@
   "veces": 1
  },
  {
+  "nombre": "Malambo",
+  "localidad": "Laborde",
+  "veces": 1
+ },
+ {
+  "nombre": "Pje",
+  "localidad": "Laborde",
+  "veces": 1
+ },
+ {
+  "nombre": "Viccini",
+  "localidad": "Laborde",
+  "veces": 1
+ },
+ {
   "nombre": "B Peiretti",
   "localidad": "Leones",
   "veces": 1
@@ -1842,6 +1857,11 @@
  {
   "nombre": "Suroeste",
   "localidad": "Marcos Juárez",
+  "veces": 1
+ },
+ {
+  "nombre": "La Arboleda",
+  "localidad": "Mendiolaza",
   "veces": 1
  },
  {
@@ -2162,6 +2182,21 @@
  {
   "nombre": "Villa Nueva",
   "localidad": "Tanti",
+  "veces": 1
+ },
+ {
+  "nombre": "Hebrea",
+  "localidad": "Unquillo",
+  "veces": 1
+ },
+ {
+  "nombre": "IPV",
+  "localidad": "Unquillo",
+  "veces": 1
+ },
+ {
+  "nombre": "Villa Eleonor",
+  "localidad": "Unquillo",
   "veces": 1
  },
  {

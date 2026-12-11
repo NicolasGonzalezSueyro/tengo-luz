@@ -24073,6 +24073,77 @@
     ]
   },
   {
+    "localidad": "Unquillo",
+    "fecha": "2026-12-11",
+    "desde": "06:30",
+    "hasta": "09:30",
+    "zona": "Barrios San Miguel, Providencia, Villa Díaz, Norte, Villa Aurora, Lomas de Zupay, Quebrada Honda, Los Quebrachitos, Las Marías, Villa Cabana, Residencial, Centro, Alto Alegre, Corral de Barrancas, Las Ensenadas, Villa Eleonor, IPV, Hebrea, La Loma, Spilimbergo y Parque Serrano.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Villa San Miguel (Unquillo)",
+      "La Providencia (Unquillo)",
+      "Villa Diaz (Unquillo)",
+      "Norte (Unquillo)",
+      "Villa Aurora (Unquillo)",
+      "Lomaz del Zupay (Unquillo)",
+      "Quebrada Honda (Unquillo)",
+      "Los Quebrachitos (Unquillo)",
+      "Las Marías (Unquillo)",
+      "Villa Cabana (Unquillo)",
+      "Residencial (Unquillo)",
+      "Centro (Unquillo)",
+      "Alto Alegre (Unquillo)",
+      "Corral de Barrancas (Unquillo)",
+      "Las Ensenadas (Unquillo)",
+      "La Loma (Unquillo)",
+      "Spillimbergo (Unquillo)",
+      "Parque Serrano (Unquillo)"
+    ],
+    "zonas": [
+      "Unquillo"
+    ],
+    "sinUbicar": [
+      "villa eleonor",
+      "ipv",
+      "hebrea"
+    ],
+    "parciales": [
+      "Unquillo"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-11",
+    "desde": "06:30",
+    "hasta": "06:45",
+    "zona": "Localidad de Río Ceballos: barrios El Cedro, Parque Atalaya, Sábato, La Amistad, Don Justo Pietri, Parque Guerrero, IPV Loza y Loza. Localidad de Unquillo: barrios Los Talitas y San Miguel.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "El Cedro (Río Ceballos)",
+      "Loza (Río Ceballos)",
+      "Los Talitas (Unquillo)",
+      "Villa San Miguel (Unquillo)"
+    ],
+    "zonas": [
+      "Río Ceballos",
+      "Unquillo"
+    ],
+    "sinUbicar": [
+      "parque atalaya",
+      "sabato",
+      "la amistad",
+      "don justo pietri",
+      "parque guerrero",
+      "ipv loza"
+    ],
+    "parciales": [
+      "Río Ceballos",
+      "Unquillo"
+    ]
+  },
+  {
     "localidad": "Córdoba",
     "fecha": "2026-12-11",
     "desde": "08:00",
@@ -24178,6 +24249,187 @@
         -31.42153
       ]
     ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-11",
+    "desde": "09:15",
+    "hasta": "09:30",
+    "zona": "Localidad de Río Ceballos: barrios El Cedro, Parque Atalaya, Sábato, La Amistad, Don Justo Pietri, Parque Guerrero, IPV Loza y Loza. Localidad de Unquillo: barrios Los Talitas y San Miguel.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "El Cedro (Río Ceballos)",
+      "Loza (Río Ceballos)",
+      "Los Talitas (Unquillo)",
+      "Villa San Miguel (Unquillo)"
+    ],
+    "zonas": [
+      "Río Ceballos",
+      "Unquillo"
+    ],
+    "sinUbicar": [
+      "parque atalaya",
+      "sabato",
+      "la amistad",
+      "don justo pietri",
+      "parque guerrero",
+      "ipv loza"
+    ],
+    "parciales": [
+      "Río Ceballos",
+      "Unquillo"
+    ]
+  },
+  {
+    "localidad": "Mendiolaza",
+    "fecha": "2026-12-12",
+    "desde": "06:00",
+    "hasta": "09:00",
+    "zona": "Barrios Los Cigarrales, La Arboleda y sector comprendido por Estación de servicio GNC.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Los Cigarrales (Mendiolaza)"
+    ],
+    "zonas": [
+      "Mendiolaza"
+    ],
+    "sinUbicar": [
+      "la arboleda"
+    ],
+    "parciales": [
+      "Mendiolaza"
+    ]
+  },
+  {
+    "localidad": "Mendiolaza",
+    "fecha": "2026-12-12",
+    "desde": "06:00",
+    "hasta": "06:20",
+    "zona": "Barrios Residencial Centro, Lomas de Mendiolaza, Cuatro Hojas y Los Cigarrales.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "RESIDENCIAL CENTRO (Mendiolaza)",
+      "LOMAS DE MENDIOLAZA (Mendiolaza)",
+      "Los Cigarrales (Mendiolaza)"
+    ],
+    "zonas": [
+      "Mendiolaza"
+    ],
+    "sinUbicar": [
+      "cuatro hojas"
+    ],
+    "parciales": [
+      "Mendiolaza"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-12",
+    "desde": "07:00",
+    "hasta": "13:00",
+    "zona": "Barrios Maldonado, Villa Inés y Campo La Rivera, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Maldonado",
+      "Villa Inés",
+      "Campo de la Ribera"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-12",
+    "desde": "07:30",
+    "hasta": "11:00",
+    "zona": "Barrio Argüello Norte, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Argüello Norte"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-12",
+    "desde": "08:00",
+    "hasta": "11:30",
+    "zona": "Barrios Argüello Norte, El Rincón, Quintas de Argüello, Villa Quisquizacate y Los Nogales, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Argüello Norte",
+      "Quintas de Argüello",
+      "Villa Quisquizacate",
+      "Los Nogales"
+    ],
+    "zonas": [],
+    "sinUbicar": [
+      "el rincon"
+    ]
+  },
+  {
+    "localidad": "Mendiolaza",
+    "fecha": "2026-12-12",
+    "desde": "09:00",
+    "hasta": "09:20",
+    "zona": "Barrios Residencial Centro, Lomas de Mendiolaza, Cuatro Hojas y Los Cigarrales.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "RESIDENCIAL CENTRO (Mendiolaza)",
+      "LOMAS DE MENDIOLAZA (Mendiolaza)",
+      "Los Cigarrales (Mendiolaza)"
+    ],
+    "zonas": [
+      "Mendiolaza"
+    ],
+    "sinUbicar": [
+      "cuatro hojas"
+    ],
+    "parciales": [
+      "Mendiolaza"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-12",
+    "desde": "13:30",
+    "hasta": "17:30",
+    "zona": "Barrios El Tachito, Cabo Farina, Parque Latino, Parque Horizonte, Irupe y General Artigas, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Cabo Farina",
+      "Parque Latino",
+      "Horizonte",
+      "Irupé",
+      "General Artigas"
+    ],
+    "zonas": [],
+    "sinUbicar": [
+      "el tachito"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-12",
+    "desde": "14:30",
+    "hasta": "16:30",
+    "zona": "Barrio Guiñazú Sur, en forma total.",
+    "afectacion": "total",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Guiñazú Sud"
+    ],
+    "zonas": [],
+    "sinUbicar": []
   },
   {
     "localidad": "Villa Maria",
@@ -24311,6 +24563,285 @@
         -63.24624,
         -32.41271
       ]
+    ]
+  },
+  {
+    "localidad": "Villa Maria",
+    "fecha": "2026-12-14",
+    "desde": "13:00",
+    "hasta": "14:00",
+    "zona": "Barrio San Justo, entre calles Las Heras, Ituzaingó, Bolívar y General Lamadrid.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "San Justo (Villa María)"
+    ],
+    "zonas": [
+      "Villa María"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Villa María"
+    ],
+    "sector": [
+      [
+        -63.22722,
+        -32.41368
+      ],
+      [
+        -63.22713,
+        -32.41395
+      ],
+      [
+        -63.2264,
+        -32.41478
+      ],
+      [
+        -63.22616,
+        -32.41498
+      ],
+      [
+        -63.22584,
+        -32.41505
+      ],
+      [
+        -63.22553,
+        -32.41498
+      ],
+      [
+        -63.22529,
+        -32.41478
+      ],
+      [
+        -63.22521,
+        -32.41451
+      ],
+      [
+        -63.22529,
+        -32.41424
+      ],
+      [
+        -63.22603,
+        -32.41341
+      ],
+      [
+        -63.22626,
+        -32.41322
+      ],
+      [
+        -63.22658,
+        -32.41314
+      ],
+      [
+        -63.2269,
+        -32.41322
+      ],
+      [
+        -63.22713,
+        -32.41341
+      ],
+      [
+        -63.22722,
+        -32.41368
+      ]
+    ]
+  },
+  {
+    "localidad": "Villa Maria",
+    "fecha": "2026-12-14",
+    "desde": "14:00",
+    "hasta": "15:00",
+    "zona": "Barrio Las Acacias, entre calles A. Mie, Los Ceibales, Las Violetas y Los Sauces.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Las Acacias (Villa María)"
+    ],
+    "zonas": [
+      "Villa María"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Villa María"
+    ],
+    "sector": [
+      [
+        -63.27565,
+        -32.40645
+      ],
+      [
+        -63.27554,
+        -32.40916
+      ],
+      [
+        -63.27548,
+        -32.40934
+      ],
+      [
+        -63.27533,
+        -32.40947
+      ],
+      [
+        -63.27511,
+        -32.40952
+      ],
+      [
+        -63.27305,
+        -32.40942
+      ],
+      [
+        -63.27284,
+        -32.40938
+      ],
+      [
+        -63.27269,
+        -32.40924
+      ],
+      [
+        -63.27263,
+        -32.40906
+      ],
+      [
+        -63.27286,
+        -32.40635
+      ],
+      [
+        -63.27291,
+        -32.40617
+      ],
+      [
+        -63.27307,
+        -32.40604
+      ],
+      [
+        -63.27328,
+        -32.40599
+      ],
+      [
+        -63.27523,
+        -32.40609
+      ],
+      [
+        -63.27544,
+        -32.40614
+      ],
+      [
+        -63.2756,
+        -32.40627
+      ],
+      [
+        -63.27565,
+        -32.40645
+      ]
+    ]
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-16",
+    "desde": "12:30",
+    "hasta": "13:30",
+    "zona": "Sector comprendido por Ruta Provincial Nº 11, entre Laborde y W. Escalante.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Laborde"
+    ]
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-16",
+    "desde": "13:30",
+    "hasta": "14:30",
+    "zona": "Sector comprendido por calles Sobremonte, María Picabea de Galassi, Dr. Castiñeiras y Rivadavia.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Laborde"
+    ],
+    "sector": [
+      [
+        -62.85359,
+        -33.15827
+      ],
+      [
+        -62.85342,
+        -33.15881
+      ],
+      [
+        -62.85295,
+        -33.1592
+      ],
+      [
+        -62.85231,
+        -33.15935
+      ],
+      [
+        -62.85166,
+        -33.1592
+      ],
+      [
+        -62.85119,
+        -33.15881
+      ],
+      [
+        -62.85102,
+        -33.15827
+      ],
+      [
+        -62.85119,
+        -33.15773
+      ],
+      [
+        -62.85166,
+        -33.15733
+      ],
+      [
+        -62.85231,
+        -33.15719
+      ],
+      [
+        -62.85295,
+        -33.15733
+      ],
+      [
+        -62.85342,
+        -33.15773
+      ],
+      [
+        -62.85359,
+        -33.15827
+      ]
+    ]
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-16",
+    "desde": "14:30",
+    "hasta": "15:30",
+    "zona": "Sector comprendido por calles María Picabea de Galassi, Int. Koriman, Dr. Castiñeiras, Dt. Viccini y Pje. Malambo.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [
+      "viccini",
+      "pje",
+      "malambo"
+    ],
+    "parciales": [
+      "Laborde"
     ]
   }
 ]
