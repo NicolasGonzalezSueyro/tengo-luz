@@ -24073,13 +24073,44 @@
     ]
   },
   {
+    "localidad": "Río Ceballos",
+    "fecha": "2026-12-11",
+    "desde": "06:30",
+    "hasta": "06:45",
+    "zona": ": barrios El Cedro, Parque Atalaya, Sábato, La Amistad, Don Justo Pietri, Parque Guerrero, IPV Loza y Loza. Localidad de Unquillo: barrios Los Talitas y San Miguel.",
+    "afectacion": null,
+    "fuente": "https://eldoce.tv/actualidad/2026/12/10/cortes-de-luz-de-epec-para-este-viernes-en-cordoba-barrios-y-localidades-afectadas/",
+    "barrios": [
+      "El Cedro (Río Ceballos)",
+      "Loza (Río Ceballos)",
+      "Los Talitas (Unquillo)",
+      "Villa San Miguel (Unquillo)"
+    ],
+    "zonas": [
+      "Río Ceballos",
+      "Unquillo"
+    ],
+    "sinUbicar": [
+      "parque atalaya",
+      "sabato",
+      "la amistad",
+      "don justo pietri",
+      "parque guerrero",
+      "ipv loza"
+    ],
+    "parciales": [
+      "Río Ceballos",
+      "Unquillo"
+    ]
+  },
+  {
     "localidad": "Unquillo",
     "fecha": "2026-12-11",
     "desde": "06:30",
     "hasta": "09:30",
     "zona": "Barrios San Miguel, Providencia, Villa Díaz, Norte, Villa Aurora, Lomas de Zupay, Quebrada Honda, Los Quebrachitos, Las Marías, Villa Cabana, Residencial, Centro, Alto Alegre, Corral de Barrancas, Las Ensenadas, Villa Eleonor, IPV, Hebrea, La Loma, Spilimbergo y Parque Serrano.",
     "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/12/10/cortes-de-luz-de-epec-para-este-viernes-en-cordoba-barrios-y-localidades-afectadas/",
     "barrios": [
       "Villa San Miguel (Unquillo)",
       "La Providencia (Unquillo)",
@@ -24115,42 +24146,11 @@
   {
     "localidad": "Córdoba",
     "fecha": "2026-12-11",
-    "desde": "06:30",
-    "hasta": "06:45",
-    "zona": "Localidad de Río Ceballos: barrios El Cedro, Parque Atalaya, Sábato, La Amistad, Don Justo Pietri, Parque Guerrero, IPV Loza y Loza. Localidad de Unquillo: barrios Los Talitas y San Miguel.",
-    "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
-    "barrios": [
-      "El Cedro (Río Ceballos)",
-      "Loza (Río Ceballos)",
-      "Los Talitas (Unquillo)",
-      "Villa San Miguel (Unquillo)"
-    ],
-    "zonas": [
-      "Río Ceballos",
-      "Unquillo"
-    ],
-    "sinUbicar": [
-      "parque atalaya",
-      "sabato",
-      "la amistad",
-      "don justo pietri",
-      "parque guerrero",
-      "ipv loza"
-    ],
-    "parciales": [
-      "Río Ceballos",
-      "Unquillo"
-    ]
-  },
-  {
-    "localidad": "Córdoba",
-    "fecha": "2026-12-11",
     "desde": "08:00",
     "hasta": "09:30",
     "zona": "Barrio Parque San Vicente, en forma parcial.",
     "afectacion": "parcial",
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/12/10/cortes-de-luz-de-epec-para-este-viernes-en-cordoba-barrios-y-localidades-afectadas/",
     "barrios": [
       "Parque San Vicente"
     ],
@@ -24164,7 +24164,7 @@
     "hasta": "10:00",
     "zona": "Barrio San Fernando, en forma parcial.",
     "afectacion": "parcial",
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/12/10/cortes-de-luz-de-epec-para-este-viernes-en-cordoba-barrios-y-localidades-afectadas/",
     "barrios": [
       "San Fernando"
     ],
@@ -24178,7 +24178,7 @@
     "hasta": "12:30",
     "zona": "Sector comprendido por Teatro Luxor y calles Av. Libertad, Maipú y Florida.",
     "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/12/10/cortes-de-luz-de-epec-para-este-viernes-en-cordoba-barrios-y-localidades-afectadas/",
     "barrios": [],
     "zonas": [
       "Villa Carlos Paz"
@@ -24251,13 +24251,13 @@
     ]
   },
   {
-    "localidad": "Córdoba",
+    "localidad": "Río Ceballos",
     "fecha": "2026-12-11",
     "desde": "09:15",
     "hasta": "09:30",
-    "zona": "Localidad de Río Ceballos: barrios El Cedro, Parque Atalaya, Sábato, La Amistad, Don Justo Pietri, Parque Guerrero, IPV Loza y Loza. Localidad de Unquillo: barrios Los Talitas y San Miguel.",
+    "zona": ": barrios El Cedro, Parque Atalaya, Sábato, La Amistad, Don Justo Pietri, Parque Guerrero, IPV Loza y Loza. Localidad de Unquillo: barrios Los Talitas y San Miguel.",
     "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/12/10/cortes-de-luz-de-epec-para-este-viernes-en-cordoba-barrios-y-localidades-afectadas/",
     "barrios": [
       "El Cedro (Río Ceballos)",
       "Loza (Río Ceballos)",
@@ -24282,75 +24282,242 @@
     ]
   },
   {
-    "localidad": "Mendiolaza",
+    "localidad": "Río Cuarto",
+    "fecha": "2026-12-12",
+    "desde": "05:30",
+    "hasta": "05:35",
+    "zona": "Ruta 8, Alberdi Norte, Leandro N. Além, Güemes, Nueva Argentina, Peirano, Pueblo Alberdi, Barrios Unidos, Aero Village y La Veneziana.",
+    "afectacion": null,
+    "fuente": "https://eldoce.tv/actualidad/2026/12/11/cortes-de-luz-de-epec-para-este-sabado-en-cordoba-barrios-y-localidades-afectadas/",
+    "barrios": [
+      "Alberdi Norte (Río Cuarto)",
+      "Leandro N. Alem (Río Cuarto)",
+      "Guemes (Río Cuarto)",
+      "Nueva Argentina (Río Cuarto)",
+      "Barrio Peirano (Río Cuarto)",
+      "Pueblo Alberdi (Río Cuarto)",
+      "Barrios Unidos (Río Cuarto)",
+      "Aero Village (Río Cuarto)"
+    ],
+    "zonas": [
+      "Río Cuarto"
+    ],
+    "sinUbicar": [
+      "ruta 8",
+      "la veneziana"
+    ],
+    "parciales": [
+      "Río Cuarto"
+    ]
+  },
+  {
+    "localidad": "Río Cuarto",
+    "fecha": "2026-12-12",
+    "desde": "05:45",
+    "hasta": "05:50",
+    "zona": "barrios Alberdi Norte, Ex Cuarteles, Pueblo Alberdi y Santa Rosa.",
+    "afectacion": null,
+    "fuente": "https://eldoce.tv/actualidad/2026/12/11/cortes-de-luz-de-epec-para-este-sabado-en-cordoba-barrios-y-localidades-afectadas/",
+    "barrios": [
+      "Alberdi Norte (Río Cuarto)",
+      "Ex Cuarteles (Río Cuarto)",
+      "Pueblo Alberdi (Río Cuarto)",
+      "Santa Rosa (Río Cuarto)"
+    ],
+    "zonas": [
+      "Río Cuarto"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Río Cuarto"
+    ]
+  },
+  {
+    "localidad": "Villa María",
     "fecha": "2026-12-12",
     "desde": "06:00",
     "hasta": "09:00",
-    "zona": "Barrios Los Cigarrales, La Arboleda y sector comprendido por Estación de servicio GNC.",
+    "zona": "Barrios Villa Albertina y Parque Industrial.",
     "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/12/11/cortes-de-luz-de-epec-para-este-sabado-en-cordoba-barrios-y-localidades-afectadas/",
     "barrios": [
-      "Los Cigarrales (Mendiolaza)"
+      "Villa Albertina (Villa María)"
     ],
     "zonas": [
-      "Mendiolaza"
+      "Villa María"
     ],
     "sinUbicar": [
-      "la arboleda"
+      "parque industrial"
     ],
     "parciales": [
-      "Mendiolaza"
+      "Villa María"
     ]
   },
   {
-    "localidad": "Mendiolaza",
+    "localidad": "Otras localidades",
     "fecha": "2026-12-12",
     "desde": "06:00",
-    "hasta": "06:20",
-    "zona": "Barrios Residencial Centro, Lomas de Mendiolaza, Cuatro Hojas y Los Cigarrales.",
+    "hasta": "09:00",
+    "zona": "Localidades de Ana Zumarán, Silvio Pellico y Alto Alegre.",
     "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/12/11/cortes-de-luz-de-epec-para-este-sabado-en-cordoba-barrios-y-localidades-afectadas/",
+    "barrios": [],
+    "zonas": [
+      "Ana Zumarán",
+      "Silvio Pellico",
+      "Alto Alegre"
+    ],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Otras localidades",
+    "fecha": "2026-12-12",
+    "desde": "06:00",
+    "hasta": "08:00",
+    "zona": "Localidades de Cabalango, Tanti, Santa Cruz del Lago, Bialet Masse, Parque Siquiman y Comuna San Roque.",
+    "afectacion": null,
+    "fuente": "https://eldoce.tv/actualidad/2026/12/11/cortes-de-luz-de-epec-para-este-sabado-en-cordoba-barrios-y-localidades-afectadas/",
+    "barrios": [],
+    "zonas": [
+      "Cabalango",
+      "Tanti",
+      "Villa Santa Cruz del Lago",
+      "Bialet Massé",
+      "Villa Parque Siquiman",
+      "San Roque"
+    ],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Villa María",
+    "fecha": "2026-12-12",
+    "desde": "06:30",
+    "hasta": "07:30",
+    "zona": "Barrio Centro, entre calles 9 de Julio, Buenos Aires, 25 de Mayo y Corrientes.",
+    "afectacion": null,
+    "fuente": "https://eldoce.tv/actualidad/2026/12/11/cortes-de-luz-de-epec-para-este-sabado-en-cordoba-barrios-y-localidades-afectadas/",
     "barrios": [
-      "RESIDENCIAL CENTRO (Mendiolaza)",
-      "LOMAS DE MENDIOLAZA (Mendiolaza)",
-      "Los Cigarrales (Mendiolaza)"
+      "Centro (Villa María)"
     ],
     "zonas": [
-      "Mendiolaza"
+      "Villa María"
     ],
-    "sinUbicar": [
-      "cuatro hojas"
-    ],
+    "sinUbicar": [],
     "parciales": [
-      "Mendiolaza"
+      "Villa María"
+    ],
+    "sector": [
+      [
+        -63.24624,
+        -32.41271
+      ],
+      [
+        -63.24618,
+        -32.41289
+      ],
+      [
+        -63.24602,
+        -32.41302
+      ],
+      [
+        -63.24581,
+        -32.41307
+      ],
+      [
+        -63.2456,
+        -32.41302
+      ],
+      [
+        -63.2413,
+        -32.4118
+      ],
+      [
+        -63.2402,
+        -32.41108
+      ],
+      [
+        -63.24004,
+        -32.41095
+      ],
+      [
+        -63.23998,
+        -32.41077
+      ],
+      [
+        -63.24004,
+        -32.41059
+      ],
+      [
+        -63.24086,
+        -32.40965
+      ],
+      [
+        -63.24102,
+        -32.40952
+      ],
+      [
+        -63.24123,
+        -32.40947
+      ],
+      [
+        -63.24144,
+        -32.40952
+      ],
+      [
+        -63.24259,
+        -32.41023
+      ],
+      [
+        -63.24528,
+        -32.41192
+      ],
+      [
+        -63.24602,
+        -32.4124
+      ],
+      [
+        -63.24618,
+        -32.41253
+      ],
+      [
+        -63.24624,
+        -32.41271
+      ]
     ]
   },
   {
-    "localidad": "Córdoba",
+    "localidad": "Río Cuarto",
     "fecha": "2026-12-12",
-    "desde": "07:00",
-    "hasta": "13:00",
-    "zona": "Barrios Maldonado, Villa Inés y Campo La Rivera, en forma parcial.",
-    "afectacion": "parcial",
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
-    "barrios": [
-      "Maldonado",
-      "Villa Inés",
-      "Campo de la Ribera"
+    "desde": "06:30",
+    "hasta": "09:30",
+    "zona": "barrios Esthinder y Nuevo Tiro Federal.",
+    "afectacion": null,
+    "fuente": "https://eldoce.tv/actualidad/2026/12/11/cortes-de-luz-de-epec-para-este-sabado-en-cordoba-barrios-y-localidades-afectadas/",
+    "barrios": [],
+    "zonas": [
+      "Río Cuarto"
     ],
-    "zonas": [],
-    "sinUbicar": []
+    "sinUbicar": [
+      "esthinder",
+      "nuevo tiro federal"
+    ],
+    "parciales": [
+      "Río Cuarto"
+    ]
   },
   {
     "localidad": "Córdoba",
     "fecha": "2026-12-12",
     "desde": "07:30",
-    "hasta": "11:00",
-    "zona": "Barrio Argüello Norte, en forma parcial.",
+    "hasta": "10:30",
+    "zona": "barrios Comandante Espora, Juan XIII, Los Plátanos y San Rafael en forma parcial.",
     "afectacion": "parcial",
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/12/11/cortes-de-luz-de-epec-para-este-sabado-en-cordoba-barrios-y-localidades-afectadas/",
     "barrios": [
-      "Argüello Norte"
+      "Comandante Espora",
+      "Los Plátanos",
+      "San Rafael",
+      "Juan XXIII"
     ],
     "zonas": [],
     "sinUbicar": []
@@ -24358,77 +24525,120 @@
   {
     "localidad": "Córdoba",
     "fecha": "2026-12-12",
-    "desde": "08:00",
+    "desde": "08:30",
     "hasta": "11:30",
-    "zona": "Barrios Argüello Norte, El Rincón, Quintas de Argüello, Villa Quisquizacate y Los Nogales, en forma parcial.",
-    "afectacion": "parcial",
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
-    "barrios": [
-      "Argüello Norte",
-      "Quintas de Argüello",
-      "Villa Quisquizacate",
-      "Los Nogales"
-    ],
-    "zonas": [],
-    "sinUbicar": [
-      "el rincon"
-    ]
-  },
-  {
-    "localidad": "Mendiolaza",
-    "fecha": "2026-12-12",
-    "desde": "09:00",
-    "hasta": "09:20",
-    "zona": "Barrios Residencial Centro, Lomas de Mendiolaza, Cuatro Hojas y Los Cigarrales.",
+    "zona": "Área comprendida entre las calles Av. Illía, Paraná, Balcarce y Rondeau de barrio Nueva Córdoba.",
     "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/12/11/cortes-de-luz-de-epec-para-este-sabado-en-cordoba-barrios-y-localidades-afectadas/",
     "barrios": [
-      "RESIDENCIAL CENTRO (Mendiolaza)",
-      "LOMAS DE MENDIOLAZA (Mendiolaza)",
-      "Los Cigarrales (Mendiolaza)"
+      "Nueva Córdoba"
     ],
-    "zonas": [
-      "Mendiolaza"
-    ],
+    "zonas": [],
     "sinUbicar": [
-      "cuatro hojas"
+      "area comprendida entre las calles av illia parana balcarce y rondeau de barrio nueva cordoba"
     ],
-    "parciales": [
-      "Mendiolaza"
+    "sector": [
+      [
+        -64.18033,
+        -31.42408
+      ],
+      [
+        -64.18028,
+        -31.42426
+      ],
+      [
+        -64.18012,
+        -31.42439
+      ],
+      [
+        -64.17871,
+        -31.42482
+      ],
+      [
+        -64.1785,
+        -31.42487
+      ],
+      [
+        -64.17829,
+        -31.42482
+      ],
+      [
+        -64.17814,
+        -31.42469
+      ],
+      [
+        -64.17753,
+        -31.42323
+      ],
+      [
+        -64.17748,
+        -31.42305
+      ],
+      [
+        -64.17753,
+        -31.42287
+      ],
+      [
+        -64.17769,
+        -31.42274
+      ],
+      [
+        -64.1791,
+        -31.42225
+      ],
+      [
+        -64.17931,
+        -31.42221
+      ],
+      [
+        -64.17952,
+        -31.42225
+      ],
+      [
+        -64.17968,
+        -31.42239
+      ],
+      [
+        -64.18028,
+        -31.4239
+      ],
+      [
+        -64.18033,
+        -31.42408
+      ]
     ]
   },
   {
     "localidad": "Córdoba",
     "fecha": "2026-12-12",
-    "desde": "13:30",
-    "hasta": "17:30",
-    "zona": "Barrios El Tachito, Cabo Farina, Parque Latino, Parque Horizonte, Irupe y General Artigas, en forma parcial.",
+    "desde": "08:30",
+    "hasta": "13:30",
+    "zona": "barrios Los Boulevares y Los Boulevares III, en forma parcial.",
     "afectacion": "parcial",
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "fuente": "https://eldoce.tv/actualidad/2026/12/11/cortes-de-luz-de-epec-para-este-sabado-en-cordoba-barrios-y-localidades-afectadas/",
     "barrios": [
-      "Cabo Farina",
-      "Parque Latino",
-      "Horizonte",
-      "Irupé",
-      "General Artigas"
+      "Los Boulevares"
     ],
     "zonas": [],
-    "sinUbicar": [
-      "el tachito"
-    ]
+    "sinUbicar": []
   },
   {
-    "localidad": "Córdoba",
+    "localidad": "Otras localidades",
     "fecha": "2026-12-12",
-    "desde": "14:30",
-    "hasta": "16:30",
-    "zona": "Barrio Guiñazú Sur, en forma total.",
-    "afectacion": "total",
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
-    "barrios": [
-      "Guiñazú Sud"
+    "desde": "12:00",
+    "hasta": "14:00",
+    "zona": "Localidades de Cabalango, Tanti, Santa Cruz del Lago, Bialet Masse, Parque Siquiman y Comuna San Roque.",
+    "afectacion": null,
+    "fuente": "https://eldoce.tv/actualidad/2026/12/11/cortes-de-luz-de-epec-para-este-sabado-en-cordoba-barrios-y-localidades-afectadas/",
+    "barrios": [],
+    "zonas": [
+      "Cabalango",
+      "Tanti",
+      "Villa Santa Cruz del Lago",
+      "Bialet Massé",
+      "Villa Parque Siquiman",
+      "San Roque"
     ],
-    "zonas": [],
     "sinUbicar": []
   },
   {
@@ -25170,6 +25380,76 @@
     "sinUbicar": [],
     "parciales": [
       "Wenceslao Escalante"
+    ],
+    "sector": [
+      [
+        -62.77114,
+        -33.17194
+      ],
+      [
+        -62.77108,
+        -33.17212
+      ],
+      [
+        -62.77093,
+        -33.17225
+      ],
+      [
+        -62.77071,
+        -33.1723
+      ],
+      [
+        -62.76568,
+        -33.17324
+      ],
+      [
+        -62.76547,
+        -33.17319
+      ],
+      [
+        -62.76531,
+        -33.17306
+      ],
+      [
+        -62.76525,
+        -33.17288
+      ],
+      [
+        -62.76434,
+        -33.16945
+      ],
+      [
+        -62.76439,
+        -33.16927
+      ],
+      [
+        -62.76455,
+        -33.16914
+      ],
+      [
+        -62.76476,
+        -33.16909
+      ],
+      [
+        -62.76981,
+        -33.16815
+      ],
+      [
+        -62.77003,
+        -33.1682
+      ],
+      [
+        -62.77018,
+        -33.16833
+      ],
+      [
+        -62.77024,
+        -33.16851
+      ],
+      [
+        -62.77114,
+        -33.17194
+      ]
     ]
   },
   {

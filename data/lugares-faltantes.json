@@ -5,9 +5,9 @@
   "veces": 9
  },
  {
-  "nombre": "Sabato",
-  "localidad": "Córdoba",
-  "veces": 6
+  "nombre": "Sábato",
+  "localidad": "Río Ceballos",
+  "veces": 7
  },
  {
   "nombre": "San Francisco",
@@ -17,6 +17,11 @@
  {
   "nombre": "Talar del Este",
   "localidad": "Mendiolaza",
+  "veces": 6
+ },
+ {
+  "nombre": "Don Justo Pietri",
+  "localidad": "Río Ceballos",
   "veces": 6
  },
  {
@@ -55,8 +60,8 @@
   "veces": 5
  },
  {
-  "nombre": "Sábato",
-  "localidad": "Río Ceballos",
+  "nombre": "Parque Industrial",
+  "localidad": "Villa María",
   "veces": 5
  },
  {
@@ -70,17 +75,7 @@
   "veces": 4
  },
  {
-  "nombre": "Don Justo Pietri",
-  "localidad": "Córdoba",
-  "veces": 4
- },
- {
   "nombre": "El Cedro",
-  "localidad": "Córdoba",
-  "veces": 4
- },
- {
-  "nombre": "Ipv Loza",
   "localidad": "Córdoba",
   "veces": 4
  },
@@ -95,17 +90,7 @@
   "veces": 4
  },
  {
-  "nombre": "Parque Atalaya",
-  "localidad": "Córdoba",
-  "veces": 4
- },
- {
-  "nombre": "Parque Guerrero",
-  "localidad": "Córdoba",
-  "veces": 4
- },
- {
-  "nombre": "San Miguel",
+  "nombre": "Sabato",
   "localidad": "Córdoba",
   "veces": 4
  },
@@ -135,11 +120,6 @@
   "veces": 4
  },
  {
-  "nombre": "Cuatro Hojas",
-  "localidad": "Mendiolaza",
-  "veces": 4
- },
- {
   "nombre": "Estación YPF",
   "localidad": "Mendiolaza",
   "veces": 4
@@ -161,11 +141,6 @@
  },
  {
   "nombre": "Coop",
-  "localidad": "Río Ceballos",
-  "veces": 4
- },
- {
-  "nombre": "Don Justo Pietri",
   "localidad": "Río Ceballos",
   "veces": 4
  },
@@ -232,11 +207,6 @@
  {
   "nombre": "Terranova",
   "localidad": "Villa Allende",
-  "veces": 4
- },
- {
-  "nombre": "Parque Industrial",
-  "localidad": "Villa María",
   "veces": 4
  },
  {
@@ -325,11 +295,6 @@
   "veces": 3
  },
  {
-  "nombre": "El Tachito",
-  "localidad": "Córdoba",
-  "veces": 3
- },
- {
   "nombre": "Localidades Laborde",
   "localidad": "Córdoba",
   "veces": 3
@@ -380,12 +345,22 @@
   "veces": 3
  },
  {
+  "nombre": "IPV Loza",
+  "localidad": "Río Ceballos",
+  "veces": 3
+ },
+ {
   "nombre": "Isquitipe",
   "localidad": "Río Ceballos",
   "veces": 3
  },
  {
   "nombre": "La Adelina",
+  "localidad": "Río Ceballos",
+  "veces": 3
+ },
+ {
+  "nombre": "La Amistad",
   "localidad": "Río Ceballos",
   "veces": 3
  },
@@ -411,6 +386,16 @@
  },
  {
   "nombre": "Moreyra",
+  "localidad": "Río Ceballos",
+  "veces": 3
+ },
+ {
+  "nombre": "Parque Atalaya",
+  "localidad": "Río Ceballos",
+  "veces": 3
+ },
+ {
+  "nombre": "Parque Guerrero",
   "localidad": "Río Ceballos",
   "veces": 3
  },
@@ -550,17 +535,27 @@
   "veces": 2
  },
  {
+  "nombre": "Don Justo Pietri",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "El Cano",
   "localidad": "Córdoba",
   "veces": 2
  },
  {
-  "nombre": "El Rincon",
+  "nombre": "El Tachito",
   "localidad": "Córdoba",
   "veces": 2
  },
  {
   "nombre": "Gobernador Pizarro",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Ipv Loza",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -690,6 +685,16 @@
   "veces": 2
  },
  {
+  "nombre": "Parque Atalaya",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Parque Guerrero",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Parque Lujan",
   "localidad": "Córdoba",
   "veces": 2
@@ -731,6 +736,11 @@
  },
  {
   "nombre": "San Cayetano La Divina Providencia",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "San Miguel",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -836,6 +846,11 @@
  },
  {
   "nombre": "Country Q2",
+  "localidad": "Mendiolaza",
+  "veces": 2
+ },
+ {
+  "nombre": "Cuatro Hojas",
   "localidad": "Mendiolaza",
   "veces": 2
  },
@@ -1226,6 +1241,11 @@
  },
  {
   "nombre": "El Mirador La Recta",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "El Rincon",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1875,11 +1895,6 @@
   "veces": 1
  },
  {
-  "nombre": "La Arboleda",
-  "localidad": "Mendiolaza",
-  "veces": 1
- },
- {
   "nombre": "San Jorge",
   "localidad": "Molinari",
   "veces": 1
@@ -1960,32 +1975,12 @@
   "veces": 1
  },
  {
-  "nombre": "IPV Loza",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
-  "nombre": "La Amistad",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
   "nombre": "La Colonial",
   "localidad": "Río Ceballos",
   "veces": 1
  },
  {
   "nombre": "Los Nogales Antena",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
-  "nombre": "Parque Atalaya",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
-  "nombre": "Parque Guerrero",
   "localidad": "Río Ceballos",
   "veces": 1
  },
@@ -2035,6 +2030,11 @@
   "veces": 1
  },
  {
+  "nombre": "Esthinder",
+  "localidad": "Río Cuarto",
+  "veces": 1
+ },
+ {
   "nombre": "Indio F Rosas",
   "localidad": "Río Cuarto",
   "veces": 1
@@ -2050,12 +2050,22 @@
   "veces": 1
  },
  {
+  "nombre": "La Veneziana",
+  "localidad": "Río Cuarto",
+  "veces": 1
+ },
+ {
   "nombre": "Mayer",
   "localidad": "Río Cuarto",
   "veces": 1
  },
  {
   "nombre": "Médico",
+  "localidad": "Río Cuarto",
+  "veces": 1
+ },
+ {
+  "nombre": "Nuevo Tiro Federal",
   "localidad": "Río Cuarto",
   "veces": 1
  },
@@ -2076,6 +2086,11 @@
  },
  {
   "nombre": "Roque S Peña",
+  "localidad": "Río Cuarto",
+  "veces": 1
+ },
+ {
+  "nombre": "Ruta 8",
   "localidad": "Río Cuarto",
   "veces": 1
  },
