@@ -60,11 +60,6 @@
   "veces": 5
  },
  {
-  "nombre": "Parque Industrial",
-  "localidad": "Villa María",
-  "veces": 5
- },
- {
   "nombre": "Comuna Leguizamon",
   "localidad": "Córdoba",
   "veces": 4
@@ -117,6 +112,11 @@
  {
   "nombre": "Noreste",
   "localidad": "Marcos Juárez",
+  "veces": 4
+ },
+ {
+  "nombre": "Cuatro Hojas",
+  "localidad": "Mendiolaza",
   "veces": 4
  },
  {
@@ -210,6 +210,11 @@
   "veces": 4
  },
  {
+  "nombre": "Parque Industrial",
+  "localidad": "Villa María",
+  "veces": 4
+ },
+ {
   "nombre": "Cantera Carnelutti",
   "localidad": "Alta Gracia",
   "veces": 3
@@ -291,6 +296,11 @@
  },
  {
   "nombre": "Bruzone",
+  "localidad": "Córdoba",
+  "veces": 3
+ },
+ {
+  "nombre": "El Tachito",
   "localidad": "Córdoba",
   "veces": 3
  },
@@ -545,7 +555,7 @@
   "veces": 2
  },
  {
-  "nombre": "El Tachito",
+  "nombre": "El Rincon",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -846,11 +856,6 @@
  },
  {
   "nombre": "Country Q2",
-  "localidad": "Mendiolaza",
-  "veces": 2
- },
- {
-  "nombre": "Cuatro Hojas",
   "localidad": "Mendiolaza",
   "veces": 2
  },
@@ -1241,11 +1246,6 @@
  },
  {
   "nombre": "El Mirador La Recta",
-  "localidad": "Córdoba",
-  "veces": 1
- },
- {
-  "nombre": "El Rincon",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1892,6 +1892,11 @@
  {
   "nombre": "Suroeste",
   "localidad": "Marcos Juárez",
+  "veces": 1
+ },
+ {
+  "nombre": "La Arboleda",
+  "localidad": "Mendiolaza",
   "veces": 1
  },
  {
