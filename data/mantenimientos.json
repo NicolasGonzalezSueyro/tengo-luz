@@ -24962,6 +24962,25 @@
     ]
   },
   {
+    "localidad": "San Francisco",
+    "fecha": "2026-12-15",
+    "desde": "07:30",
+    "hasta": "10:30",
+    "zona": "Barrio La Milka, entre calles Pellegrini, C. Gilli, Echerverría, French y Berutti, 9 de Septiembre, O. Andrade y Carra.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "La Milka (San Francisco)"
+    ],
+    "zonas": [
+      "San Francisco"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "San Francisco"
+    ]
+  },
+  {
     "localidad": "Wenceslao Escalante",
     "fecha": "2026-12-15",
     "desde": "08:00",
@@ -25084,6 +25103,23 @@
     ]
   },
   {
+    "localidad": "Wenceslao Escalante",
+    "fecha": "2026-12-15",
+    "desde": "09:00",
+    "hasta": "10:00",
+    "zona": "Sector comprendido por calle Santa Fe y Zona Rural.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Wenceslao Escalante"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Wenceslao Escalante"
+    ]
+  },
+  {
     "localidad": "Córdoba",
     "fecha": "2026-12-15",
     "desde": "09:30",
@@ -25096,6 +25132,93 @@
     ],
     "zonas": [],
     "sinUbicar": []
+  },
+  {
+    "localidad": "Wenceslao Escalante",
+    "fecha": "2026-12-15",
+    "desde": "10:00",
+    "hasta": "11:00",
+    "zona": "Sector comprendido por calle Italia, Arbolito, San Juan y La Rioja.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Wenceslao Escalante"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Wenceslao Escalante"
+    ],
+    "sector": [
+      [
+        -62.76611,
+        -33.17288
+      ],
+      [
+        -62.76605,
+        -33.17306
+      ],
+      [
+        -62.76589,
+        -33.17319
+      ],
+      [
+        -62.76568,
+        -33.17324
+      ],
+      [
+        -62.76277,
+        -33.17377
+      ],
+      [
+        -62.76255,
+        -33.17373
+      ],
+      [
+        -62.7624,
+        -33.17359
+      ],
+      [
+        -62.76234,
+        -33.17341
+      ],
+      [
+        -62.76142,
+        -33.16999
+      ],
+      [
+        -62.76148,
+        -33.16981
+      ],
+      [
+        -62.76164,
+        -33.16967
+      ],
+      [
+        -62.76185,
+        -33.16963
+      ],
+      [
+        -62.76476,
+        -33.16909
+      ],
+      [
+        -62.76498,
+        -33.16914
+      ],
+      [
+        -62.76514,
+        -33.16927
+      ],
+      [
+        -62.76519,
+        -33.16945
+      ],
+      [
+        -62.76611,
+        -33.17288
+      ]
+    ]
   },
   {
     "localidad": "Wenceslao Escalante",
@@ -25463,6 +25586,115 @@
     ]
   },
   {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-16",
+    "desde": "07:30",
+    "hasta": "13:30",
+    "zona": "Ruta 9 Norte, a la altura de Estación Juarez Celman, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Zona rural Ruta 9 Norte"
+    ],
+    "sinUbicar": [
+      "altura de estacion juarez celman"
+    ]
+  },
+  {
+    "localidad": "Wenceslao Escalante",
+    "fecha": "2026-12-16",
+    "desde": "08:00",
+    "hasta": "09:00",
+    "zona": "Sector comprendido por calles Garrone, Urquiza, Entre Ríos y Ruta Provincial Nº 3.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Wenceslao Escalante"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Wenceslao Escalante"
+    ],
+    "sector": [
+      [
+        -62.77288,
+        -33.17273
+      ],
+      [
+        -62.77279,
+        -33.173
+      ],
+      [
+        -62.77256,
+        -33.1732
+      ],
+      [
+        -62.77223,
+        -33.17327
+      ],
+      [
+        -62.77191,
+        -33.1732
+      ],
+      [
+        -62.77168,
+        -33.173
+      ],
+      [
+        -62.77159,
+        -33.17273
+      ],
+      [
+        -62.77076,
+        -33.16959
+      ],
+      [
+        -62.77084,
+        -33.16932
+      ],
+      [
+        -62.77108,
+        -33.16912
+      ],
+      [
+        -62.7714,
+        -33.16905
+      ],
+      [
+        -62.77172,
+        -33.16912
+      ],
+      [
+        -62.77196,
+        -33.16932
+      ],
+      [
+        -62.77205,
+        -33.16959
+      ],
+      [
+        -62.77288,
+        -33.17273
+      ]
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-16",
+    "desde": "08:30",
+    "hasta": "12:30",
+    "zona": "barrio Natania 19 en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Natania 19"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
     "localidad": "Wenceslao Escalante",
     "fecha": "2026-12-16",
     "desde": "09:00",
@@ -25634,6 +25866,23 @@
         -62.77755,
         -33.17455
       ]
+    ]
+  },
+  {
+    "localidad": "Wenceslao Escalante",
+    "fecha": "2026-12-16",
+    "desde": "10:00",
+    "hasta": "11:00",
+    "zona": "Sector comprendido por calles Catamarca, Tucumán, Esmeralda y John.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Wenceslao Escalante"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Wenceslao Escalante"
     ]
   },
   {
