@@ -25185,23 +25185,6 @@
     ]
   },
   {
-    "localidad": "Wenceslao Escalante",
-    "fecha": "2026-12-15",
-    "desde": "09:00",
-    "hasta": "10:00",
-    "zona": "Sector comprendido por calle Santa Fe y Zona Rural.",
-    "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
-    "barrios": [],
-    "zonas": [
-      "Wenceslao Escalante"
-    ],
-    "sinUbicar": [],
-    "parciales": [
-      "Wenceslao Escalante"
-    ]
-  },
-  {
     "localidad": "Córdoba",
     "fecha": "2026-12-15",
     "desde": "09:30",
@@ -25214,93 +25197,6 @@
     ],
     "zonas": [],
     "sinUbicar": []
-  },
-  {
-    "localidad": "Wenceslao Escalante",
-    "fecha": "2026-12-15",
-    "desde": "10:00",
-    "hasta": "11:00",
-    "zona": "Sector comprendido por calle Italia, Arbolito, San Juan y La Rioja.",
-    "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
-    "barrios": [],
-    "zonas": [
-      "Wenceslao Escalante"
-    ],
-    "sinUbicar": [],
-    "parciales": [
-      "Wenceslao Escalante"
-    ],
-    "sector": [
-      [
-        -62.76611,
-        -33.17288
-      ],
-      [
-        -62.76605,
-        -33.17306
-      ],
-      [
-        -62.76589,
-        -33.17319
-      ],
-      [
-        -62.76568,
-        -33.17324
-      ],
-      [
-        -62.76277,
-        -33.17377
-      ],
-      [
-        -62.76255,
-        -33.17373
-      ],
-      [
-        -62.7624,
-        -33.17359
-      ],
-      [
-        -62.76234,
-        -33.17341
-      ],
-      [
-        -62.76142,
-        -33.16999
-      ],
-      [
-        -62.76148,
-        -33.16981
-      ],
-      [
-        -62.76164,
-        -33.16967
-      ],
-      [
-        -62.76185,
-        -33.16963
-      ],
-      [
-        -62.76476,
-        -33.16909
-      ],
-      [
-        -62.76498,
-        -33.16914
-      ],
-      [
-        -62.76514,
-        -33.16927
-      ],
-      [
-        -62.76519,
-        -33.16945
-      ],
-      [
-        -62.76611,
-        -33.17288
-      ]
-    ]
   },
   {
     "localidad": "Wenceslao Escalante",
@@ -25668,6 +25564,122 @@
     ]
   },
   {
+    "localidad": "San Francisco",
+    "fecha": "2026-12-16",
+    "desde": "07:00",
+    "hasta": "10:00",
+    "zona": "Barrio La Milka, entre calles Carra, Santa Fe, Av. B. López y 9 de septiembre.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "La Milka (San Francisco)"
+    ],
+    "zonas": [
+      "San Francisco"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "San Francisco"
+    ],
+    "sector": [
+      [
+        -62.07941,
+        -31.44291
+      ],
+      [
+        -62.07935,
+        -31.44309
+      ],
+      [
+        -62.0792,
+        -31.44322
+      ],
+      [
+        -62.07898,
+        -31.44327
+      ],
+      [
+        -62.07045,
+        -31.44467
+      ],
+      [
+        -62.07024,
+        -31.44462
+      ],
+      [
+        -62.07008,
+        -31.44449
+      ],
+      [
+        -62.06947,
+        -31.44265
+      ],
+      [
+        -62.06942,
+        -31.44247
+      ],
+      [
+        -62.06947,
+        -31.44229
+      ],
+      [
+        -62.06963,
+        -31.44216
+      ],
+      [
+        -62.07788,
+        -31.43944
+      ],
+      [
+        -62.07809,
+        -31.43939
+      ],
+      [
+        -62.0783,
+        -31.43944
+      ],
+      [
+        -62.07845,
+        -31.43957
+      ],
+      [
+        -62.07895,
+        -31.44088
+      ],
+      [
+        -62.079,
+        -31.44106
+      ],
+      [
+        -62.07941,
+        -31.44291
+      ]
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-16",
+    "desde": "07:30",
+    "hasta": "07:45",
+    "zona": "Localidades de Pueblo Italiano, Viamonte, La Cesira y Cmna. Leguizamón.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Leguizamón"
+    ],
+    "zonas": [
+      "Pueblo Italiano",
+      "Viamonte",
+      "La Cesira"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Pueblo Italiano",
+      "Viamonte",
+      "La Cesira"
+    ]
+  },
+  {
     "localidad": "Córdoba",
     "fecha": "2026-12-16",
     "desde": "07:30",
@@ -25860,93 +25872,6 @@
       [
         -62.77514,
         -33.17715
-      ]
-    ]
-  },
-  {
-    "localidad": "Wenceslao Escalante",
-    "fecha": "2026-12-16",
-    "desde": "10:00",
-    "hasta": "11:00",
-    "zona": "Sector comprendido por calles Catamarca, Tucumán, Esmeralda y John Kennedy.",
-    "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
-    "barrios": [],
-    "zonas": [
-      "Wenceslao Escalante"
-    ],
-    "sinUbicar": [],
-    "parciales": [
-      "Wenceslao Escalante"
-    ],
-    "sector": [
-      [
-        -62.77755,
-        -33.17455
-      ],
-      [
-        -62.77749,
-        -33.17473
-      ],
-      [
-        -62.77734,
-        -33.17486
-      ],
-      [
-        -62.77712,
-        -33.17491
-      ],
-      [
-        -62.77417,
-        -33.17545
-      ],
-      [
-        -62.77396,
-        -33.1754
-      ],
-      [
-        -62.7738,
-        -33.17527
-      ],
-      [
-        -62.77374,
-        -33.17509
-      ],
-      [
-        -62.77347,
-        -33.17406
-      ],
-      [
-        -62.77352,
-        -33.17388
-      ],
-      [
-        -62.77368,
-        -33.17375
-      ],
-      [
-        -62.77657,
-        -33.17289
-      ],
-      [
-        -62.77678,
-        -33.17285
-      ],
-      [
-        -62.77699,
-        -33.17289
-      ],
-      [
-        -62.77715,
-        -33.17303
-      ],
-      [
-        -62.77721,
-        -33.1732
-      ],
-      [
-        -62.77755,
-        -33.17455
       ]
     ]
   },
@@ -26223,6 +26148,29 @@
     ],
     "parciales": [
       "Laborde"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-19",
+    "desde": "16:30",
+    "hasta": "16:45",
+    "zona": "Localidades de Pueblo Italiano, Viamonte, La Cesira y Cmna. Leguizamón.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Leguizamón"
+    ],
+    "zonas": [
+      "Pueblo Italiano",
+      "Viamonte",
+      "La Cesira"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Pueblo Italiano",
+      "Viamonte",
+      "La Cesira"
     ]
   }
 ]

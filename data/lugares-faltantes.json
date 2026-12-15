@@ -10,6 +10,21 @@
   "veces": 7
  },
  {
+  "nombre": "La Cesira",
+  "localidad": "Córdoba",
+  "veces": 6
+ },
+ {
+  "nombre": "Localidades Pueblo Italiano",
+  "localidad": "Córdoba",
+  "veces": 6
+ },
+ {
+  "nombre": "Viamonte",
+  "localidad": "Córdoba",
+  "veces": 6
+ },
+ {
   "nombre": "San Francisco",
   "localidad": "Mendiolaza",
   "veces": 6
@@ -75,27 +90,12 @@
   "veces": 4
  },
  {
-  "nombre": "La Cesira",
-  "localidad": "Córdoba",
-  "veces": 4
- },
- {
-  "nombre": "Localidades Pueblo Italiano",
-  "localidad": "Córdoba",
-  "veces": 4
- },
- {
   "nombre": "Sabato",
   "localidad": "Córdoba",
   "veces": 4
  },
  {
   "nombre": "Tanti",
-  "localidad": "Córdoba",
-  "veces": 4
- },
- {
-  "nombre": "Viamonte",
   "localidad": "Córdoba",
   "veces": 4
  },
@@ -526,6 +526,11 @@
  },
  {
   "nombre": "Cigarrales B",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Cmna Leguizamon",
   "localidad": "Córdoba",
   "veces": 2
  },
