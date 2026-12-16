@@ -75,6 +75,16 @@
   "veces": 5
  },
  {
+  "nombre": "Parque Industrial",
+  "localidad": "Villa María",
+  "veces": 5
+ },
+ {
+  "nombre": "Alto Alegre",
+  "localidad": "Córdoba",
+  "veces": 4
+ },
+ {
   "nombre": "Comuna Leguizamon",
   "localidad": "Córdoba",
   "veces": 4
@@ -210,11 +220,6 @@
   "veces": 4
  },
  {
-  "nombre": "Parque Industrial",
-  "localidad": "Villa María",
-  "veces": 4
- },
- {
   "nombre": "Cantera Carnelutti",
   "localidad": "Alta Gracia",
   "veces": 3
@@ -287,11 +292,6 @@
  {
   "nombre": "Valle Chico",
   "localidad": "Alta Gracia",
-  "veces": 3
- },
- {
-  "nombre": "Alto Alegre",
-  "localidad": "Córdoba",
   "veces": 3
  },
  {
@@ -550,6 +550,11 @@
   "veces": 2
  },
  {
+  "nombre": "Dalmacio Velez Sarsfield",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Don Justo Pietri",
   "localidad": "Córdoba",
   "veces": 2
@@ -615,6 +620,11 @@
   "veces": 2
  },
  {
+  "nombre": "Las Perdices",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Las Vertientes",
   "localidad": "Córdoba",
   "veces": 2
@@ -631,6 +641,16 @@
  },
  {
   "nombre": "Localidad Unquillo",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Localidades Ana Zumaran",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Localidades Arroyo Cabral",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -676,6 +696,11 @@
  },
  {
   "nombre": "Loza",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Luca",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -776,6 +801,11 @@
  },
  {
   "nombre": "Spilimbergo",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Ticino",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -1365,11 +1395,6 @@
   "veces": 1
  },
  {
-  "nombre": "Localidades Ana Zumaran",
-  "localidad": "Córdoba",
-  "veces": 1
- },
- {
   "nombre": "Localidades Cuesta Blanca",
   "localidad": "Córdoba",
   "veces": 1
@@ -1556,6 +1581,11 @@
  },
  {
   "nombre": "Santa Catalina",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Silvio Pelico",
   "localidad": "Córdoba",
   "veces": 1
  },

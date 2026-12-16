@@ -26170,6 +26170,24 @@
   {
     "localidad": "Córdoba",
     "fecha": "2026-12-17",
+    "desde": "06:00",
+    "hasta": "07:00",
+    "zona": "Localidades de Arroyo Cabral, Dalmacio Vélez Sarsfield, Las Perdices, Luca y Ticino.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Arroyo Cabral",
+      "Dalmacio Vélez Sarsfield",
+      "Las Perdices",
+      "Luca",
+      "Ticino"
+    ],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-17",
     "desde": "07:30",
     "hasta": "10:30",
     "zona": "Barrio Güemes, en forma parcial.",
@@ -26379,6 +26397,23 @@
         -62.85265,
         -33.15191
       ]
+    ]
+  },
+  {
+    "localidad": "Villa Giardino",
+    "fecha": "2026-12-17",
+    "desde": "09:00",
+    "hasta": "12:00",
+    "zona": "Sector comprendido por La Cañada, en forma total.",
+    "afectacion": "total",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Villa Giardino"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Villa Giardino"
     ]
   },
   {
@@ -26846,6 +26881,24 @@
   },
   {
     "localidad": "Córdoba",
+    "fecha": "2026-12-18",
+    "desde": "13:30",
+    "hasta": "13:45",
+    "zona": "Localidades de Arroyo Cabral, Dalmacio Vélez Sarsfield, Las Perdices, Luca y Ticino.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Arroyo Cabral",
+      "Dalmacio Vélez Sarsfield",
+      "Las Perdices",
+      "Luca",
+      "Ticino"
+    ],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
     "fecha": "2026-12-19",
     "desde": "16:30",
     "hasta": "16:45",
@@ -26866,5 +26919,42 @@
       "Viamonte",
       "La Cesira"
     ]
+  },
+  {
+    "localidad": "Villa Maria",
+    "fecha": "2026-12-20",
+    "desde": "06:00",
+    "hasta": "09:00",
+    "zona": "Barrios Villa Albertina y Parque Industrial.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Villa Albertina (Villa María)"
+    ],
+    "zonas": [
+      "Villa María"
+    ],
+    "sinUbicar": [
+      "parque industrial"
+    ],
+    "parciales": [
+      "Villa María"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-20",
+    "desde": "06:00",
+    "hasta": "09:00",
+    "zona": "Localidades de Ana Zumarán, Silvio Pelico y Alto Alegre.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Ana Zumarán",
+      "Silvio Pellico",
+      "Alto Alegre"
+    ],
+    "sinUbicar": []
   }
 ]

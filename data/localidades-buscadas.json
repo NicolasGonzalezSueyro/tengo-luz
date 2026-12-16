@@ -1795,5 +1795,31 @@
    ],
    "departamento": "Punilla"
   }
+ ],
+ "arroyo cabral": [
+  {
+   "nombre": "Arroyo Cabral",
+   "osm": "R5322414",
+   "tipo": "village",
+   "rango": 16,
+   "punto": [
+    -63.4022008,
+    -32.4894728
+   ],
+   "departamento": "General San Martín"
+  }
+ ],
+ "luca": [
+  {
+   "nombre": "Luca",
+   "osm": "R5322096",
+   "tipo": "village",
+   "rango": 16,
+   "punto": [
+    -63.4771802,
+    -32.5401357
+   ],
+   "departamento": "General San Martín"
+  }
  ]
 }
