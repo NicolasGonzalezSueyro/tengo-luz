@@ -1782,5 +1782,18 @@
    "departamento": "Unión"
   }
  ],
- "cmna": []
+ "cmna": [],
+ "villa giardino": [
+  {
+   "nombre": "Villa Giardino",
+   "osm": "R9467319",
+   "tipo": "village",
+   "rango": 16,
+   "punto": [
+    -64.4969372,
+    -31.0503796
+   ],
+   "departamento": "Punilla"
+  }
+ ]
 }

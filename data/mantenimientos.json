@@ -26059,6 +26059,23 @@
     ]
   },
   {
+    "localidad": "Villa Giardino",
+    "fecha": "2026-12-16",
+    "desde": "13:00",
+    "hasta": "14:30",
+    "zona": "Zona de La Punilla, en forma total.",
+    "afectacion": "total",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Villa Giardino"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Villa Giardino"
+    ]
+  },
+  {
     "localidad": "Laborde",
     "fecha": "2026-12-16",
     "desde": "13:30",
@@ -26148,6 +26165,217 @@
     ],
     "parciales": [
       "Laborde"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-17",
+    "desde": "07:30",
+    "hasta": "10:30",
+    "zona": "Barrio Güemes, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Güemes"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-17",
+    "desde": "08:00",
+    "hasta": "09:00",
+    "zona": "Sector comprendido por calles Pasaje Malambo, Moreno, Avellaneda y J. M. Paz.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Laborde"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-17",
+    "desde": "08:00",
+    "hasta": "11:30",
+    "zona": "Sector comprendido por Ruta 19, entre Mercado de Abasto y barrio Malvinas Argentinas, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "sector comprendido por ruta 19 entre mercado de abasto y barrio malvinas argentinas"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-17",
+    "desde": "08:30",
+    "hasta": "10:30",
+    "zona": "Barrio Viejo Algarrobo, en forma total.",
+    "afectacion": "total",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "El Viejo Algarrobo"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-17",
+    "desde": "08:30",
+    "hasta": "11:30",
+    "zona": "Barrio Villa Alberdi, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Villa Alberdi"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-17",
+    "desde": "09:00",
+    "hasta": "10:00",
+    "zona": "Sector comprendido por calles Int. Ríos, Castro Barros, Moreno y Dr. Viccini.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Laborde"
+    ]
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-17",
+    "desde": "10:00",
+    "hasta": "11:00",
+    "zona": "Sector comprendido por calles Int. Ríos, Lamadrid, San Martín y Pueyrredón.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Laborde"
+    ]
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-17",
+    "desde": "11:00",
+    "hasta": "12:00",
+    "zona": "Sector comprendido por calles Bolívar, Sarmiento, San Martín y Urquiza.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Laborde"
+    ]
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-17",
+    "desde": "12:00",
+    "hasta": "13:00",
+    "zona": "Sector comprendido por calles Castro Barros, Vélez Sarsfield, San Martín y Pueyrredón.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Laborde"
+    ]
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-17",
+    "desde": "13:00",
+    "hasta": "14:00",
+    "zona": "Sector comprendido por calles Rivadavia, La Rioja, Maipú y Rivera Indarte.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Laborde"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-17",
+    "desde": "13:30",
+    "hasta": "17:30",
+    "zona": "Barrios Nuevo Urca, Urbanización Ghandi, Parque Don Bosco y Mirador del Chateau, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Nuevo Urca",
+      "Urbanización Ghandi",
+      "Parque Don Bosco",
+      "Mirador del Chateau"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-17",
+    "desde": "14:00",
+    "hasta": "15:00",
+    "zona": "Sector comprendido por calles Pueyrredón, Lavalle, Sarmiento y B. V. J. M. Paz.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Laborde"
+    ]
+  },
+  {
+    "localidad": "Villa Maria",
+    "fecha": "2026-12-18",
+    "desde": "06:00",
+    "hasta": "06:15",
+    "zona": "Barrios Nicolás Avellaneda (entre calles Intendente Maciel, Bv. Vélez Sarsfield, Patagones, Salta, Int. De La Colina y San Juan), Felipe Botta, Solares del Norte, Francisco García, San Nicolás, Portal de Buenos Aires, Malvinas Argentinas y San Martín.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Nicolas Avellaneda (Villa María)"
+    ],
+    "zonas": [
+      "Villa María"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Villa María"
     ]
   },
   {
