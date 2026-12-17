@@ -1535,6 +1535,11 @@
   "veces": 1
  },
  {
+  "nombre": "Parque Alto Hermoso",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Parque Esperanza",
   "localidad": "Córdoba",
   "veces": 1
@@ -1651,6 +1656,11 @@
  },
  {
   "nombre": "Villa Walcarde",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Villa Warclade",
   "localidad": "Córdoba",
   "veces": 1
  },

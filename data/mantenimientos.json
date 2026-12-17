@@ -26948,6 +26948,64 @@
     "sinUbicar": []
   },
   {
+    "localidad": "Villa Allende",
+    "fecha": "2026-12-19",
+    "desde": "05:30",
+    "hasta": "06:10",
+    "zona": "barrio Lomas Oeste en forma parcial, Las Rosas en forma parcial y Centro en forma total.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Lomas Este (Villa Allende)",
+      "Las Rosas (Villa Allende)",
+      "Villa Allende Centro (Villa Allende)"
+    ],
+    "zonas": [
+      "Villa Allende"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Villa Allende"
+    ]
+  },
+  {
+    "localidad": "Villa Nueva",
+    "fecha": "2026-12-19",
+    "desde": "06:00",
+    "hasta": "08:00",
+    "zona": "Zona Industrial, barrios Villa del Parque, La Floresta, Portal de la Costa, La Reserva, Roca, Portal del Sol, Masterplan, Sarmiento, Mt de las Cabanillas, Del Rosario, M.T. Cabanillas, Centro, Residencial America, Las Quintas, Los Olmos, Florida, Medalla Milagrosa, Malvinas Argentinas, El Vallecito, Pinar de las Tejas, San Antonio, Agua Clara, Ecotec, Rincon Escondido y Miraflores, Centro Empleados de Comercio, Costa de Oro y Prado Español.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Villa del Parque (Villa Nueva)",
+      "Floresta (Villa Nueva)",
+      "Portal de la Costa (Villa Nueva)",
+      "La Reserva (Villa Nueva)",
+      "Portal del Sol (Villa Nueva)",
+      "Sarmiento (Villa Nueva)",
+      "Centro (Villa Nueva)",
+      "Residencial América (Villa Nueva)",
+      "Las Quintas (Villa Nueva)",
+      "Los Olmos (Villa Nueva)",
+      "Florida (Villa Nueva)",
+      "Medalla Milagrosa (Villa Nueva)",
+      "Malvinas Argentinas (Villa Nueva)",
+      "El Vallecito (Villa Nueva)",
+      "Pinar de Las Tejas (Villa Nueva)",
+      "San Antonio (Villa Nueva)",
+      "Agua Clara (Villa Nueva)",
+      "Costa de Oro (Villa Nueva)",
+      "Prado Español (Villa Nueva)"
+    ],
+    "zonas": [
+      "Villa Nueva"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Villa Nueva"
+    ]
+  },
+  {
     "localidad": "Rio Ceballos",
     "fecha": "2026-12-19",
     "desde": "06:15",
@@ -27040,6 +27098,96 @@
     "parciales": [
       "Unquillo",
       "Río Ceballos"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-19",
+    "desde": "07:30",
+    "hasta": "12:30",
+    "zona": "barrio SEP en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Barrio SEP"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-19",
+    "desde": "08:00",
+    "hasta": "11:30",
+    "zona": "barrios Los Pinos y Balcones del Este en forma total. Y barrios Yofre Sud y General Pueyrredón en forma parcial.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Los Pinos",
+      "Balcones del Este",
+      "Yofre Sud",
+      "General Pueyrredon"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-19",
+    "desde": "08:00",
+    "hasta": "12:30",
+    "zona": "barrios Parque Alto Hermoso, Alto Hermoso y Villa Warclade en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Alto Hermoso"
+    ],
+    "zonas": [],
+    "sinUbicar": [
+      "parque alto hermoso",
+      "villa warclade"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-19",
+    "desde": "14:00",
+    "hasta": "18:00",
+    "zona": "Área comprendida por las calles Marcelo T. de Alvear, Ayacucho y Dean Funes, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "area comprendida por las calles marcelo t de alvear ayacucho y dean funes"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-19",
+    "desde": "14:30",
+    "hasta": "16:30",
+    "zona": "barrio Guiñazu Sur en forma total.",
+    "afectacion": "total",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Guiñazú Sud"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-19",
+    "desde": "15:00",
+    "hasta": "17:30",
+    "zona": "Área comprendida por las calles Bv. Illia entre Paraná y Balcarse.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "area comprendida por las calles bv illia entre parana y balcarse"
     ]
   },
   {
