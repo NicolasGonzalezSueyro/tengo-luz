@@ -26321,6 +26321,27 @@
     "sinUbicar": []
   },
   {
+    "localidad": "Parque Siquiman",
+    "fecha": "2026-12-17",
+    "desde": "08:30",
+    "hasta": "11:50",
+    "zona": "barrios Tierra de Ensueño y Las Flores y Centro en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Villa Parque Siquiman"
+    ],
+    "sinUbicar": [
+      "tierra ensueno",
+      "las flores",
+      "centro"
+    ],
+    "parciales": [
+      "Villa Parque Siquiman"
+    ]
+  },
+  {
     "localidad": "Laborde",
     "fecha": "2026-12-17",
     "desde": "09:00",
@@ -26882,6 +26903,20 @@
   {
     "localidad": "Córdoba",
     "fecha": "2026-12-18",
+    "desde": "07:30",
+    "hasta": "13:30",
+    "zona": "Camino a Capilla de Los Remedios (al este de la autopista Córdoba-Rosario) en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "camino a capilla de los remedios al este de la autopista cordoba rosario"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-18",
     "desde": "13:30",
     "hasta": "13:45",
     "zona": "Localidades de Arroyo Cabral, Dalmacio Vélez Sarsfield, Las Perdices, Luca y Ticino.",
@@ -26894,6 +26929,21 @@
       "Las Perdices",
       "Luca",
       "Ticino"
+    ],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Charras",
+    "fecha": "2026-12-18",
+    "desde": "16:00",
+    "hasta": "17:00",
+    "zona": "Localidades Charras y Olaeta.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Charras",
+      "Olaeta"
     ],
     "sinUbicar": []
   },
@@ -26956,5 +27006,126 @@
       "Alto Alegre"
     ],
     "sinUbicar": []
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-21",
+    "desde": "08:00",
+    "hasta": "09:00",
+    "zona": "Desde calle Rivera Indarte hasta Maipú, entre Goyena y San Luis.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Laborde"
+    ]
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-21",
+    "desde": "09:00",
+    "hasta": "10:00",
+    "zona": "Ruta Provincial N° 11 (Dulcera cordobesa).",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [
+      "ruta provincial n 11 dulcera cordobesa"
+    ],
+    "parciales": [
+      "Laborde"
+    ]
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-21",
+    "desde": "10:00",
+    "hasta": "11:00",
+    "zona": "Desde calle Pedro Goyena hasta Esquiu, entre Rivera Indarte y Oncativo.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Laborde"
+    ]
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-21",
+    "desde": "11:00",
+    "hasta": "12:00",
+    "zona": "Desde calle Alsina hasta Vélez Sarsfield, entre Laprida y pasaje Sagrado Corazón.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Laborde"
+    ]
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-21",
+    "desde": "12:00",
+    "hasta": "13:00",
+    "zona": "Desde calle M. Estrada hasta Alberdi, entre Vélez Sarsfield y Castro Barros.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Laborde"
+    ]
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-21",
+    "desde": "13:00",
+    "hasta": "14:00",
+    "zona": "Desde calle Castro Barros hasta Alvear, entre Lavalle y Alberdi.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Laborde"
+    ]
+  },
+  {
+    "localidad": "Laborde",
+    "fecha": "2026-12-21",
+    "desde": "14:00",
+    "hasta": "15:00",
+    "zona": "Desde calle J. M Paz hasta Vélez Sarsfield, entre Esquiú y Urquiza.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Laborde"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Laborde"
+    ]
   }
 ]

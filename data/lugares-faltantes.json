@@ -1030,6 +1030,16 @@
   "veces": 2
  },
  {
+  "nombre": "Las Flores",
+  "localidad": "Villa Parque Siquiman",
+  "veces": 2
+ },
+ {
+  "nombre": "Tierra de Ensueño",
+  "localidad": "Villa Parque Siquiman",
+  "veces": 2
+ },
+ {
   "nombre": "Bueno",
   "localidad": "Alta Gracia",
   "veces": 1
@@ -2500,17 +2510,12 @@
   "veces": 1
  },
  {
-  "nombre": "Las Flores",
+  "nombre": "Centro",
   "localidad": "Villa Parque Siquiman",
   "veces": 1
  },
  {
   "nombre": "Parque Siquiman",
-  "localidad": "Villa Parque Siquiman",
-  "veces": 1
- },
- {
-  "nombre": "Tierra de Ensueño",
   "localidad": "Villa Parque Siquiman",
   "veces": 1
  },
