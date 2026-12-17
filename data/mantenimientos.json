@@ -26948,6 +26948,101 @@
     "sinUbicar": []
   },
   {
+    "localidad": "Rio Ceballos",
+    "fecha": "2026-12-19",
+    "desde": "06:15",
+    "hasta": "06:30",
+    "zona": "Ruta E53 desde Estación Transformadora Río Ceballos hasta Aires del Nordeste, barrios El Cedro en forma parcial, Parque Lujan, Los Vascos, Sábato en forma parcial, Prosur en forma parcial, Nuevo Río Ceballos en forma parcial, Bela Vista, Villa Catalina en forma parcial, Aires del Nordeste. Av. Sabattini de Ruta E53 a Av. San Martin, Loteo La Bancaria, San Cayetano de La Divina Providencia en forma parcial y Los Talitas en forma parcial. Y en la localidad de Unquillo: barrios Villa Tortosa, Loteo La Bancaria en forma parcial, Cruz del Norte 1 y 2, San José, Cigarrales B, Villa Las Mercedes, Centro en forma parcial, Villa Forchieri, Progreso, Gobernador Pizarro, San Cayetano de La Divina Providencia en forma parcial y Spilimbergo.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Bela Vista (Río Ceballos)",
+      "Aires Del Nordeste (Río Ceballos)"
+    ],
+    "zonas": [
+      "Río Ceballos"
+    ],
+    "sinUbicar": [
+      "ruta e53",
+      "la bancaria",
+      "san cayetano la divina providencia",
+      "los talitas",
+      "villa tortosa",
+      "cruz norte 1",
+      "cruz norte 2",
+      "san jose",
+      "cigarrales b",
+      "villa las mercedes",
+      "centro",
+      "villa forchieri",
+      "progreso",
+      "gobernador pizarro",
+      "spilimbergo"
+    ],
+    "parciales": [
+      "Río Ceballos"
+    ]
+  },
+  {
+    "localidad": "Rio Ceballos",
+    "fecha": "2026-12-19",
+    "desde": "06:45",
+    "hasta": "07:00",
+    "zona": "En las localidades de Unquillo y de Río Ceballos: barrios Molinos de Viento en forma parcial, Residencial Centro, Lomas de Mendiolaza, Country 4 hojas, Cigarrales, Cigarrales ¿A¿, Cigarrales ¿B¿, Lomas de Cigarrales, La Loma, Villa Herrera, Alto Alegre, Parque Serrano, Centro en forma parcial, Residencial, I.P.V. Unquillo, Villa Aurora, Mutual, Las Ensenadas en forma parcial, Villa Eleonor, Corral de Barrancas. Los Talitas, San Miguel, Providencia, Villa Diaz, barrio Norte en forma parcial, Villa Aurora, Lomas de Zupay, Quebrada Honda, Los Quebrachitos, Las Marías, Villa Cabana. Y barrios El Cedro en forma parcial, Parque Atalaya, Sábato, La Amistad en forma parcial, Don Justo Pietri, Parque Guerrero, Altos de Lujan, IPV Loza y barrio Loza.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Los Cigarrales A (Unquillo)",
+      "Loma del Cigarral (Unquillo)",
+      "La Loma (Unquillo)",
+      "Villa Herbera (Unquillo)",
+      "Alto Alegre (Unquillo)",
+      "Parque Serrano (Unquillo)",
+      "Centro (Unquillo)",
+      "Residencial (Unquillo)",
+      "Villa Aurora (Unquillo)",
+      "Mutual (Unquillo)",
+      "Las Ensenadas (Unquillo)",
+      "Corral de Barrancas (Unquillo)",
+      "Los Talitas (Unquillo)",
+      "Villa San Miguel (Unquillo)",
+      "La Providencia (Unquillo)",
+      "Villa Diaz (Unquillo)",
+      "Norte (Unquillo)",
+      "Lomaz del Zupay (Unquillo)",
+      "Quebrada Honda (Unquillo)",
+      "Los Quebrachitos (Unquillo)",
+      "Las Marías (Unquillo)",
+      "Villa Cabana (Unquillo)",
+      "El Cedro (Río Ceballos)",
+      "Altos de Luján (Río Ceballos)",
+      "Loza (Río Ceballos)"
+    ],
+    "zonas": [
+      "Unquillo",
+      "Río Ceballos"
+    ],
+    "sinUbicar": [
+      "molinos viento",
+      "residencial centro",
+      "lomas mendiolaza",
+      "country 4 hojas",
+      "cigarrales",
+      "i p v unquillo",
+      "villa eleonor",
+      "parque atalaya",
+      "sabato",
+      "la amistad",
+      "don justo pietri",
+      "parque guerrero",
+      "ipv loza"
+    ],
+    "parciales": [
+      "Unquillo",
+      "Río Ceballos"
+    ]
+  },
+  {
     "localidad": "Córdoba",
     "fecha": "2026-12-19",
     "desde": "16:30",
@@ -26968,6 +27063,27 @@
       "Pueblo Italiano",
       "Viamonte",
       "La Cesira"
+    ]
+  },
+  {
+    "localidad": "Rio Cuarto",
+    "fecha": "2026-12-20",
+    "desde": "06:00",
+    "hasta": "07:15",
+    "zona": "barrios Quintitas Golf, V. Dalcar, loteo zona Oeste y Las Quintas.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Quintitas Golf (Río Cuarto)"
+    ],
+    "zonas": [
+      "Río Cuarto"
+    ],
+    "sinUbicar": [
+      "v dalcar"
+    ],
+    "parciales": [
+      "Río Cuarto"
     ]
   },
   {
@@ -27126,6 +27242,179 @@
     "sinUbicar": [],
     "parciales": [
       "Laborde"
+    ]
+  },
+  {
+    "localidad": "Pascanas",
+    "fecha": "2026-12-22",
+    "desde": "08:00",
+    "hasta": "09:00",
+    "zona": "Desde calle José Román hasta Roque Sáenz Peña, entre Ing. Jorge Salcedo e Int. Albarracín.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Pascanas"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Pascanas"
+    ]
+  },
+  {
+    "localidad": "Pascanas",
+    "fecha": "2026-12-22",
+    "desde": "09:00",
+    "hasta": "10:00",
+    "zona": "Desde calle Int. Jorge Salcedo hasta Ramona Córdoba, entre José Román y Roque Sáenz Peña.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Pascanas"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Pascanas"
+    ]
+  },
+  {
+    "localidad": "Pascanas",
+    "fecha": "2026-12-22",
+    "desde": "10:00",
+    "hasta": "11:00",
+    "zona": "Desde calle Roque Sáenz Peña hasta Rivadavia, entre Ramona Córdoba y 9 de Julio.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Pascanas"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Pascanas"
+    ],
+    "sector": [
+      [
+        -63.04589,
+        -33.11924
+      ],
+      [
+        -63.04572,
+        -33.11978
+      ],
+      [
+        -63.04524,
+        -33.12018
+      ],
+      [
+        -63.0446,
+        -33.12032
+      ],
+      [
+        -63.04396,
+        -33.12018
+      ],
+      [
+        -63.04349,
+        -33.11978
+      ],
+      [
+        -63.04331,
+        -33.11924
+      ],
+      [
+        -63.04349,
+        -33.1187
+      ],
+      [
+        -63.04396,
+        -33.11831
+      ],
+      [
+        -63.0446,
+        -33.11817
+      ],
+      [
+        -63.04524,
+        -33.11831
+      ],
+      [
+        -63.04572,
+        -33.1187
+      ],
+      [
+        -63.04589,
+        -33.11924
+      ]
+    ]
+  },
+  {
+    "localidad": "Pascanas",
+    "fecha": "2026-12-22",
+    "desde": "11:00",
+    "hasta": "12:00",
+    "zona": "Desde calle Rolandi hasta Bv. San Martin, entre Av. Argentina y Córdoba.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Pascanas"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Pascanas"
+    ]
+  },
+  {
+    "localidad": "Pascanas",
+    "fecha": "2026-12-22",
+    "desde": "12:00",
+    "hasta": "13:00",
+    "zona": "Desde calle 25 de Mayo hasta Ramona Córdoba, entre Rolandi y Gral. Paz.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Pascanas"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Pascanas"
+    ]
+  },
+  {
+    "localidad": "Pascanas",
+    "fecha": "2026-12-22",
+    "desde": "13:00",
+    "hasta": "14:00",
+    "zona": "Desde calle 25 de Mayo hasta Ramona Córdoba, entre Gral. Paz y Rivadavia.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Pascanas"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Pascanas"
+    ]
+  },
+  {
+    "localidad": "Pascanas",
+    "fecha": "2026-12-22",
+    "desde": "14:00",
+    "hasta": "15:00",
+    "zona": "Desde calle 9 de Julio hasta Av. Argentina, entre Roque Sáenz Peña y Bv. San Martin.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Pascanas"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Pascanas"
     ]
   }
 ]
