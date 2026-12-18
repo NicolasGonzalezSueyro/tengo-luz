@@ -27010,35 +27010,60 @@
     "fecha": "2026-12-19",
     "desde": "06:15",
     "hasta": "06:30",
-    "zona": "Ruta E53 desde Estación Transformadora Río Ceballos hasta Aires del Nordeste, barrios El Cedro en forma parcial, Parque Lujan, Los Vascos, Sábato en forma parcial, Prosur en forma parcial, Nuevo Río Ceballos en forma parcial, Bela Vista, Villa Catalina en forma parcial, Aires del Nordeste. Av. Sabattini de Ruta E53 a Av. San Martin, Loteo La Bancaria, San Cayetano de La Divina Providencia en forma parcial y Los Talitas en forma parcial. Y en la localidad de Unquillo: barrios Villa Tortosa, Loteo La Bancaria en forma parcial, Cruz del Norte 1 y 2, San José, Cigarrales B, Villa Las Mercedes, Centro en forma parcial, Villa Forchieri, Progreso, Gobernador Pizarro, San Cayetano de La Divina Providencia en forma parcial y Spilimbergo.",
-    "afectacion": "parcial",
+    "zona": "Barrios El Cedro, Parque Luján, Los Vascos, Sábato, Prosur, Nuevo Río Ceballos, Bela Vista, Villa Catalina y Aires del Nordeste.",
+    "afectacion": null,
     "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [
+      "El Cedro (Río Ceballos)",
       "Bela Vista (Río Ceballos)",
+      "Villa Catalina (Río Ceballos)",
       "Aires Del Nordeste (Río Ceballos)"
     ],
     "zonas": [
       "Río Ceballos"
     ],
     "sinUbicar": [
-      "ruta e53",
-      "la bancaria",
-      "san cayetano la divina providencia",
-      "los talitas",
-      "villa tortosa",
-      "cruz norte 1",
-      "cruz norte 2",
-      "san jose",
-      "cigarrales b",
-      "villa las mercedes",
-      "centro",
-      "villa forchieri",
-      "progreso",
-      "gobernador pizarro",
-      "spilimbergo"
+      "parque lujan",
+      "los vascos",
+      "sabato",
+      "prosur",
+      "nuevo rio ceballos"
     ],
     "parciales": [
       "Río Ceballos"
+    ]
+  },
+  {
+    "localidad": "Unquillo",
+    "fecha": "2026-12-19",
+    "desde": "06:15",
+    "hasta": "06:30",
+    "zona": "Barrios Loteo La Bancaria, San Cayetano de la Divina Providencia, Los Talitas, Villa Tortosa, Cruz del Norte 1 y 2, San José, Cigarrales B, Villa Las Mercedes, Centro, Villa Forchieri, Progreso, Gobernador Pizarro y Spilimbergo.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "La Bancaria (Unquillo)",
+      "San Cayetano de la Divina Providencia (Unquillo)",
+      "Los Talitas (Unquillo)",
+      "Villa Tortosa (Unquillo)",
+      "San Jose (Unquillo)",
+      "Los Cigarrales A (Unquillo)",
+      "Villa las Mercedes (Unquillo)",
+      "Centro (Unquillo)",
+      "Villa Forchieri (Unquillo)",
+      "Progreso (Unquillo)",
+      "Gobernador Pizarro (Unquillo)",
+      "Spillimbergo (Unquillo)"
+    ],
+    "zonas": [
+      "Unquillo"
+    ],
+    "sinUbicar": [
+      "cruz norte 1",
+      "cruz norte 2"
+    ],
+    "parciales": [
+      "Unquillo"
     ]
   },
   {
@@ -27046,8 +27071,36 @@
     "fecha": "2026-12-19",
     "desde": "06:45",
     "hasta": "07:00",
-    "zona": "En las localidades de Unquillo y de Río Ceballos: barrios Molinos de Viento en forma parcial, Residencial Centro, Lomas de Mendiolaza, Country 4 hojas, Cigarrales, Cigarrales ¿A¿, Cigarrales ¿B¿, Lomas de Cigarrales, La Loma, Villa Herrera, Alto Alegre, Parque Serrano, Centro en forma parcial, Residencial, I.P.V. Unquillo, Villa Aurora, Mutual, Las Ensenadas en forma parcial, Villa Eleonor, Corral de Barrancas. Los Talitas, San Miguel, Providencia, Villa Diaz, barrio Norte en forma parcial, Villa Aurora, Lomas de Zupay, Quebrada Honda, Los Quebrachitos, Las Marías, Villa Cabana. Y barrios El Cedro en forma parcial, Parque Atalaya, Sábato, La Amistad en forma parcial, Don Justo Pietri, Parque Guerrero, Altos de Lujan, IPV Loza y barrio Loza.",
-    "afectacion": "parcial",
+    "zona": "Barrios El Cedro, Parque Atalaya, Sábato, La Amistad, Don Justo Pietri, Parque Guerrero, Altos de Luján, IPV Loza y Loza.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "El Cedro (Río Ceballos)",
+      "Altos de Luján (Río Ceballos)",
+      "Loza (Río Ceballos)"
+    ],
+    "zonas": [
+      "Río Ceballos"
+    ],
+    "sinUbicar": [
+      "parque atalaya",
+      "sabato",
+      "la amistad",
+      "don justo pietri",
+      "parque guerrero",
+      "ipv loza"
+    ],
+    "parciales": [
+      "Río Ceballos"
+    ]
+  },
+  {
+    "localidad": "Unquillo",
+    "fecha": "2026-12-19",
+    "desde": "06:45",
+    "hasta": "07:00",
+    "zona": "Barrios Molinos de Viento, Residencial Centro, Lomas de Mendiolaza, Country 4 Hojas, Cigarrales A y B, Lomas de Cigarrales, La Loma, Villa Herrera, Alto Alegre, Parque Serrano, Centro, Residencial, IPV Unquillo, Villa Aurora, Mutual, Las Ensenadas, Villa Eleonor, Corral de Barrancas, Los Talitas, San Miguel, Providencia, Villa Díaz, Norte, Villa Aurora, Lomas de Zupay, Quebrada Honda, Los Quebrachitos, Las Marías y Villa Cabana.",
+    "afectacion": null,
     "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [
       "Los Cigarrales A (Unquillo)",
@@ -27071,33 +27124,21 @@
       "Quebrada Honda (Unquillo)",
       "Los Quebrachitos (Unquillo)",
       "Las Marías (Unquillo)",
-      "Villa Cabana (Unquillo)",
-      "El Cedro (Río Ceballos)",
-      "Altos de Luján (Río Ceballos)",
-      "Loza (Río Ceballos)"
+      "Villa Cabana (Unquillo)"
     ],
     "zonas": [
-      "Unquillo",
-      "Río Ceballos"
+      "Unquillo"
     ],
     "sinUbicar": [
       "molinos viento",
       "residencial centro",
       "lomas mendiolaza",
       "country 4 hojas",
-      "cigarrales",
-      "i p v unquillo",
-      "villa eleonor",
-      "parque atalaya",
-      "sabato",
-      "la amistad",
-      "don justo pietri",
-      "parque guerrero",
-      "ipv loza"
+      "ipv unquillo",
+      "villa eleonor"
     ],
     "parciales": [
-      "Unquillo",
-      "Río Ceballos"
+      "Unquillo"
     ]
   },
   {
@@ -27214,6 +27255,22 @@
     ]
   },
   {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-20",
+    "desde": "05:00",
+    "hasta": "05:15",
+    "zona": "Localidades de Camilo Aldao, Corral de Bustos y Colonia Italiana.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Camilo Aldao",
+      "Corral de Bustos",
+      "Colonia Italiana"
+    ],
+    "sinUbicar": []
+  },
+  {
     "localidad": "Rio Cuarto",
     "fecha": "2026-12-20",
     "desde": "06:00",
@@ -27270,6 +27327,186 @@
       "Alto Alegre"
     ],
     "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-20",
+    "desde": "07:00",
+    "hasta": "11:00",
+    "zona": "Área comprendida por las calles Marcelo T. de Alvear, Jujuy, Humberto Primo y La Rioja en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "area comprendida por las calles marcelo t de alvear jujuy humberto primo y la rioja"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-20",
+    "desde": "07:30",
+    "hasta": "12:30",
+    "zona": "barrios Maldonado y Campos de la Rivera, en forma total.",
+    "afectacion": "total",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Maldonado",
+      "Campo de la Ribera"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-20",
+    "desde": "08:00",
+    "hasta": "11:00",
+    "zona": "barrio Tablada Park en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Tablada Park"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Mattaldi",
+    "fecha": "2026-12-20",
+    "desde": "08:00",
+    "hasta": "12:00",
+    "zona": "Localidad de Mattaldi.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Mattaldi"
+    ],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Estacion General Paz",
+    "fecha": "2026-12-20",
+    "desde": "08:30",
+    "hasta": "08:40",
+    "zona": "Cooperativas de General Paz, de Agua de Oro, de La Granja y de Ascochinga.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Agua de Oro",
+      "La Granja",
+      "Ascochinga"
+    ],
+    "zonas": [
+      "Estación General Paz"
+    ],
+    "sinUbicar": [
+      "cooperativas general paz"
+    ],
+    "parciales": [
+      "Estación General Paz"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-20",
+    "desde": "08:30",
+    "hasta": "11:30",
+    "zona": "Zona comprendida por la calle Belgrano, entre Fructuoso Rivera y Achaval Rodríguez. Y por la calle Achaval Rodríguez entre Belgrano y Marcelo T. de Alvear.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "zona comprendida por la calle belgrano entre fructuoso rivera y achaval rodriguez y por la calle achaval rodriguez entre belgrano y marcelo t de alvear"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-20",
+    "desde": "09:30",
+    "hasta": "12:30",
+    "zona": "barrio General Busots en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "General Bustos"
+    ],
+    "zonas": [],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-20",
+    "desde": "09:30",
+    "hasta": "14:30",
+    "zona": "barrios Parque Norte; Parque Sustentable, Logístico, Industrial y Tecnológico -EJC; Guiñazu y Recreo del Norte, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Recreo del Norte"
+    ],
+    "zonas": [],
+    "sinUbicar": [
+      "parque norte parque sustentable",
+      "logistico",
+      "industrial",
+      "tecnologico ejc guinazu"
+    ]
+  },
+  {
+    "localidad": "Estacion General Paz",
+    "fecha": "2026-12-20",
+    "desde": "17:00",
+    "hasta": "17:10",
+    "zona": "Cooperativas de General Paz, de Agua de Oro, de La Granja y de Ascochinga.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Agua de Oro",
+      "La Granja",
+      "Ascochinga"
+    ],
+    "zonas": [
+      "Estación General Paz"
+    ],
+    "sinUbicar": [
+      "cooperativas general paz"
+    ],
+    "parciales": [
+      "Estación General Paz"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-20",
+    "desde": "17:00",
+    "hasta": "17:15",
+    "zona": "Localidades de Camilo Aldao, Corral de Bustos y Colonia Italiana.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Camilo Aldao",
+      "Corral de Bustos",
+      "Colonia Italiana"
+    ],
+    "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-21",
+    "desde": "07:30",
+    "hasta": "18:30",
+    "zona": "Guarnición Aérea Córdoba.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "guarnicion aerea cordoba"
+    ]
   },
   {
     "localidad": "Laborde",
@@ -27390,6 +27627,22 @@
     "sinUbicar": [],
     "parciales": [
       "Laborde"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-22",
+    "desde": "07:30",
+    "hasta": "13:30",
+    "zona": "Ruta 9 Norte, a la altura de Estación Juarez Celman, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Zona rural Ruta 9 Norte"
+    ],
+    "sinUbicar": [
+      "altura de estacion juarez celman"
     ]
   },
   {
@@ -27563,6 +27816,186 @@
     "sinUbicar": [],
     "parciales": [
       "Pascanas"
+    ]
+  },
+  {
+    "localidad": "Pascanas",
+    "fecha": "2026-12-23",
+    "desde": "08:00",
+    "hasta": "09:00",
+    "zona": "Sector comprendido por calles Int. Albarracín, Ruta Provincial Nº 11, Com. Pablo Bertinetti e Int. Francisco Pérez.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Pascanas"
+    ],
+    "sinUbicar": [
+      "pablo bertinetti",
+      "int francisco perez"
+    ],
+    "parciales": [
+      "Pascanas"
+    ]
+  },
+  {
+    "localidad": "Pascanas",
+    "fecha": "2026-12-23",
+    "desde": "09:00",
+    "hasta": "10:00",
+    "zona": "Sector comprendido por Ruta Provincial Nº 11.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Pascanas"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Pascanas"
+    ]
+  },
+  {
+    "localidad": "Pascanas",
+    "fecha": "2026-12-23",
+    "desde": "10:00",
+    "hasta": "11:00",
+    "zona": "Sector comprendido por calles Int. Albarracín, Ruta Provincial Nº 11, Com. Pablo Bertinetti y Dr. Rolando Dallaglio.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Pascanas"
+    ],
+    "sinUbicar": [
+      "pablo bertinetti",
+      "doctor rolando dallaglio"
+    ],
+    "parciales": [
+      "Pascanas"
+    ]
+  },
+  {
+    "localidad": "Pascanas",
+    "fecha": "2026-12-23",
+    "desde": "11:00",
+    "hasta": "12:00",
+    "zona": "Sector comprendido por calles Int. Albarracín, Ruta Provincial Nº 11, Dr. Rolando Dallaglio y Com. Cipriano Azcuaga.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Pascanas"
+    ],
+    "sinUbicar": [
+      "cipriano azcuaga"
+    ],
+    "parciales": [
+      "Pascanas"
+    ]
+  },
+  {
+    "localidad": "General Cabrera",
+    "fecha": "2026-12-23",
+    "desde": "14:00",
+    "hasta": "15:00",
+    "zona": "Sector comprendido por calles Bv. España, Avenida San Martín, 25 de Mayo y Mitre.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "General Cabrera"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "General Cabrera"
+    ],
+    "sector": [
+      [
+        -63.87286,
+        -32.80938
+      ],
+      [
+        -63.87281,
+        -32.80956
+      ],
+      [
+        -63.87116,
+        -32.81121
+      ],
+      [
+        -63.871,
+        -32.81135
+      ],
+      [
+        -63.87079,
+        -32.81139
+      ],
+      [
+        -63.87058,
+        -32.81135
+      ],
+      [
+        -63.86746,
+        -32.80925
+      ],
+      [
+        -63.8673,
+        -32.80912
+      ],
+      [
+        -63.86725,
+        -32.80894
+      ],
+      [
+        -63.8673,
+        -32.80876
+      ],
+      [
+        -63.86894,
+        -32.8071
+      ],
+      [
+        -63.8691,
+        -32.80697
+      ],
+      [
+        -63.86931,
+        -32.80692
+      ],
+      [
+        -63.86953,
+        -32.80697
+      ],
+      [
+        -63.87265,
+        -32.80907
+      ],
+      [
+        -63.87281,
+        -32.8092
+      ],
+      [
+        -63.87286,
+        -32.80938
+      ]
+    ]
+  },
+  {
+    "localidad": "General Cabrera",
+    "fecha": "2026-12-23",
+    "desde": "15:00",
+    "hasta": "16:00",
+    "zona": "Sector comprendido por calles Chacabuco, Buenos Aires, Salta, Belgrano, Rivadavia y Santa Fe.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "General Cabrera"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "General Cabrera"
     ]
   }
 ]

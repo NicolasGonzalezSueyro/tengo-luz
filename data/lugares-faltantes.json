@@ -1,11 +1,16 @@
 [
  {
+  "nombre": "Sábato",
+  "localidad": "Río Ceballos",
+  "veces": 9
+ },
+ {
   "nombre": "Villa Corema",
   "localidad": "Río Ceballos",
   "veces": 9
  },
  {
-  "nombre": "Sábato",
+  "nombre": "Don Justo Pietri",
   "localidad": "Río Ceballos",
   "veces": 7
  },
@@ -32,11 +37,6 @@
  {
   "nombre": "Talar del Este",
   "localidad": "Mendiolaza",
-  "veces": 6
- },
- {
-  "nombre": "Don Justo Pietri",
-  "localidad": "Río Ceballos",
   "veces": 6
  },
  {
@@ -71,6 +71,26 @@
  },
  {
   "nombre": "Los Nogales Norte",
+  "localidad": "Río Ceballos",
+  "veces": 5
+ },
+ {
+  "nombre": "Los Vascos",
+  "localidad": "Río Ceballos",
+  "veces": 5
+ },
+ {
+  "nombre": "Nuevo Río Ceballos",
+  "localidad": "Río Ceballos",
+  "veces": 5
+ },
+ {
+  "nombre": "Parque Luján",
+  "localidad": "Río Ceballos",
+  "veces": 5
+ },
+ {
+  "nombre": "Prosur",
   "localidad": "Río Ceballos",
   "veces": 5
  },
@@ -150,11 +170,6 @@
   "veces": 4
  },
  {
-  "nombre": "Centro",
-  "localidad": "Río Ceballos",
-  "veces": 4
- },
- {
   "nombre": "Coop",
   "localidad": "Río Ceballos",
   "veces": 4
@@ -165,27 +180,27 @@
   "veces": 4
  },
  {
-  "nombre": "Los Vascos",
+  "nombre": "IPV Loza",
   "localidad": "Río Ceballos",
   "veces": 4
  },
  {
-  "nombre": "Nuevo Río Ceballos",
+  "nombre": "La Amistad",
   "localidad": "Río Ceballos",
   "veces": 4
  },
  {
-  "nombre": "Parque Luján",
+  "nombre": "Parque Atalaya",
+  "localidad": "Río Ceballos",
+  "veces": 4
+ },
+ {
+  "nombre": "Parque Guerrero",
   "localidad": "Río Ceballos",
   "veces": 4
  },
  {
   "nombre": "Plan Amuchástegui",
-  "localidad": "Río Ceballos",
-  "veces": 4
- },
- {
-  "nombre": "Prosur",
   "localidad": "Río Ceballos",
   "veces": 4
  },
@@ -340,6 +355,11 @@
   "veces": 3
  },
  {
+  "nombre": "Centro",
+  "localidad": "Río Ceballos",
+  "veces": 3
+ },
+ {
   "nombre": "Don Bosco",
   "localidad": "Río Ceballos",
   "veces": 3
@@ -355,22 +375,12 @@
   "veces": 3
  },
  {
-  "nombre": "IPV Loza",
-  "localidad": "Río Ceballos",
-  "veces": 3
- },
- {
   "nombre": "Isquitipe",
   "localidad": "Río Ceballos",
   "veces": 3
  },
  {
   "nombre": "La Adelina",
-  "localidad": "Río Ceballos",
-  "veces": 3
- },
- {
-  "nombre": "La Amistad",
   "localidad": "Río Ceballos",
   "veces": 3
  },
@@ -396,16 +406,6 @@
  },
  {
   "nombre": "Moreyra",
-  "localidad": "Río Ceballos",
-  "veces": 3
- },
- {
-  "nombre": "Parque Atalaya",
-  "localidad": "Río Ceballos",
-  "veces": 3
- },
- {
-  "nombre": "Parque Guerrero",
   "localidad": "Río Ceballos",
   "veces": 3
  },
@@ -535,7 +535,17 @@
   "veces": 2
  },
  {
+  "nombre": "Colonia Italiana",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Corral Barrancas",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
+  "nombre": "Corral Bustos",
   "localidad": "Córdoba",
   "veces": 2
  },
@@ -660,6 +670,11 @@
   "veces": 2
  },
  {
+  "nombre": "Localidades Camilo Aldao",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "Localidades Campillo",
   "localidad": "Córdoba",
   "veces": 2
@@ -775,6 +790,11 @@
   "veces": 2
  },
  {
+  "nombre": "Ruta 9 Norte",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "San Cayetano La Divina Providencia",
   "localidad": "Córdoba",
   "veces": 2
@@ -870,6 +890,11 @@
   "veces": 2
  },
  {
+  "nombre": "Cooperativas de General Paz",
+  "localidad": "Estación General Paz",
+  "veces": 2
+ },
+ {
   "nombre": "Calpivan",
   "localidad": "La Calera",
   "veces": 2
@@ -895,22 +920,17 @@
   "veces": 2
  },
  {
+  "nombre": "Pablo Bertinetti",
+  "localidad": "Pascanas",
+  "veces": 2
+ },
+ {
   "nombre": "Malvinas",
   "localidad": "Pilar",
   "veces": 2
  },
  {
   "nombre": "Bella Vista Libertador San Martín",
-  "localidad": "Río Ceballos",
-  "veces": 2
- },
- {
-  "nombre": "La Bancaria",
-  "localidad": "Río Ceballos",
-  "veces": 2
- },
- {
-  "nombre": "Progreso",
   "localidad": "Río Ceballos",
   "veces": 2
  },
@@ -1350,12 +1370,22 @@
   "veces": 1
  },
  {
+  "nombre": "Guarnicion Aerea Cordoba",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Huanchilla",
   "localidad": "Córdoba",
   "veces": 1
  },
  {
   "nombre": "Ichu Cruz",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Industrial",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1475,6 +1505,11 @@
   "veces": 1
  },
  {
+  "nombre": "Logistico",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Los Espinillos Barrios La Gruta",
   "localidad": "Córdoba",
   "veces": 1
@@ -1555,6 +1590,11 @@
   "veces": 1
  },
  {
+  "nombre": "Parque Norte Parque Sustentable",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Paso La Pampa",
   "localidad": "Córdoba",
   "veces": 1
@@ -1595,11 +1635,6 @@
   "veces": 1
  },
  {
-  "nombre": "Ruta 9 Norte",
-  "localidad": "Córdoba",
-  "veces": 1
- },
- {
   "nombre": "San Basilio",
   "localidad": "Córdoba",
   "veces": 1
@@ -1626,6 +1661,11 @@
  },
  {
   "nombre": "Soles Serranos",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Tecnologico Ejc Guinazu",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -2030,6 +2070,21 @@
   "veces": 1
  },
  {
+  "nombre": "Cipriano Azcuaga",
+  "localidad": "Pascanas",
+  "veces": 1
+ },
+ {
+  "nombre": "Dr Rolando Dallaglio",
+  "localidad": "Pascanas",
+  "veces": 1
+ },
+ {
+  "nombre": "Int Francisco Pérez",
+  "localidad": "Pascanas",
+  "veces": 1
+ },
+ {
   "nombre": "General Paz",
   "localidad": "Pilar",
   "veces": 1
@@ -2037,11 +2092,6 @@
  {
   "nombre": "Derivación D U A R",
   "localidad": "Potrero de Garay",
-  "veces": 1
- },
- {
-  "nombre": "Cigarrales B",
-  "localidad": "Río Ceballos",
   "veces": 1
  },
  {
@@ -2055,22 +2105,7 @@
   "veces": 1
  },
  {
-  "nombre": "Cruz del Norte 1",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
-  "nombre": "Cruz del Norte 2",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
   "nombre": "El Pueblito Secciones M",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
-  "nombre": "Gobernador Pizarro",
   "localidad": "Río Ceballos",
   "veces": 1
  },
@@ -2085,32 +2120,7 @@
   "veces": 1
  },
  {
-  "nombre": "Los Talitas",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
-  "nombre": "San José",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
-  "nombre": "Spilimbergo",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
-  "nombre": "Villa Forchieri",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
-  "nombre": "Villa Las Mercedes",
-  "localidad": "Río Ceballos",
-  "veces": 1
- },
- {
-  "nombre": "Villa Tortosa",
+  "nombre": "Progreso",
   "localidad": "Río Ceballos",
   "veces": 1
  },
@@ -2345,17 +2355,17 @@
   "veces": 1
  },
  {
-  "nombre": "Cigarrales",
+  "nombre": "Country 4 Hojas",
   "localidad": "Unquillo",
   "veces": 1
  },
  {
-  "nombre": "Country 4 hojas",
+  "nombre": "Cruz del Norte 1",
   "localidad": "Unquillo",
   "veces": 1
  },
  {
-  "nombre": "Don Justo Pietri",
+  "nombre": "Cruz del Norte 2",
   "localidad": "Unquillo",
   "veces": 1
  },
@@ -2365,22 +2375,12 @@
   "veces": 1
  },
  {
-  "nombre": "I P V Unquillo",
-  "localidad": "Unquillo",
-  "veces": 1
- },
- {
   "nombre": "IPV",
   "localidad": "Unquillo",
   "veces": 1
  },
  {
-  "nombre": "IPV Loza",
-  "localidad": "Unquillo",
-  "veces": 1
- },
- {
-  "nombre": "La Amistad",
+  "nombre": "IPV Unquillo",
   "localidad": "Unquillo",
   "veces": 1
  },
@@ -2395,22 +2395,7 @@
   "veces": 1
  },
  {
-  "nombre": "Parque Atalaya",
-  "localidad": "Unquillo",
-  "veces": 1
- },
- {
-  "nombre": "Parque Guerrero",
-  "localidad": "Unquillo",
-  "veces": 1
- },
- {
   "nombre": "Residencial Centro",
-  "localidad": "Unquillo",
-  "veces": 1
- },
- {
-  "nombre": "Sábato",
   "localidad": "Unquillo",
   "veces": 1
  },
