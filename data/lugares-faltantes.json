@@ -1230,6 +1230,11 @@
   "veces": 1
  },
  {
+  "nombre": "Antigua Estancia",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Atahona",
   "localidad": "Córdoba",
   "veces": 1
@@ -1366,6 +1371,11 @@
  },
  {
   "nombre": "Fonavi",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Gama Norte Ii",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1566,6 +1576,11 @@
  },
  {
   "nombre": "Pampa Alta",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Pan Azucar",
   "localidad": "Córdoba",
   "veces": 1
  },

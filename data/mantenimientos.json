@@ -27632,6 +27632,31 @@
   {
     "localidad": "Córdoba",
     "fecha": "2026-12-22",
+    "desde": "06:00",
+    "hasta": "07:00",
+    "zona": "Localidad de Villa Allende: barrios Lomas Sur, Pan de Azúcar, Antigua Estancia y Comarca de Allende. Córdoba capital: barrios Norte I y Villa Cornú.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Lomas Sur (Villa Allende)",
+      "Pan de Azúcar (Villa Allende)",
+      "Antigua Estancia (Villa Allende)",
+      "Villa Cornú (Villa Allende)"
+    ],
+    "zonas": [
+      "Villa Allende"
+    ],
+    "sinUbicar": [
+      "comarca allende",
+      "norte i"
+    ],
+    "parciales": [
+      "Villa Allende"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-22",
     "desde": "07:30",
     "hasta": "13:30",
     "zona": "Ruta 9 Norte, a la altura de Estación Juarez Celman, en forma parcial.",
@@ -27643,6 +27668,20 @@
     ],
     "sinUbicar": [
       "altura de estacion juarez celman"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-22",
+    "desde": "07:30",
+    "hasta": "13:30",
+    "zona": "Sector comprendido por Ruta Nº 9 Norte, a la altura de Estación Juárez Celman, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "sector comprendido por ruta n 9 norte a la altura de estacion juarez celman"
     ]
   },
   {
@@ -27816,6 +27855,38 @@
     "sinUbicar": [],
     "parciales": [
       "Pascanas"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-23",
+    "desde": "07:00",
+    "hasta": "10:00",
+    "zona": "Barrios Gama Norte II, Autódromo, Argüello Norte y El Cerrito.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Autódromo",
+      "Argüello Norte",
+      "El Cerrito"
+    ],
+    "zonas": [],
+    "sinUbicar": [
+      "gama norte ii"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-23",
+    "desde": "07:30",
+    "hasta": "13:30",
+    "zona": "Sector comprendido por Zona Rural de Camino a Capilla de los Remedios, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "sector comprendido por zona rural de camino a capilla de los remedios"
     ]
   },
   {
