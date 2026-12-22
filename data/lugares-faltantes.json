@@ -790,11 +790,6 @@
   "veces": 2
  },
  {
-  "nombre": "Ruta 9 Norte",
-  "localidad": "Córdoba",
-  "veces": 2
- },
- {
   "nombre": "San Cayetano La Divina Providencia",
   "localidad": "Córdoba",
   "veces": 2
@@ -1230,11 +1225,6 @@
   "veces": 1
  },
  {
-  "nombre": "Antigua Estancia",
-  "localidad": "Córdoba",
-  "veces": 1
- },
- {
   "nombre": "Atahona",
   "localidad": "Córdoba",
   "veces": 1
@@ -1580,11 +1570,6 @@
   "veces": 1
  },
  {
-  "nombre": "Pan Azucar",
-  "localidad": "Córdoba",
-  "veces": 1
- },
- {
   "nombre": "Parque 9 Julio",
   "localidad": "Córdoba",
   "veces": 1
@@ -1651,6 +1636,11 @@
  },
  {
   "nombre": "Roque Saenz Pena",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Ruta 9 Norte",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -2421,6 +2411,11 @@
  },
  {
   "nombre": "Campo Norte I",
+  "localidad": "Villa Allende",
+  "veces": 1
+ },
+ {
+  "nombre": "Comarca de Allende",
   "localidad": "Villa Allende",
   "veces": 1
  },
