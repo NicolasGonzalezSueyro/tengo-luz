@@ -27630,23 +27630,25 @@
     ]
   },
   {
-    "localidad": "Villa Allende",
+    "localidad": "Córdoba",
     "fecha": "2026-12-22",
     "desde": "06:00",
     "hasta": "07:00",
-    "zona": "barrios Lomas Sur, Pan de Azúcar, Antigua Estancia y Comarca de Allende.",
+    "zona": "Localidad de Villa Allende: barrios Lomas Sur, Pan de Azúcar, Antigua Estancia y Comarca de Allende. Córdoba capital: barrios Norte I y Villa Cornú.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/21/cortes-de-luz-de-epec-para-este-martes-en-cordoba-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [
       "Lomas Sur (Villa Allende)",
       "Pan de Azúcar (Villa Allende)",
-      "Antigua Estancia (Villa Allende)"
+      "Antigua Estancia (Villa Allende)",
+      "Villa Cornú (Villa Allende)"
     ],
     "zonas": [
       "Villa Allende"
     ],
     "sinUbicar": [
-      "comarca allende"
+      "comarca allende",
+      "norte i"
     ],
     "parciales": [
       "Villa Allende"
@@ -27655,40 +27657,41 @@
   {
     "localidad": "Córdoba",
     "fecha": "2026-12-22",
-    "desde": "06:00",
-    "hasta": "07:00",
-    "zona": "barrios Norte I y Villa Cornú.",
-    "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/21/cortes-de-luz-de-epec-para-este-martes-en-cordoba-barrios-y-localidades-afectadas/",
-    "barrios": [
-      "Villa Cornú",
-      "Norte I"
+    "desde": "07:30",
+    "hasta": "13:30",
+    "zona": "Ruta 9 Norte, a la altura de Estación Juarez Celman, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Zona rural Ruta 9 Norte"
     ],
-    "zonas": [],
-    "sinUbicar": []
+    "sinUbicar": [
+      "altura de estacion juarez celman"
+    ]
   },
   {
     "localidad": "Córdoba",
     "fecha": "2026-12-22",
     "desde": "07:30",
-    "hasta": "11:30",
-    "zona": "comprendido por Ruta 9 Norte, a la altura de Estación Juarez Celman.",
-    "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/21/cortes-de-luz-de-epec-para-este-martes-en-cordoba-barrios-y-localidades-afectadas/",
+    "hasta": "13:30",
+    "zona": "Sector comprendido por Ruta Nº 9 Norte, a la altura de Estación Juárez Celman, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [],
-    "zonas": [
-      "Zona rural Ruta 9 Norte"
-    ],
-    "sinUbicar": []
+    "zonas": [],
+    "sinUbicar": [
+      "sector comprendido por ruta n 9 norte a la altura de estacion juarez celman"
+    ]
   },
   {
     "localidad": "Pascanas",
     "fecha": "2026-12-22",
     "desde": "08:00",
     "hasta": "09:00",
-    "zona": "comprendido por calle José Román hasta Roque Sáenz Peña, entre Ing. Jorge Salcedo e Int. Albarracín.",
+    "zona": "Desde calle José Román hasta Roque Sáenz Peña, entre Ing. Jorge Salcedo e Int. Albarracín.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/21/cortes-de-luz-de-epec-para-este-martes-en-cordoba-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [],
     "zonas": [
       "Pascanas"
@@ -27703,9 +27706,9 @@
     "fecha": "2026-12-22",
     "desde": "09:00",
     "hasta": "10:00",
-    "zona": "comprendido por calle Int. Jorge Salcedo hasta Ramona Córdoba, entre José Román y Roque Sáenz Peña.",
+    "zona": "Desde calle Int. Jorge Salcedo hasta Ramona Córdoba, entre José Román y Roque Sáenz Peña.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/21/cortes-de-luz-de-epec-para-este-martes-en-cordoba-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [],
     "zonas": [
       "Pascanas"
@@ -27720,9 +27723,9 @@
     "fecha": "2026-12-22",
     "desde": "10:00",
     "hasta": "11:00",
-    "zona": "comprendido por calle Roque Sáenz Peña hasta Rivadavia, entre Ramona Córdoba y 9 de Julio.",
+    "zona": "Desde calle Roque Sáenz Peña hasta Rivadavia, entre Ramona Córdoba y 9 de Julio.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/21/cortes-de-luz-de-epec-para-este-martes-en-cordoba-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [],
     "zonas": [
       "Pascanas"
@@ -27730,6 +27733,60 @@
     "sinUbicar": [],
     "parciales": [
       "Pascanas"
+    ],
+    "sector": [
+      [
+        -63.04589,
+        -33.11924
+      ],
+      [
+        -63.04572,
+        -33.11978
+      ],
+      [
+        -63.04524,
+        -33.12018
+      ],
+      [
+        -63.0446,
+        -33.12032
+      ],
+      [
+        -63.04396,
+        -33.12018
+      ],
+      [
+        -63.04349,
+        -33.11978
+      ],
+      [
+        -63.04331,
+        -33.11924
+      ],
+      [
+        -63.04349,
+        -33.1187
+      ],
+      [
+        -63.04396,
+        -33.11831
+      ],
+      [
+        -63.0446,
+        -33.11817
+      ],
+      [
+        -63.04524,
+        -33.11831
+      ],
+      [
+        -63.04572,
+        -33.1187
+      ],
+      [
+        -63.04589,
+        -33.11924
+      ]
     ]
   },
   {
@@ -27737,9 +27794,9 @@
     "fecha": "2026-12-22",
     "desde": "11:00",
     "hasta": "12:00",
-    "zona": "comprendido por calle Rolandi hasta Bv. San Martin, entre Av. Argentina y Córdoba.",
+    "zona": "Desde calle Rolandi hasta Bv. San Martin, entre Av. Argentina y Córdoba.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/21/cortes-de-luz-de-epec-para-este-martes-en-cordoba-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [],
     "zonas": [
       "Pascanas"
@@ -27754,9 +27811,9 @@
     "fecha": "2026-12-22",
     "desde": "12:00",
     "hasta": "13:00",
-    "zona": "comprendido por calle 25 de Mayo hasta Ramona Córdoba, entre Rolandi y Gral. Paz.",
+    "zona": "Desde calle 25 de Mayo hasta Ramona Córdoba, entre Rolandi y Gral. Paz.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/21/cortes-de-luz-de-epec-para-este-martes-en-cordoba-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [],
     "zonas": [
       "Pascanas"
@@ -27771,9 +27828,9 @@
     "fecha": "2026-12-22",
     "desde": "13:00",
     "hasta": "14:00",
-    "zona": "comprendido por calle 25 de Mayo hasta Ramona Córdoba, entre Gral. Paz y Rivadavia.",
+    "zona": "Desde calle 25 de Mayo hasta Ramona Córdoba, entre Gral. Paz y Rivadavia.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/21/cortes-de-luz-de-epec-para-este-martes-en-cordoba-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [],
     "zonas": [
       "Pascanas"
@@ -27788,9 +27845,9 @@
     "fecha": "2026-12-22",
     "desde": "14:00",
     "hasta": "15:00",
-    "zona": "comprendido por calle 9 de Julio hasta Av. Argentina, entre Roque Sáenz Peña y Bv. San Martin.",
+    "zona": "Desde calle 9 de Julio hasta Av. Argentina, entre Roque Sáenz Peña y Bv. San Martin.",
     "afectacion": null,
-    "fuente": "https://eldoce.tv/actualidad/2026/12/21/cortes-de-luz-de-epec-para-este-martes-en-cordoba-barrios-y-localidades-afectadas/",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
     "barrios": [],
     "zonas": [
       "Pascanas"
@@ -27816,6 +27873,27 @@
     "zonas": [],
     "sinUbicar": [
       "gama norte ii"
+    ]
+  },
+  {
+    "localidad": "Villa Carlos Paz",
+    "fecha": "2026-12-23",
+    "desde": "07:30",
+    "hasta": "08:30",
+    "zona": "Barrios Sargento Cabral, José Ingenieros y San Lorenzo.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Villa Carlos Paz"
+    ],
+    "sinUbicar": [
+      "sargento cabral",
+      "jose ingenieros",
+      "san lorenzo"
+    ],
+    "parciales": [
+      "Villa Carlos Paz"
     ]
   },
   {

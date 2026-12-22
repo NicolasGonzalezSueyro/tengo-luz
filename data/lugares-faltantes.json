@@ -790,6 +790,11 @@
   "veces": 2
  },
  {
+  "nombre": "Ruta 9 Norte",
+  "localidad": "Córdoba",
+  "veces": 2
+ },
+ {
   "nombre": "San Cayetano La Divina Providencia",
   "localidad": "Córdoba",
   "veces": 2
@@ -1225,6 +1230,11 @@
   "veces": 1
  },
  {
+  "nombre": "Antigua Estancia",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Atahona",
   "localidad": "Córdoba",
   "veces": 1
@@ -1570,6 +1580,11 @@
   "veces": 1
  },
  {
+  "nombre": "Pan Azucar",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Parque 9 Julio",
   "localidad": "Córdoba",
   "veces": 1
@@ -1636,11 +1651,6 @@
  },
  {
   "nombre": "Roque Saenz Pena",
-  "localidad": "Córdoba",
-  "veces": 1
- },
- {
-  "nombre": "Ruta 9 Norte",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -2415,11 +2425,6 @@
   "veces": 1
  },
  {
-  "nombre": "Comarca de Allende",
-  "localidad": "Villa Allende",
-  "veces": 1
- },
- {
   "nombre": "Comarcas de Allende",
   "localidad": "Villa Allende",
   "veces": 1
@@ -2475,6 +2480,11 @@
   "veces": 1
  },
  {
+  "nombre": "José Ingenieros",
+  "localidad": "Villa Carlos Paz",
+  "veces": 1
+ },
+ {
   "nombre": "Juan B Justo",
   "localidad": "Villa Carlos Paz",
   "veces": 1
@@ -2501,6 +2511,16 @@
  },
  {
   "nombre": "Pjes",
+  "localidad": "Villa Carlos Paz",
+  "veces": 1
+ },
+ {
+  "nombre": "San Lorenzo",
+  "localidad": "Villa Carlos Paz",
+  "veces": 1
+ },
+ {
+  "nombre": "Sargento Cabral",
   "localidad": "Villa Carlos Paz",
   "veces": 1
  },
