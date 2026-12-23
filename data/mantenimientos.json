@@ -28167,5 +28167,63 @@
         -32.80741
       ]
     ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-27",
+    "desde": "07:00",
+    "hasta": "09:00",
+    "zona": "Barrio General Paz, entre calles 25 de Mayo, Av. Ocampo, Ovidio Lagos y 24 de Septiembre, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "General Paz"
+    ],
+    "zonas": [],
+    "sinUbicar": [
+      "entre calles 25 de mayo av ocampo ovidio lagos y 24 de septiembre"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-29",
+    "desde": "07:30",
+    "hasta": "09:30",
+    "zona": "Sector comprendido por calles Jerónimo Luis de Cabrera, Rivera Indarte, Av. Juan B. Justo y Bv. Bulnes, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "sector comprendido por calles jeronimo luis de cabrera rivera indarte av juan b justo y bv bulnes"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-29",
+    "desde": "07:30",
+    "hasta": "13:30",
+    "zona": "Sector comprendido por Zona Rural de Camino a Capilla de los Remedios, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "sector comprendido por zona rural de camino a capilla de los remedios"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-30",
+    "desde": "08:00",
+    "hasta": "11:00",
+    "zona": "Barrio Villa Gran Parque, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Villa Gran Parque"
+    ],
+    "zonas": [],
+    "sinUbicar": []
   }
 ]
