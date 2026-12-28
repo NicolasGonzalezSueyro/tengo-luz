@@ -28255,6 +28255,106 @@
     ]
   },
   {
+    "localidad": "Cruz del Eje",
+    "fecha": "2026-12-29",
+    "desde": "05:00",
+    "hasta": "07:00",
+    "zona": "Zona Dique Cruz del Eje y Cooperativa de San Marcos Sierras.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Cruz del Eje"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Cruz del Eje"
+    ]
+  },
+  {
+    "localidad": "Villa Carlos Paz",
+    "fecha": "2026-12-29",
+    "desde": "07:00",
+    "hasta": "09:00",
+    "zona": "Sector comprendido por calles Av. Libertad, San Roque, La Rioja, Maipú y Moreno.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [
+      "Villa Carlos Paz"
+    ],
+    "sinUbicar": [],
+    "parciales": [
+      "Villa Carlos Paz"
+    ],
+    "sector": [
+      [
+        -64.49175,
+        -31.42062
+      ],
+      [
+        -64.4917,
+        -31.4208
+      ],
+      [
+        -64.49154,
+        -31.42094
+      ],
+      [
+        -64.49133,
+        -31.42098
+      ],
+      [
+        -64.49112,
+        -31.42094
+      ],
+      [
+        -64.49097,
+        -31.4208
+      ],
+      [
+        -64.4902,
+        -31.41916
+      ],
+      [
+        -64.49014,
+        -31.41898
+      ],
+      [
+        -64.4902,
+        -31.4188
+      ],
+      [
+        -64.49035,
+        -31.41867
+      ],
+      [
+        -64.49056,
+        -31.41862
+      ],
+      [
+        -64.49077,
+        -31.41867
+      ],
+      [
+        -64.49093,
+        -31.4188
+      ],
+      [
+        -64.49124,
+        -31.41929
+      ],
+      [
+        -64.4917,
+        -31.42045
+      ],
+      [
+        -64.49175,
+        -31.42062
+      ]
+    ]
+  },
+  {
     "localidad": "Córdoba",
     "fecha": "2026-12-29",
     "desde": "07:30",
@@ -28280,6 +28380,36 @@
     "zonas": [],
     "sinUbicar": [
       "sector comprendido por zona rural de camino a capilla de los remedios"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-30",
+    "desde": "06:00",
+    "hasta": "07:00",
+    "zona": "Localidad de Villa María: barrios Villa del Sur y Las Cañitas. Localidad de Villa Nueva: barrios Golf, Jardín del Golf, Miradores del Golf, Rincón de la Reserva, Ctalamochita, Las Rosas y Las Lilas.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Villa del Sur (Villa María)",
+      "Golf (Villa Nueva)",
+      "Ctalamochita (Villa Nueva)",
+      "Barrio Las Rosas (Villa Nueva)",
+      "Barrio Las Lilas (Villa Nueva)"
+    ],
+    "zonas": [
+      "Villa María",
+      "Villa Nueva"
+    ],
+    "sinUbicar": [
+      "las canitas",
+      "jardin golf",
+      "miradores golf",
+      "rincon la reserva"
+    ],
+    "parciales": [
+      "Villa María",
+      "Villa Nueva"
     ]
   },
   {

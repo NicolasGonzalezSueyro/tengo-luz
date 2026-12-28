@@ -1315,6 +1315,11 @@
   "veces": 1
  },
  {
+  "nombre": "Ctalamochita",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Dela Mea",
   "localidad": "Córdoba",
   "veces": 1
@@ -1406,6 +1411,11 @@
  },
  {
   "nombre": "Jardin Boulevard",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Jardin Golf",
   "localidad": "Córdoba",
   "veces": 1
  },
@@ -1560,6 +1570,11 @@
   "veces": 1
  },
  {
+  "nombre": "Miradores Golf",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
   "nombre": "Molinos Canuelas",
   "localidad": "Córdoba",
   "veces": 1
@@ -1636,6 +1651,11 @@
  },
  {
   "nombre": "Quintas Santa Isabel",
+  "localidad": "Córdoba",
+  "veces": 1
+ },
+ {
+  "nombre": "Rincon La Reserva",
   "localidad": "Córdoba",
   "veces": 1
  },
