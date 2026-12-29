@@ -28272,8 +28272,66 @@
     ]
   },
   {
-    "localidad": "Villa Carlos Paz",
+    "localidad": "Córdoba",
     "fecha": "2026-12-29",
+    "desde": "07:30",
+    "hasta": "09:30",
+    "zona": "Sector comprendido por calles Jerónimo Luis de Cabrera, Rivera Indarte, Av. Juan B. Justo y Bv. Bulnes, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "sector comprendido por calles jeronimo luis de cabrera rivera indarte av juan b justo y bv bulnes"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-29",
+    "desde": "07:30",
+    "hasta": "13:30",
+    "zona": "Sector comprendido por Zona Rural de Camino a Capilla de los Remedios, en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "sector comprendido por zona rural de camino a capilla de los remedios"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2026-12-30",
+    "desde": "06:00",
+    "hasta": "07:00",
+    "zona": "Localidad de Villa María: barrios Villa del Sur y Las Cañitas. Localidad de Villa Nueva: barrios Golf, Jardín del Golf, Miradores del Golf, Rincón de la Reserva, Ctalamochita, Las Rosas y Las Lilas.",
+    "afectacion": null,
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Villa del Sur (Villa María)",
+      "Golf (Villa Nueva)",
+      "Ctalamochita (Villa Nueva)",
+      "Barrio Las Rosas (Villa Nueva)",
+      "Barrio Las Lilas (Villa Nueva)"
+    ],
+    "zonas": [
+      "Villa María",
+      "Villa Nueva"
+    ],
+    "sinUbicar": [
+      "las canitas",
+      "jardin golf",
+      "miradores golf",
+      "rincon la reserva"
+    ],
+    "parciales": [
+      "Villa María",
+      "Villa Nueva"
+    ]
+  },
+  {
+    "localidad": "Villa Carlos Paz",
+    "fecha": "2026-12-30",
     "desde": "07:00",
     "hasta": "09:00",
     "zona": "Sector comprendido por calles Av. Libertad, San Roque, La Rioja, Maipú y Moreno.",
@@ -28352,64 +28410,6 @@
         -64.49175,
         -31.42062
       ]
-    ]
-  },
-  {
-    "localidad": "Córdoba",
-    "fecha": "2026-12-29",
-    "desde": "07:30",
-    "hasta": "09:30",
-    "zona": "Sector comprendido por calles Jerónimo Luis de Cabrera, Rivera Indarte, Av. Juan B. Justo y Bv. Bulnes, en forma parcial.",
-    "afectacion": "parcial",
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
-    "barrios": [],
-    "zonas": [],
-    "sinUbicar": [
-      "sector comprendido por calles jeronimo luis de cabrera rivera indarte av juan b justo y bv bulnes"
-    ]
-  },
-  {
-    "localidad": "Córdoba",
-    "fecha": "2026-12-29",
-    "desde": "07:30",
-    "hasta": "13:30",
-    "zona": "Sector comprendido por Zona Rural de Camino a Capilla de los Remedios, en forma parcial.",
-    "afectacion": "parcial",
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
-    "barrios": [],
-    "zonas": [],
-    "sinUbicar": [
-      "sector comprendido por zona rural de camino a capilla de los remedios"
-    ]
-  },
-  {
-    "localidad": "Córdoba",
-    "fecha": "2026-12-30",
-    "desde": "06:00",
-    "hasta": "07:00",
-    "zona": "Localidad de Villa María: barrios Villa del Sur y Las Cañitas. Localidad de Villa Nueva: barrios Golf, Jardín del Golf, Miradores del Golf, Rincón de la Reserva, Ctalamochita, Las Rosas y Las Lilas.",
-    "afectacion": null,
-    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
-    "barrios": [
-      "Villa del Sur (Villa María)",
-      "Golf (Villa Nueva)",
-      "Ctalamochita (Villa Nueva)",
-      "Barrio Las Rosas (Villa Nueva)",
-      "Barrio Las Lilas (Villa Nueva)"
-    ],
-    "zonas": [
-      "Villa María",
-      "Villa Nueva"
-    ],
-    "sinUbicar": [
-      "las canitas",
-      "jardin golf",
-      "miradores golf",
-      "rincon la reserva"
-    ],
-    "parciales": [
-      "Villa María",
-      "Villa Nueva"
     ]
   },
   {
