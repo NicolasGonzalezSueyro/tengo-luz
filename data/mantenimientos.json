@@ -28425,5 +28425,33 @@
     ],
     "zonas": [],
     "sinUbicar": []
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2027-01-03",
+    "desde": "07:30",
+    "hasta": "11:30",
+    "zona": "barrio Mi Granja en forma total.",
+    "afectacion": "total",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [],
+    "zonas": [],
+    "sinUbicar": [
+      "mi granja"
+    ]
+  },
+  {
+    "localidad": "Córdoba",
+    "fecha": "2027-01-05",
+    "desde": "08:30",
+    "hasta": "11:30",
+    "zona": "barrio Villa Maurizzi en forma parcial.",
+    "afectacion": "parcial",
+    "fuente": "https://www.epec.com.ar/actualidad/trabajos-mejoras",
+    "barrios": [
+      "Maurizi"
+    ],
+    "zonas": [],
+    "sinUbicar": []
   }
 ]
